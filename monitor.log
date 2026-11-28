@@ -147908,3 +147908,330 @@
 [2026-11-28 06:46:32 UTC] [INFO] ============================================================
 [2026-11-28 06:46:32 UTC] [INFO] Completato — 39 nuovi, 12 aggiornati, 0 errori
 [2026-11-28 06:46:32 UTC] [INFO] ============================================================
+[2026-11-28 19:39:15 UTC] [INFO] ============================================================
+[2026-11-28 19:39:15 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-11-28 19:39:15 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-11-28 19:39:15 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-11-28 19:39:15 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-11-28 19:39:15 UTC] [INFO] Token GitHub: ✓ presente
+[2026-11-28 19:39:15 UTC] [INFO] ============================================================
+[2026-11-28 19:39:15 UTC] [INFO] Query: 'byovd-killers'
+[2026-11-28 19:39:15 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-11-28 19:39:17 UTC] [INFO]   → 3 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-28 19:39:17 UTC] [INFO]   ✓ Nessun repo nuovo
+[2026-11-28 19:39:17 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-11-28 19:39:17 UTC] [UPD]   📢 📦 ddukbg/devsecops.kr
+     ⭐ 0  🗣 Shell  📅 2026-11-26
+     🔗 https://github.com/ddukbg/devsecops.kr
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-11-28 19:39:17 UTC] [UPD]   📢 📦 lalithashwin64-jpg/WHITEHATS-FREE-TOOLS
+     ⭐ 0  🗣 Batchfile  📅 2026-11-28
+     🔗 https://github.com/lalithashwin64-jpg/WHITEHATS-FREE-TOOLS
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-28 19:39:17 UTC] [INFO] Query: 'edr-evasion'
+[2026-11-28 19:39:17 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-11-28 19:39:19 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 40 NUOVI repository:
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 juug24btech22417-del/PodPal
+     ⭐ 0  🗣 Kotlin  📅 2026-11-28
+     🔗 https://github.com/juug24btech22417-del/PodPal
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Yannn18/judolHAMA
+     ⭐ 0  🗣 Go  📅 2026-11-28
+     🔗 https://github.com/Yannn18/judolHAMA
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 nyameay33-stack/blue-team-ai-lab
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/nyameay33-stack/blue-team-ai-lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 lankyjames/incident-response-toolkit
+     ⭐ 0  🗣 PowerShell  📅 2026-11-27
+     🔗 https://github.com/lankyjames/incident-response-toolkit
+     📝 Defensive incident response tools for Windows, Microsoft 365 and macOS: Sysmon t…
+     🏷  dfir, incident-response, kql, microsoft-365, sysmon
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Bekir5959/OpenAV
+     ⭐ 0  🗣 Rust  📅 2026-11-28
+     🔗 https://github.com/Bekir5959/OpenAV
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 claude-BugHunter/claude-BugHunter
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/claude-BugHunter/claude-BugHunter
+     📝 Install claude-BugHunter - Claude Code skill bundle for bug hunting and external…
+     🏷  bughunter, bughunter-ai, claude-bughunter
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 monperrus/asteroid-bt-tether
+     ⭐ 0  🗣 Shell  📅 2026-11-28
+     🔗 https://github.com/monperrus/asteroid-bt-tether
+     📝 Bluetooth tethering for AsteroidOS: the watch uses the phone's internet over Blu…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 silent-knight19/Ruko
+     ⭐ 0  🗣 TypeScript  📅 2026-11-28
+     🔗 https://github.com/silent-knight19/Ruko
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 9Quid/Home-SOC-Lab
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/9Quid/Home-SOC-Lab
+     📝 A free, beginner-friendly SOC lab you can build at home with Splunk, Sysmon, Squ…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 JimRobinsonNews/Meteomatics-Powered-Aviation-Tracking
+     ⭐ 0  🗣 JavaScript  📅 2026-11-28
+     🔗 https://github.com/JimRobinsonNews/Meteomatics-Powered-Aviation-Tracking
+     📝 Flight-impacting weather along an aircraft's trajectory at every flight level, b…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 dengbiao/Helios
+     ⭐ 1  🗣 Swift  📅 2026-11-28
+     🔗 https://github.com/dengbiao/Helios
+     📝 Native macOS display manager: soft-disconnect clamshell, HiDPI scaling, virtual …
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 surya9900k/surya9900k
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/surya9900k/surya9900k
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 mr-arun-cyber/RansomGuard-EDR
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/mr-arun-cyber/RansomGuard-EDR
+     📝 Linux Host-Based Anti-Ransomware EDR Agent with AI Copilot (Personal Project)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 andronagy48-sudo/Khopesh
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/andronagy48-sudo/Khopesh
+     📝 Zero-dependency 9-engine network, CI/CD & application vulnerability scanner in P…
+     🏷  cisa-kev, cve, cybersecurity, cyclonedx, devsecops, github-actions, python, sarif, sast, sbom, sca, soc, vulnerability-scanner
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 NAKALAMBA/it-helpdesk-ai
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/NAKALAMBA/it-helpdesk-ai
+     📝 IT Helpdesk AI Assistant: rule-based classification, cited B answers, mock ticke…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 rasel2339/infuse
+     ⭐ 0  🗣 Swift  📅 2026-11-28
+     🔗 https://github.com/rasel2339/infuse
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 HoZafari/SentinelOps-AI
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/HoZafari/SentinelOps-AI
+     📝 Agentic AI Security Operations Platform for Security Event Detection, Incident T…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 wolftechrepo/reclass-net
+     ⭐ 1  🗣 Rust  📅 2026-11-28
+     🔗 https://github.com/wolftechrepo/reclass-net
+     📝 Reclass Net for Windows 10/11. Inspects and edits process memory by reclassifyin…
+     🏷  desktop-app, productivity, reclass-net, reclass-net-download, reclass-net-free, reclass-net-installer, reclass-net-setup, reclass-net-windows, software, software-engineering, windows, windows-10, windows-11, windows-app
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Proxylab2001/reclass-net
+     ⭐ 3  🗣 Rust  📅 2026-11-28
+     🔗 https://github.com/Proxylab2001/reclass-net
+     📝 Reclass Net for Windows 10/11. Inspects and edits process memory by reclassifyin…
+     🏷  desktop-app, productivity, reclass-net, reclass-net-download, reclass-net-free, reclass-net-installer, reclass-net-setup, reclass-net-windows, software, software-engineering, windows, windows-10, windows-11, windows-app
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Ali24642/soc-playbooks-and-detections
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/Ali24642/soc-playbooks-and-detections
+     📝 Beginner SOC incident response playbooks and Sigma detection rules mapped to MIT…
+     🏷  beginner, blue-team, cybersecurity, soc
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 abhishekdpandey18/AntiATS
+     ⭐ 0  🗣 JavaScript  📅 2026-11-28
+     🔗 https://github.com/abhishekdpandey18/AntiATS
+     📝 A client-side ATS resume analyzer featuring 24 industry domains, 114 job roles, …
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 suservu123/dx12-metal
+     ⭐ 0  🗣 C++  📅 2026-11-28
+     🔗 https://github.com/suservu123/dx12-metal
+     📝 Play Windows DirectX 12 games on Apple Silicon: Direct3D 12 -> Metal 4 with Meta…
+     🏷  apple-silicon, directx12, macos-gaming, metal, metalfx, unreal-engine, wine
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 LunasamaDdog/SealBox
+     ⭐ 0  🗣 C#  📅 2026-11-28
+     🔗 https://github.com/LunasamaDdog/SealBox
+     📝 Windows 单文件文件加密工具：无魔数容器、后缀可自定义、AES-256-CBC + HMAC-SHA256 分块认证
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 SlateGitOrg/provenclean
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/SlateGitOrg/provenclean
+     📝 Scan coverage that attributes each scan to the device holding the IP at scan tim…
+     🏷  asset-inventory, dhcp, higher-education, scan-coverage, security-metrics, vulnerability-management
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 hobby-programmer-5000/code-security-defense-skill
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/hobby-programmer-5000/code-security-defense-skill
+     📝 Strictly defensive full-stack code security skill (12 layers, CVE bypasses, hidd…
+     🏷  antigravity-skill, code-security, cybersecurity, defensive-security, gdpr, malware-detection, mit-license, supply-chain-security, virustotal
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 sanyokkua/hp6-hbp-x360-port
+     ⭐ 1  🗣 C++  📅 2026-11-27
+     🔗 https://github.com/sanyokkua/hp6-hbp-x360-port
+     📝 Harry Potter and the Half-Blood Prince (Xbox 360) as a native macOS app for Appl…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 MammaniNelsonD/pr3t0r1agent
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/MammaniNelsonD/pr3t0r1agent
+     📝 Pentesting autónomo + Equipo de Desarrollo Virtual + AI Gateway · 818 skills · 3…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 XPrismOrg/xprism-control
+     ⭐ 0  🗣 C  📅 2026-11-27
+     🔗 https://github.com/XPrismOrg/xprism-control
+     📝 Control panel and xprismctl for the XPrism X server
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 ftenney/10edriverupdater
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/ftenney/10edriverupdater
+     📝 An ad-free driver updater.
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 jo-gabriel/MARDKWON
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/jo-gabriel/MARDKWON
+     📝 TESTE MALWARE DIO
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Georgebm88/malware-conceitos-lab
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/Georgebm88/malware-conceitos-lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Ali-Abbas-Qazi/Arch_Keylogger
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/Ali-Abbas-Qazi/Arch_Keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Sigmaxx459/Enterprise-SOC-Deployment
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/Sigmaxx459/Enterprise-SOC-Deployment
+     📝   Enterprise SOC home lab built with Splunk, Sysmon, OPNsense, Ubuntu Server and…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 ujjwalmishracse/Cyber_Analyst_Project
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/ujjwalmishracse/Cyber_Analyst_Project
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 sanyokkua/hp7-dh-part1-x360-port
+     ⭐ 0  🗣 C++  📅 2026-11-28
+     🔗 https://github.com/sanyokkua/hp7-dh-part1-x360-port
+     📝 Harry Potter and the Deathly Hallows – Part 1 (Xbox 360) as a native macOS app f…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 Lm-Yasser/aegis
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/Lm-Yasser/aegis
+     📝 Identity-aware Zero Trust proxy: per-request authorization on identity, device p…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 cameleonnbss/aegis-antivirus
+     ⭐ 0  🗣 Rust  📅 2026-11-28
+     🔗 https://github.com/cameleonnbss/aegis-antivirus
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 rakesh-gummula/northline-edr
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/rakesh-gummula/northline-edr
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 AnandBinuArjun/Cyber-RANGE-Enterprise
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/AnandBinuArjun/Cyber-RANGE-Enterprise
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:19 UTC] [NEW]   🆕 📦 tapsin/Ransomware-decryption-tools
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/tapsin/Ransomware-decryption-tools
+     📝 Curated index of free ransomware decryption tools for security analysts, IR resp…
+     🏷  —
+[2026-11-28 19:39:19 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2026-11-28 19:39:19 UTC] [UPD]   📢 📦 dotrungquan/dotrungquan
+     ⭐ 0  🗣 N/A  📅 2026-11-27
+     🔗 https://github.com/dotrungquan/dotrungquan
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-28 19:39:19 UTC] [UPD]   📢 📦 PietHugen/temperatuur
+     ⭐ 0  🗣 Python  📅 2026-11-27
+     🔗 https://github.com/PietHugen/temperatuur
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-28 19:39:19 UTC] [UPD]   📢 📦 Aeorsyn/caprun
+     ⭐ 1  🗣 Rust  📅 2026-11-26
+     🔗 https://github.com/Aeorsyn/caprun
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-11-28 19:39:19 UTC] [UPD]   📢 📦 mehmetali-edr/whitedon
+     ⭐ 0  🗣 TypeScript  📅 2026-11-27
+     🔗 https://github.com/mehmetali-edr/whitedon
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-28 19:39:19 UTC] [UPD]   📢 📦 ibsoft/LinkScope
+     ⭐ 0  🗣 C#  📅 2026-11-25
+     🔗 https://github.com/ibsoft/LinkScope
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-11-28 19:39:19 UTC] [UPD]   📢 📦 izikipizi/nizlo-msp-operations-resources
+     ⭐ 0  🗣 JavaScript  📅 2026-11-01
+     🔗 https://github.com/izikipizi/nizlo-msp-operations-resources
+     📝 Free MSP and RMM troubleshooting guides, Intune field notes, deployment checklis…
+     🏷  checklists, due-diligence, endpoint-management, incident-response, intune, it-operations, managed-service-provider, migration-planning, msp, msp-tools, patch-management, remote-monitoring-and-management, rmm, rmm-pricing, rmm-troubleshooting, roi-calculator, software-deployment, tabletop-exercise, vendor-management, vendor-risk-management
+     🔄 Motivo: nuovi topic: intune
+[2026-11-28 19:39:19 UTC] [INFO] Query: 'kernel-exploit'
+[2026-11-28 19:39:19 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-11-28 19:39:21 UTC] [INFO]   → 22 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 6 NUOVI repository:
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 📦 codingseeker/ravelin
+     ⭐ 0  🗣 C  📅 2026-11-28
+     🔗 https://github.com/codingseeker/ravelin
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 📦 kerneldescr1ptor/TrollInstallerDark
+     ⭐ 0  🗣 Objective-C  📅 2026-11-28
+     🔗 https://github.com/kerneldescr1ptor/TrollInstallerDark
+     📝 TrollInstallerDark - TrollStore installer for iOS 14.0-17.3.1
+     🏷  —
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 📦 samir07beep/ios-keychain-chain
+     ⭐ 0  🗣 JavaScript  📅 2026-11-28
+     🔗 https://github.com/samir07beep/ios-keychain-chain
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 📦 cymylau/markitdown-web
+     ⭐ 0  🗣 HTML  📅 2026-11-28
+     🔗 https://github.com/cymylau/markitdown-web
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 📦 velozmauricio921-ship-it/TREM-BALA-IOS-27
+     ⭐ 0  🗣 Objective-C  📅 2026-11-28
+     🔗 https://github.com/velozmauricio921-ship-it/TREM-BALA-IOS-27
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:21 UTC] [NEW]   🆕 📦 insomnia-services/insomnia-services.github.io
+     ⭐ 0  🗣 JavaScript  📅 2026-11-28
+     🔗 https://github.com/insomnia-services/insomnia-services.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-28 19:39:21 UTC] [UPD]   📢 4 repository AGGIORNATI:
+[2026-11-28 19:39:21 UTC] [UPD]   📢 📦 Piggywu981/leonida-ps5-backport
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/Piggywu981/leonida-ps5-backport
+     📝 Technical notes on the Leonida-title PS5 backport image, firmware constraints an…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-28 19:39:21 UTC] [UPD]   📢 📦 nari2122mh-design/matino-x
+     ⭐ 0  🗣 Swift  📅 2026-11-27
+     🔗 https://github.com/nari2122mh-design/matino-x
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-28 19:39:21 UTC] [UPD]   📢 📦 ritvikindupuri/BotJail
+     ⭐ 0  🗣 Python  📅 2026-11-27
+     🔗 https://github.com/ritvikindupuri/BotJail
+     📝 Per-bot isolation for a shared Linux host: Linux users, bubblewrap sandboxes, a …
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-28 19:39:21 UTC] [UPD]   📢 📦 qwecvw/ps5-unix
+     ⭐ 0  🗣 HTML  📅 2026-11-27
+     🔗 https://github.com/qwecvw/ps5-unix
+     📝 PS5 FW 14.23 Linux research - WebKit Canvas UAF exploit (CVE-2026-43720)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-28 19:39:21 UTC] [INFO] ============================================================
+[2026-11-28 19:39:21 UTC] [INFO] Completato — 46 nuovi, 12 aggiornati, 0 errori
+[2026-11-28 19:39:21 UTC] [INFO] ============================================================
