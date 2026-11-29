@@ -148235,3 +148235,293 @@
 [2026-11-28 19:39:21 UTC] [INFO] ============================================================
 [2026-11-28 19:39:21 UTC] [INFO] Completato — 46 nuovi, 12 aggiornati, 0 errori
 [2026-11-28 19:39:21 UTC] [INFO] ============================================================
+[2026-11-29 06:06:59 UTC] [INFO] ============================================================
+[2026-11-29 06:06:59 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-11-29 06:06:59 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-11-29 06:06:59 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-11-29 06:06:59 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-11-29 06:06:59 UTC] [INFO] Token GitHub: ✓ presente
+[2026-11-29 06:06:59 UTC] [INFO] ============================================================
+[2026-11-29 06:06:59 UTC] [INFO] Query: 'byovd-killers'
+[2026-11-29 06:06:59 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-11-29 06:07:01 UTC] [INFO]   → 3 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-29 06:07:01 UTC] [NEW]   🆕 2 NUOVI repository:
+[2026-11-29 06:07:01 UTC] [NEW]   🆕 📦 Stoocea/PPL-bypass-example
+     ⭐ 0  🗣 Rust  📅 2026-11-29
+     🔗 https://github.com/Stoocea/PPL-bypass-example
+     📝 通过样例驱动物理内存读绕过PPL防护，以解析lsass凭据为例
+     🏷  —
+[2026-11-29 06:07:01 UTC] [NEW]   🆕 📦 BabyUta/roco-toolbox
+     ⭐ 0  🗣 JavaScript  📅 2026-11-29
+     🔗 https://github.com/BabyUta/roco-toolbox
+     📝 Roco Kingdom local packet-capture & protocol analysis toolbox (capture -> decryp…
+     🏷  —
+[2026-11-29 06:07:01 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-11-29 06:07:01 UTC] [UPD]   📢 📦 Djalmajunior23/winlinx
+     ⭐ 0  🗣 TypeScript  📅 2026-11-23
+     🔗 https://github.com/Djalmajunior23/winlinx
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (6gg)
+[2026-11-29 06:07:01 UTC] [UPD]   📢 📦 ddukbg/devsecops.kr
+     ⭐ 0  🗣 Shell  📅 2026-11-26
+     🔗 https://github.com/ddukbg/devsecops.kr
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-11-29 06:07:01 UTC] [INFO] Query: 'edr-evasion'
+[2026-11-29 06:07:01 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-11-29 06:07:03 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 37 NUOVI repository:
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 openwrt-1983/esp32-net-4m
+     ⭐ 0  🗣 C++  📅 2026-11-29
+     🔗 https://github.com/openwrt-1983/esp32-net-4m
+     📝 ESP32 网络收音机：软件解码 MP3 + OLED + EC11 + PAM8403，含详细接线图（内容由 AI 生成）
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Stoocea/PPL-bypass-example
+     ⭐ 0  🗣 Rust  📅 2026-11-29
+     🔗 https://github.com/Stoocea/PPL-bypass-example
+     📝 通过样例驱动物理内存读绕过PPL防护，以解析lsass凭据为例
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 tejaswinit11/Car_Black_Box
+     ⭐ 0  🗣 SWIG  📅 2026-11-29
+     🔗 https://github.com/tejaswinit11/Car_Black_Box
+     📝 Car Black box (EDR) using PIC16F877A Microcontroller and Embedded C
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 diyabhatt0987-crypto/payload
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/diyabhatt0987-crypto/payload
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 jurasCode/jurascodec
+     ⭐ 0  🗣 TypeScript  📅 2026-11-29
+     🔗 https://github.com/jurasCode/jurascodec
+     📝 JurasCodec — нелинейный видеоредактор для macOS (React + shadcn/ui + Tauri)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 serv-8/serv8-secops
+     ⭐ 0  🗣 Rust  📅 2026-11-28
+     🔗 https://github.com/serv-8/serv8-secops
+     📝 (nessuna descrizione)
+     🏷  apache-license, containment, incident-response, iso-27001, it-service-management, itsm, post-quantum-cryptography, pqc, rust, security-incident, security-operations, serv8
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 NotZay/jacksonville-budget-challenge-
+     ⭐ 1  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/NotZay/jacksonville-budget-challenge-
+     📝 An independent civic education and municipal budget scenario-modeling tool exami…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 kbwook/galaxyPods
+     ⭐ 0  🗣 Kotlin  📅 2026-11-28
+     🔗 https://github.com/kbwook/galaxyPods
+     📝 GalaxyPods Android app for AirPods with Light Glass UI, advanced device settings…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Vinicius-hash61/malware-simulado-python
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/Vinicius-hash61/malware-simulado-python
+     📝 Ransomware e keylogger simulados em Python (Fernet, pynput), com reflexao de def…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 episki/sensor
+     ⭐ 0  🗣 Go  📅 2026-11-28
+     🔗 https://github.com/episki/sensor
+     📝 episki sensor: open-source endpoint program that reports device posture and inve…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Michaelhoang8/endpoint-investigation-lab
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/Michaelhoang8/endpoint-investigation-lab
+     📝 Defensive security portfolio using captured research telemetry: normalized endpo…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 peace07xp/ai-phishing-edr-prototype
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/peace07xp/ai-phishing-edr-prototype
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 The-Jedi-501/Understanding-the-danger-of-malware-in-a-fun-environment
+     ⭐ 0  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/The-Jedi-501/Understanding-the-danger-of-malware-in-a-fun-environment
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 theekshana623/theekshana623
+     ⭐ 1  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/theekshana623/theekshana623
+     📝 Offensive security researcher focused on low-level system auditing — finding and…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix
+     ⭐ 0  🗣 C++  📅 2026-11-29
+     🔗 https://github.com/edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix
+     📝 Unofficial MSR HD Windows PC port by edremix. ROM-free setup, HD vehicle/menu te…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 IYADH-74/FOOL-PROOF
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/IYADH-74/FOOL-PROOF
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Anilkumar-potula/vm-dashboard-demo
+     ⭐ 0  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/Anilkumar-potula/vm-dashboard-demo
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 MikeRiveira/endpoint-compliance-report
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/MikeRiveira/endpoint-compliance-report
+     📝 Turn any RMM or MDM device export into one patch, antivirus, encryption and OS-s…
+     🏷  compliance, endpoint-management, intune, patch-management, python, rmm
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 ezequieldevmktdigital-crypto/Malware-Simulation-Python-lab
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/ezequieldevmktdigital-crypto/Malware-Simulation-Python-lab
+     📝 Desenvolvendo projeto de simulação de malware com Python, para entender como fun…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Citadel-Protection/Security-Tool
+     ⭐ 0  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/Citadel-Protection/Security-Tool
+     📝 hi
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Bhavishraavi/soc-triage-agent
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/Bhavishraavi/soc-triage-agent
+     📝 Guardrailed SOC alert triage & MITRE ATT&CK agent with log-injection sanitizatio…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 mujtaba1821/control-assurance
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/mujtaba1821/control-assurance
+     📝 GRC automation: 10 NIST CSF 2.0 controls tested against 720 items of evidence, t…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Tabiuq/Incident-response-simulation
+     ⭐ 0  🗣 HTML  📅 2026-11-28
+     🔗 https://github.com/Tabiuq/Incident-response-simulation
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 TGBox/WartungsWiesel
+     ⭐ 0  🗣 C#  📅 2026-11-28
+     🔗 https://github.com/TGBox/WartungsWiesel
+     📝 Ein Programm für SupportMitarbeiter, mit dem sie bei Kunden per Fernwartung schn…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 jeremy1392/LotAGuard
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/jeremy1392/LotAGuard
+     📝 Runtime security monitor bridging MCP JSON-RPC 2.0 and OS kernel telemetry (Linu…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 tuasikal/NotPetya-Reverse-Engineering
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/tuasikal/NotPetya-Reverse-Engineering
+     📝 Static binary reverse engineering notes, PE structure inspection, and detection …
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Alparslan-Kaya878/Alparslan-Kaya878
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/Alparslan-Kaya878/Alparslan-Kaya878
+     📝 Cyber Security Portfolio | Technical Skills and Hands-on Security Projects
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 raikjsilva-cloud/Malware_Ransoware_Keylogger
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/raikjsilva-cloud/Malware_Ransoware_Keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 heythem-ld0/heythem-ld0
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/heythem-ld0/heythem-ld0
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 alif-primary/HELI_BOARD
+     ⭐ 0  🗣 Kotlin  📅 2026-11-28
+     🔗 https://github.com/alif-primary/HELI_BOARD
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 ricardoshuree/pedalAtalho
+     ⭐ 0  🗣 C#  📅 2026-11-28
+     🔗 https://github.com/ricardoshuree/pedalAtalho
+     📝 transforma atalho do pedal footswitch ("1") em qualquer outro atalho para window…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 sanyokkua/hp7-dh-part2-x360-port
+     ⭐ 0  🗣 C++  📅 2026-11-28
+     🔗 https://github.com/sanyokkua/hp7-dh-part2-x360-port
+     📝 Harry Potter and the Deathly Hallows – Part 2 (Xbox 360) as a native macOS app f…
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 Shogunyt19/EDR-LITE
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/Shogunyt19/EDR-LITE
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 avadhutGit97/ThamesVape
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/avadhutGit97/ThamesVape
+     📝 This is website for thames vape , with all the product 
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 RodrigoMS/Cybersecurity-Ransomware-and-Keylogger
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/RodrigoMS/Cybersecurity-Ransomware-and-Keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 reginaldnathaniel779-sudo/edris-Sam-enterprice
+     ⭐ 0  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/reginaldnathaniel779-sudo/edris-Sam-enterprice
+     📝 official website for EDRIS SAM ENTERPRISE
+     🏷  —
+[2026-11-29 06:07:03 UTC] [NEW]   🆕 📦 ProjectZeroDays/HIVE
+     ⭐ 0  🗣 Go  📅 2026-11-28
+     🔗 https://github.com/ProjectZeroDays/HIVE
+     📝 Self-hosted, goal-driven penetration testing platform in Go & Next.js with dual …
+     🏷  —
+[2026-11-29 06:07:03 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2026-11-29 06:07:03 UTC] [UPD]   📢 📦 justsean9/soclens
+     ⭐ 2  🗣 Python  📅 2026-11-25
+     🔗 https://github.com/justsean9/soclens
+     📝 Local-first, decentralized agentic SOC workbench (Web UI & CLI) for Splunk ES, S…
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-11-29 06:07:03 UTC] [UPD]   📢 📦 dotrungquan/dotrungquan
+     ⭐ 0  🗣 N/A  📅 2026-11-27
+     🔗 https://github.com/dotrungquan/dotrungquan
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-29 06:07:03 UTC] [UPD]   📢 📦 nyameay33-stack/blue-team-ai-lab
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/nyameay33-stack/blue-team-ai-lab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-29 06:07:03 UTC] [UPD]   📢 📦 JuicyPasta/jetcalm-data
+     ⭐ 0  🗣 Python  📅 2026-11-23
+     🔗 https://github.com/JuicyPasta/jetcalm-data
+     📝 Turbulence forecast tiles for Jetcalm, built hourly from public NOAA data (WAFS …
+     🏷  —
+     🔄 Motivo: repo recente (6gg)
+[2026-11-29 06:07:03 UTC] [UPD]   📢 📦 suservu123/dx12-metal
+     ⭐ 0  🗣 C++  📅 2026-11-28
+     🔗 https://github.com/suservu123/dx12-metal
+     📝 Play Windows DirectX 12 games on Apple Silicon: Direct3D 12 -> Metal 4 with Meta…
+     🏷  apple-silicon, directx12, macos-gaming, metal, metalfx, unreal-engine, wine
+     🔄 Motivo: repo recente (0gg)
+[2026-11-29 06:07:03 UTC] [INFO] Query: 'kernel-exploit'
+[2026-11-29 06:07:03 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-11-29 06:07:05 UTC] [INFO]   → 11 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-29 06:07:05 UTC] [NEW]   🆕 2 NUOVI repository:
+[2026-11-29 06:07:05 UTC] [NEW]   🆕 📦 hoanganhry/appiosv2
+     ⭐ 0  🗣 Swift  📅 2026-11-29
+     🔗 https://github.com/hoanganhry/appiosv2
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:05 UTC] [NEW]   🆕 📦 taoeffect/trulyfoss.com
+     ⭐ 1  🗣 N/A  📅 2026-11-28
+     🔗 https://github.com/taoeffect/trulyfoss.com
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-29 06:07:05 UTC] [UPD]   📢 3 repository AGGIORNATI:
+[2026-11-29 06:07:05 UTC] [UPD]   📢 📦 nari2122mh-design/matino-x
+     ⭐ 0  🗣 Swift  📅 2026-11-27
+     🔗 https://github.com/nari2122mh-design/matino-x
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-11-29 06:07:05 UTC] [UPD]   📢 📦 Piggywu981/leonida-ps5-backport
+     ⭐ 0  🗣 Python  📅 2026-11-28
+     🔗 https://github.com/Piggywu981/leonida-ps5-backport
+     📝 Technical notes on the Leonida-title PS5 backport image, firmware constraints an…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-29 06:07:05 UTC] [UPD]   📢 📦 samir07beep/ios-keychain-chain
+     ⭐ 0  🗣 JavaScript  📅 2026-11-28
+     🔗 https://github.com/samir07beep/ios-keychain-chain
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-11-29 06:07:05 UTC] [INFO] ============================================================
+[2026-11-29 06:07:05 UTC] [INFO] Completato — 41 nuovi, 10 aggiornati, 0 errori
+[2026-11-29 06:07:05 UTC] [INFO] ============================================================
