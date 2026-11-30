@@ -148837,3 +148837,331 @@
 [2026-11-29 20:02:35 UTC] [INFO] ============================================================
 [2026-11-29 20:02:35 UTC] [INFO] Completato — 49 nuovi, 7 aggiornati, 0 errori
 [2026-11-29 20:02:35 UTC] [INFO] ============================================================
+[2026-11-30 06:47:45 UTC] [INFO] ============================================================
+[2026-11-30 06:47:45 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-11-30 06:47:45 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-11-30 06:47:45 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-11-30 06:47:45 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-11-30 06:47:45 UTC] [INFO] Token GitHub: ✓ presente
+[2026-11-30 06:47:45 UTC] [INFO] ============================================================
+[2026-11-30 06:47:45 UTC] [INFO] Query: 'byovd-killers'
+[2026-11-30 06:47:45 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-11-30 06:47:47 UTC] [INFO]   → 5 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-30 06:47:47 UTC] [NEW]   🆕 3 NUOVI repository:
+[2026-11-30 06:47:47 UTC] [NEW]   🆕 📦 SecTrollz/catch-em-all
+     ⭐ 0  🗣 PowerShell  📅 2026-11-29
+     🔗 https://github.com/SecTrollz/catch-em-all
+     📝 Pokemon themed, malicous driver hunting edition.
+     🏷  —
+[2026-11-30 06:47:47 UTC] [NEW]   🆕 📦 RodolfoXiloj/dbd-auditoria-torneo
+     ⭐ 0  🗣 C#  📅 2026-11-29
+     🔗 https://github.com/RodolfoXiloj/dbd-auditoria-torneo
+     📝 Auditoria anti-trampas de solo lectura para torneos de Dead by Daylight (PowerSh…
+     🏷  —
+[2026-11-30 06:47:47 UTC] [NEW]   🆕 📦 hartescout/security-interview-prep
+     ⭐ 0  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/hartescout/security-interview-prep
+     📝 Security interview prep notes (Windows internals, reverse engineering, tradecraf…
+     🏷  —
+[2026-11-30 06:47:47 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-11-30 06:47:47 UTC] [UPD]   📢 📦 ddukbg/devsecops.kr
+     ⭐ 0  🗣 Shell  📅 2026-11-26
+     🔗 https://github.com/ddukbg/devsecops.kr
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-11-30 06:47:47 UTC] [INFO] Query: 'edr-evasion'
+[2026-11-30 06:47:47 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-11-30 06:47:50 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 43 NUOVI repository:
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 rmarchei/solis-lite-linux
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/rmarchei/solis-lite-linux
+     📝 Running Debian 13 (with Linux 7.3.6) on a Skyroam (SIMO) Solis Lite (S018L / Med…
+     🏷  arm, debian, embedded-linux, linux, mainline-linux, mediatek, mt6739, reverse-engineering, skyroam, solis-lite
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 PCTEJA/winservices
+     ⭐ 0  🗣 TypeScript  📅 2026-11-30
+     🔗 https://github.com/PCTEJA/winservices
+     📝 WinServices — Windows real-time AI assistant: screenshot + voice Q&A with GPT-5.…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 dev1lsconf/devos
+     ⭐ 0  🗣 TypeScript  📅 2026-11-30
+     🔗 https://github.com/dev1lsconf/devos
+     📝 devOS: browser-first Linux desktop powered by unkernel (WebAssembly)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 ihsbramn/anti-rea
+     ⭐ 0  🗣 TypeScript  📅 2026-11-30
+     🔗 https://github.com/ihsbramn/anti-rea
+     📝 Benchmark-driven anti-reverse-engineering lab: apply composable protections to s…
+     🏷  anti-reverse-engineering, benchmark, binary-analysis, ghidra, mcp, obfuscation, reverse-engineering, rizin, security-research, typescript
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 DengShunChen/AI-Agent-Defender
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/DengShunChen/AI-Agent-Defender
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 ronnielige/VideoCompareTool
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/ronnielige/VideoCompareTool
+     📝 A tool to compare a set of videos
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 bibigantz/Aurora-IR-Multiplayer-AI
+     ⭐ 0  🗣 JavaScript  📅 2026-11-29
+     🔗 https://github.com/bibigantz/Aurora-IR-Multiplayer-AI
+     📝 Aurora Incident Response v2.0 — Multi-analyst WAL collaboration, Local LLM foren…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 kai-zeur/win-audit
+     ⭐ 0  🗣 PowerShell  📅 2026-11-30
+     🔗 https://github.com/kai-zeur/win-audit
+     📝 Audit de securite et d'ecarts de configuration Windows en lecture seule (PowerSh…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 VictorHonma/simulacao-ransomware-keylogger-python
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/VictorHonma/simulacao-ransomware-keylogger-python
+     📝 Simulação educacional de Ransomware e Keylogger em Python.
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Angell-codes/p53-martini
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/Angell-codes/p53-martini
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Dicklesworthstone/franken_oil_refining
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/Dicklesworthstone/franken_oil_refining
+     📝 Plan and dependency-graphed implementation beads for FrankenOilRefining (FORL): …
+     🏷  agent-evaluation, ai-agents, beads, chemical-engineering, energy, gym-environment, oil-refining, operations-research, petroleum, process-simulation, refinery, rust, simulation, software-planning
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Kamalpreet07/Daily_Diary
+     ⭐ 0  🗣 N/A  📅 2026-11-30
+     🔗 https://github.com/Kamalpreet07/Daily_Diary
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 ACRT-EVAL/fleet-114-cr4
+     ⭐ 0  🗣 Go  📅 2026-11-30
+     🔗 https://github.com/ACRT-EVAL/fleet-114-cr4
+     📝 Open device management
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 samuelroyx/Ransomware-Detection-Response-System
+     ⭐ 0  🗣 Dockerfile  📅 2026-11-30
+     🔗 https://github.com/samuelroyx/Ransomware-Detection-Response-System
+     📝 A defensive Python application that detects ransomware-like behavior in real tim…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 ctripodi/LG-S60TR-Soundbar
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/ctripodi/LG-S60TR-Soundbar
+     📝 LG S60TR Soundbar HA
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Nhan-Laptop/Ph-t-hi-n-Persistence-qua-WMI-Event-Subscription
+     ⭐ 0  🗣 N/A  📅 2026-11-30
+     🔗 https://github.com/Nhan-Laptop/Ph-t-hi-n-Persistence-qua-WMI-Event-Subscription
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 shashankkongara/isa-player-mac
+     ⭐ 0  🗣 Swift  📅 2026-11-29
+     🔗 https://github.com/shashankkongara/isa-player-mac
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 LogoRiderDescribe/edrazoyf
+     ⭐ 0  🗣 N/A  📅 2026-11-30
+     🔗 https://github.com/LogoRiderDescribe/edrazoyf
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 mkboch/SlideChain
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/mkboch/SlideChain
+     📝 SlideChain: Verifiable Semantic Provenance for Multimodal Lecture Artifacts
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Davidsa515/CySA-CS0-004-home-soc-lab
+     ⭐ 0  🗣 N/A  📅 2026-11-29
+     🔗 https://github.com/Davidsa515/CySA-CS0-004-home-soc-lab
+     📝 Notes & Labwork
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 horaciolidity/shield-master
+     ⭐ 0  🗣 TypeScript  📅 2026-11-30
+     🔗 https://github.com/horaciolidity/shield-master
+     📝 shield master
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 atharvakanekar22-dev/mirage-mesh-dash
+     ⭐ 0  🗣 TypeScript  📅 2026-11-30
+     🔗 https://github.com/atharvakanekar22-dev/mirage-mesh-dash
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 manpreet-singh11/ThreatIntelligenceAggregator
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/manpreet-singh11/ThreatIntelligenceAggregator
+     📝 Deterministic Non-AI Threat Intelligence Aggregator, Cross-Feed IOC Correlator, …
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 PowerBeef/x-metal
+     ⭐ 0  🗣 Shell  📅 2026-11-30
+     🔗 https://github.com/PowerBeef/x-metal
+     📝 X-Metal — Ground-up Xbox 360 emulator engineered natively for Apple Silicon, mac…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 wildwoodai/apple-silicon-playback-benchmark
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/wildwoodai/apple-silicon-playback-benchmark
+     📝 Open-source black-box media playback benchmark suite for Apple Silicon macOS vid…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 edremix/Dr-Mario-Miracle-Cure-3DS-HD-PC-Port-by-edremix
+     ⭐ 0  🗣 Kotlin  📅 2026-11-29
+     🔗 https://github.com/edremix/Dr-Mario-Miracle-Cure-3DS-HD-PC-Port-by-edremix
+     📝 Citra-based Dr. Mario: Miracle Cure HD for Windows and Android. ROM-free import …
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Alparslan-Kaya878/sophos-edr-security-lab
+     ⭐ 0  🗣 N/A  📅 2026-11-30
+     🔗 https://github.com/Alparslan-Kaya878/sophos-edr-security-lab
+     📝 Hands-on Sophos Central EDR security lab covering endpoint protection, applicati…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Sparsh-khanal75/beaconhunt
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/Sparsh-khanal75/beaconhunt
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 edremix/GOAL-Amiga-PC-Port-by-edremix
+     ⭐ 0  🗣 N/A  📅 2026-11-29
+     🔗 https://github.com/edremix/GOAL-Amiga-PC-Port-by-edremix
+     📝 GOAL! Amiga PC-Port by edremix — Windows and Android. Without-ROM editions only;…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 RingOrdinaryGate/edrcegzy
+     ⭐ 0  🗣 N/A  📅 2026-11-30
+     🔗 https://github.com/RingOrdinaryGate/edrcegzy
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 Stephen-T-Homick/idp-lab
+     ⭐ 0  🗣 Shell  📅 2026-11-30
+     🔗 https://github.com/Stephen-T-Homick/idp-lab
+     📝 Local-only home security lab in layers: self-hosted IdP (Authentik) + Okta, Wazu…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 phspagiari/onair
+     ⭐ 0  🗣 Go  📅 2026-11-29
+     🔗 https://github.com/phspagiari/onair
+     📝 Who holds the camera, and what else is on — a read-only terminal view for macOS.
+     🏷  camera, cli, golang, macos, mdm, privacy, security, tui
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 sjoshi-G/Datacom_cybersecurity_job_simulation
+     ⭐ 0  🗣 N/A  📅 2026-11-29
+     🔗 https://github.com/sjoshi-G/Datacom_cybersecurity_job_simulation
+     📝 Forage job simulation deliverables: ransomware breach impact analysis and a cybe…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 6d61740d0a/soc-triage
+     ⭐ 0  🗣 Java  📅 2026-11-29
+     🔗 https://github.com/6d61740d0a/soc-triage
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 rumaiiis/soc-metrics-tracker
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/rumaiiis/soc-metrics-tracker
+     📝 SOC performance metrics calculator with MTTD, MTTR, false positive rate, and HTM…
+     🏷  cybersecurity, detection-engineering, incident-response, metrics, python, soc
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 gabrielaleonel/simulador-malware-python
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/gabrielaleonel/simulador-malware-python
+     📝 Projeto educacional DIO/Santander Cibersegurança: simulação em Python de ransomw…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 hartescout/security-interview-prep
+     ⭐ 0  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/hartescout/security-interview-prep
+     📝 Security interview prep notes (Windows internals, reverse engineering, tradecraf…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 mohamedramda2510-star/The-Report-II-Blue-Team-labs-online-
+     ⭐ 0  🗣 N/A  📅 2026-11-29
+     🔗 https://github.com/mohamedramda2510-star/The-Report-II-Blue-Team-labs-online-
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 mohammedyusuf2443/windows-persistence-detection-lab
+     ⭐ 0  🗣 N/A  📅 2026-11-29
+     🔗 https://github.com/mohammedyusuf2443/windows-persistence-detection-lab
+     📝 Simulated attack chain against an isolated Windows10 lab, detected and mapped to…
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 elkhantachrajae/edrive-interventions
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/elkhantachrajae/edrive-interventions
+     📝 edrive-interventions : odoo module
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 JovanioOliveira/simulacao-malware-python
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/JovanioOliveira/simulacao-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 dan2022005/Multi-Agent-SOAR-Wazuh-n8n
+     ⭐ 1  🗣 N/A  📅 2026-11-29
+     🔗 https://github.com/dan2022005/Multi-Agent-SOAR-Wazuh-n8n
+     📝 Hệ thống SOAR đa tác tử AI tích hợp Wazuh SIEM, n8n và Anthropic Claude giúp tự …
+     🏷  —
+[2026-11-30 06:47:50 UTC] [NEW]   🆕 📦 HanpuLi/LumenDisplay
+     ⭐ 0  🗣 Swift  📅 2026-11-29
+     🔗 https://github.com/HanpuLi/LumenDisplay
+     📝 Menu-bar display manager for Apple Silicon Macs: native, DDC/CI and software bri…
+     🏷  apple-silicon, ddc, display, hdr, hidpi, macos, menubar, swift
+[2026-11-30 06:47:50 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2026-11-30 06:47:50 UTC] [UPD]   📢 📦 kenneykun/dual-bt-stereo
+     ⭐ 0  🗣 Python  📅 2026-11-29
+     🔗 https://github.com/kenneykun/dual-bt-stereo
+     📝 任意两只音箱拼成真正的左右声道 · 蓝牙 / USB / 3.5mm 自由组合 · Stereo bridge for Windows 10/11 — Blue…
+     🏷  audio, audio-processing, bluetooth, customtkinter, loopback, python, speakers, stereo, wasapi, windows
+     🔄 Motivo: repo recente (0gg) | nuovi topic: wasapi, windows, stereo, speakers, customtkinter, audio-processing, bluetooth, loopback, python, audio
+[2026-11-30 06:47:50 UTC] [UPD]   📢 📦 PietHugen/temperatuur
+     ⭐ 0  🗣 Python  📅 2026-11-27
+     🔗 https://github.com/PietHugen/temperatuur
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-11-30 06:47:50 UTC] [UPD]   📢 📦 Cormier-Solutions-LLC/all-os-openedr
+     ⭐ 0  🗣 C++  📅 2026-11-26
+     🔗 https://github.com/Cormier-Solutions-LLC/all-os-openedr
+     📝 Free cross-platform OpenEDR development and Wazuh integration under the Comodo A…
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-11-30 06:47:50 UTC] [UPD]   📢 📦 Bekir5959/OpenAV
+     ⭐ 0  🗣 Rust  📅 2026-11-28
+     🔗 https://github.com/Bekir5959/OpenAV
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-30 06:47:50 UTC] [UPD]   📢 📦 suservu123/dx12-metal
+     ⭐ 0  🗣 C++  📅 2026-11-28
+     🔗 https://github.com/suservu123/dx12-metal
+     📝 Play Windows DirectX 12 games on Apple Silicon: Direct3D 12 -> Metal 4 with Meta…
+     🏷  apple-silicon, directx12, macos-gaming, metal, metalfx, unreal-engine, wine
+     🔄 Motivo: repo recente (1gg)
+[2026-11-30 06:47:50 UTC] [UPD]   📢 📦 episki/sensor
+     ⭐ 0  🗣 Go  📅 2026-11-28
+     🔗 https://github.com/episki/sensor
+     📝 episki sensor: open-source endpoint program that reports device posture and inve…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-11-30 06:47:50 UTC] [INFO] Query: 'kernel-exploit'
+[2026-11-30 06:47:50 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-11-30 06:47:52 UTC] [INFO]   → 16 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-11-30 06:47:52 UTC] [NEW]   🆕 5 NUOVI repository:
+[2026-11-30 06:47:52 UTC] [NEW]   🆕 📦 apollen27983/2026_black_friday
+     ⭐ 0  🗣 Python  📅 2026-11-30
+     🔗 https://github.com/apollen27983/2026_black_friday
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:52 UTC] [NEW]   🆕 📦 26medias/sandbox-desk
+     ⭐ 0  🗣 Rust  📅 2026-11-30
+     🔗 https://github.com/26medias/sandbox-desk
+     📝 Clone and run untrusted code in gVisor sandboxes, and see every outbound call. T…
+     🏷  gvisor, malware-analysis, mitmproxy, sandbox, security, tauri
+[2026-11-30 06:47:52 UTC] [NEW]   🆕 📦 therealcoiffeur/Blogposts
+     ⭐ 0  🗣 N/A  📅 2026-11-30
+     🔗 https://github.com/therealcoiffeur/Blogposts
+     📝 Blogposts published on my websites.
+     🏷  —
+[2026-11-30 06:47:52 UTC] [NEW]   🆕 📦 Rikee5/ps4
+     ⭐ 0  🗣 HTML  📅 2026-11-29
+     🔗 https://github.com/Rikee5/ps4
+     📝 RIKE // PS4 HOSTS - PS4 jailbreak host with GoldHEN
+     🏷  —
+[2026-11-30 06:47:52 UTC] [NEW]   🆕 📦 eerinessofsilence/darktide
+     ⭐ 0  🗣 JavaScript  📅 2026-11-29
+     🔗 https://github.com/eerinessofsilence/darktide
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-11-30 06:47:52 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-11-30 06:47:52 UTC] [UPD]   📢 📦 nari2122mh-design/matino-x
+     ⭐ 0  🗣 Swift  📅 2026-11-27
+     🔗 https://github.com/nari2122mh-design/matino-x
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-11-30 06:47:52 UTC] [INFO] ============================================================
+[2026-11-30 06:47:52 UTC] [INFO] Completato — 51 nuovi, 8 aggiornati, 0 errori
+[2026-11-30 06:47:52 UTC] [INFO] ============================================================
