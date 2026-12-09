@@ -153492,3 +153492,322 @@
 [2026-12-08 17:48:34 UTC] [INFO] ============================================================
 [2026-12-08 17:48:34 UTC] [INFO] Completato — 72 nuovi, 2 aggiornati, 0 errori
 [2026-12-08 17:48:34 UTC] [INFO] ============================================================
+[2026-12-09 03:22:04 UTC] [INFO] ============================================================
+[2026-12-09 03:22:04 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-09 03:22:04 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-09 03:22:04 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-09 03:22:04 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-09 03:22:04 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-09 03:22:04 UTC] [INFO] ============================================================
+[2026-12-09 03:22:04 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-09 03:22:04 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-09 03:22:06 UTC] [INFO]   → 7 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-09 03:22:06 UTC] [NEW]   🆕 2 NUOVI repository:
+[2026-12-09 03:22:06 UTC] [NEW]   🆕 📦 nadsec-labs/NADSEC-BLUEOPS
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/nadsec-labs/NADSEC-BLUEOPS
+     📝 Defensive Security Engineering Detect · Investigate · Respond
+     🏷  —
+[2026-12-09 03:22:06 UTC] [NEW]   🆕 📦 blirfbla-lab/cryptie
+     ⭐ 0  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/blirfbla-lab/cryptie
+     📝 the public readme for a FUD i created. the code to the fud is not, and will neve…
+     🏷  —
+[2026-12-09 03:22:06 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-09 03:22:06 UTC] [UPD]   📢 📦 DesignByH/MT-IAMC-VFlow-UMA-study
+     ⭐ 1  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/DesignByH/MT-IAMC-VFlow-UMA-study
+     📝 Zero-plaintext pure user-mode RAM crypto (0/8 infostealer leaks, 4.05 GB/s, 38.5…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-09 03:22:06 UTC] [UPD]   📢 📦 davielsant/santalla-av
+     ⭐ 0  🗣 C#  📅 2026-12-08
+     🔗 https://github.com/davielsant/santalla-av
+     📝 Antivirus complementario para Windows 11/10 (C#/.NET 10): motor propio multicapa…
+     🏷  antivirus, clamav, csharp, dotnet, malware-detection, sqlite, threat-intelligence, virustotal, windows, yara
+     🔄 Motivo: repo recente (0gg)
+[2026-12-09 03:22:06 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-09 03:22:06 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-09 03:22:09 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 46 NUOVI repository:
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 MarceloCastroTI/MarceloCastroTI
+     ⭐ 0  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/MarceloCastroTI/MarceloCastroTI
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 nadsec-labs/NADSEC-BLUEOPS
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/nadsec-labs/NADSEC-BLUEOPS
+     📝 Defensive Security Engineering Detect · Investigate · Respond
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 fengh7097-ux/DVProbe
+     ⭐ 0  🗣 Swift  📅 2026-12-09
+     🔗 https://github.com/fengh7097-ux/DVProbe
+     📝 iPhone 杜比视界最小测试：光鸭设备授权、FFmpeg 解封装、libdovi、VideoToolbox 与系统显示层
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 dizthebot/emp3r0r_2
+     ⭐ 0  🗣 Go  📅 2026-12-09
+     🔗 https://github.com/dizthebot/emp3r0r_2
+     📝 [hub-preserve source-id=236146680] jm33-m0/emp3r0r
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 nathangroup02/trellix-xdr
+     ⭐ 0  🗣 Rust  📅 2026-12-09
+     🔗 https://github.com/nathangroup02/trellix-xdr
+     📝 Trellix Xdr monitors endpoint, network and email telemetry on Windows 10/11 thro…
+     🏷  desktop-app, productivity, software, software-engineering, trellix-xdr, trellix-xdr-download, trellix-xdr-free, trellix-xdr-installer, trellix-xdr-setup, trellix-xdr-windows, windows, windows-10, windows-11, windows-app
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 dreaming66/orbit-play-android
+     ⭐ 1  🗣 HTML  📅 2026-12-08
+     🔗 https://github.com/dreaming66/orbit-play-android
+     📝 Android PS5/PS4 Remote Play client combining Orbit Play / Orbit Link with the na…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 BLuef0x27/vulnerator-detection-kit
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/BLuef0x27/vulnerator-detection-kit
+     📝 Detection & deception content for catching vulnerator-ai and other autonomous OO…
+     🏷  ai-security, blue-team, deception, detection-engineering, honeypot, incident-response, llm-security, mcp, modsecurity, sigma, suricata, threat-detection
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 Polinafoster/eset-endpoint-protection-12
+     ⭐ 0  🗣 Rust  📅 2026-12-09
+     🔗 https://github.com/Polinafoster/eset-endpoint-protection-12
+     📝 Eset Endpoint Protection 12 on Windows 10/11 blocks malware with ESET LiveGrid c…
+     🏷  data-protection, endpoint, endpoint-management, endpoint-protection, endpoint-security, eset-endpoint-protection-12, eset-endpoint-protection-12-download, eset-endpoint-protection-12-free, eset-endpoint-protection-12-installer, eset-endpoint-protection-12-setup, eset-endpoint-protection-12-windows, protection, windows, windows-10
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 Dungk09/malwarebytes-premium-business-5
+     ⭐ 0  🗣 Rust  📅 2026-12-09
+     🔗 https://github.com/Dungk09/malwarebytes-premium-business-5
+     📝 Malwarebytes Premium Business 5 protects Windows 10/11 endpoints through real-ti…
+     🏷  business, business-analytics, business-automation, business-card, business-knowledge, business-process, business-rules, business-whatsapp, malwarebytes, malwarebytes-mac, malwarebytes-pc, malwarebytes-premium-business-5, malwarebytes-premium-business-5-download, malwarebytes-premium-business-5-free, malwarebytes-premium-business-5-installer, malwarebytes-premium-business-5-setup, malwarebytes-premium-business-5-windows, malwarebytes-setup, malwarebytes-tools, malwarebytes-x64
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 hongsingh19/mcafee-mvision-business
+     ⭐ 0  🗣 Rust  📅 2026-12-09
+     🔗 https://github.com/hongsingh19/mcafee-mvision-business
+     📝 Mcafee Mvision Business on Windows 10/11 monitors endpoint threats in real time,…
+     🏷  business, business-analytics, business-automation, business-card, business-intelligence, business-knowledge, business-process, business-rules, business-whatsapp, business-whatsapp-api, businessintelligence, mcafee, mcafee-mvision-business, mcafee-mvision-business-download, mcafee-mvision-business-free, mcafee-mvision-business-installer, mcafee-mvision-business-setup, mcafee-mvision-business-windows, mcafee-total-protection, mcafee-total-protection-mac
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 cngpu/zw810e-infra
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/cngpu/zw810e-infra
+     📝 Production open-source infrastructure toolkit for Alibaba T-Head Zhenwu 810E (PP…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 carolbarbosa101/soc-incident-response-mfa-fatigue
+     ⭐ 0  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/carolbarbosa101/soc-incident-response-mfa-fatigue
+     📝 SOC Analyst case study: multi-source log correlation, MITRE ATT&CK mapping, and …
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 all4nfr4g4/simulando-malware-python-dio
+     ⭐ 0  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/all4nfr4g4/simulando-malware-python-dio
+     📝 Laboratório educacional DIO: ransomware e keylogger simulados em Python, com sal…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 Nshivareddy05/Sentil
+     ⭐ 0  🗣 Kotlin  📅 2026-12-09
+     🔗 https://github.com/Nshivareddy05/Sentil
+     📝  Privacy & Security Scanner – A smart security tool designed to detect hidden ca…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 mauriceeugene13/projects
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/mauriceeugene13/projects
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 AnjoMetraton/Open
+     ⭐ 0  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/AnjoMetraton/Open
+     📝 Sanitized OpenCode plugins + modifications package with complete documentation; …
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 clanker25/Anthropic-Cybersecurity-Skills
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/clanker25/Anthropic-Cybersecurity-Skills
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 blirfbla-lab/cryptie
+     ⭐ 0  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/blirfbla-lab/cryptie
+     📝 the public readme for a FUD i created. the code to the fud is not, and will neve…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 antwanvanderstap/sluis
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/antwanvanderstap/sluis
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 dwipham923/sophos-intercept-x-advanced
+     ⭐ 0  🗣 Rust  📅 2026-12-09
+     🔗 https://github.com/dwipham923/sophos-intercept-x-advanced
+     📝 Sophos Intercept X Advanced on Windows 10/11 blocks ransomware with CryptoGuard …
+     🏷  advanced, advanced-analytics, advanced-installer, advanced-obfuscator, advanced-optimizer, advanced-packaging, advanced-paste, advanced-rag, advancedeast, intercept, interception, interceptor, sophos, sophos-home, sophos-intercept-x-advanced, sophos-intercept-x-advanced-download, sophos-intercept-x-advanced-free, sophos-intercept-x-advanced-installer, sophos-intercept-x-advanced-setup, sophos-intercept-x-advanced-windows
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 yoshii861/reportinator
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/yoshii861/reportinator
+     📝 Security assessment report framework: online and air-gapped snapshot agents, 7 a…
+     🏷  cis-benchmarks, cvss, cybersecurity, flask, infosec, penetration-testing, pentest-report, python, security-assessment, vulnerability-assessment
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 teejay916/TryHackMe-Summit-Detection-Lab
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/teejay916/TryHackMe-Summit-Detection-Lab
+     📝 Purple-team detection engineering write-up climbing David J. Bianco's Pyramid of…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 firebytedeploy/malwarebytes-endpoint-protection-and-response
+     ⭐ 0  🗣 Rust  📅 2026-12-09
+     🔗 https://github.com/firebytedeploy/malwarebytes-endpoint-protection-and-response
+     📝 Malwarebytes Endpoint Protection And Response handles SOC and IT admin workflows…
+     🏷  endpoint, endpoint-management, endpoint-protection, endpoint-security, malwarebytes, malwarebytes-activated, malwarebytes-desktop, malwarebytes-endpoint-protection-and-response, malwarebytes-endpoint-protection-and-response-free, malwarebytes-mac, malwarebytes-official, malwarebytes-pc, malwarebytes-premium-activated, malwarebytes-premium-installer, malwarebytes-setup, malwarebytes-tools, malwarebytes-x64, protection, response, responses-api
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 rohanthmarem/streamloom
+     ⭐ 0  🗣 Swift  📅 2026-12-09
+     🔗 https://github.com/rohanthmarem/streamloom
+     📝 Real-time macOS video stream upscaling, frame interpolation, and EDR color enhan…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 drdrat/cs_eventgens
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/drdrat/cs_eventgens
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 sthavir007/lumen
+     ⭐ 0  🗣 Swift  📅 2026-12-08
+     🔗 https://github.com/sthavir007/lumen
+     📝 Unlock the XDR display's extra brightness on the Mac's brightness keys
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 RyanSousaa/simulacao-ransoware-keylogger-python
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/RyanSousaa/simulacao-ransoware-keylogger-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 Fengk65/trellix-endpoint-security
+     ⭐ 0  🗣 Rust  📅 2026-12-08
+     🔗 https://github.com/Fengk65/trellix-endpoint-security
+     📝 Trellix Endpoint Security (Windows 10/11 endpoint protection suite) blocks malwa…
+     🏷  endpoint, endpoint-management, endpoint-protection, endpoint-security, trellix-endpoint-security, trellix-endpoint-security-download, trellix-endpoint-security-free, trellix-endpoint-security-installer, trellix-endpoint-security-setup, trellix-endpoint-security-windows, windows, windows-10, windows-11, windows-app
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 Jian-powell202/kaspersky-endpoint-security-12
+     ⭐ 0  🗣 Rust  📅 2026-12-08
+     🔗 https://github.com/Jian-powell202/kaspersky-endpoint-security-12
+     📝 Kaspersky Endpoint Security 12 (Windows 10/11 endpoint protection suite) defends…
+     🏷  endpoint, endpoint-management, endpoint-security, kaspersky, kaspersky-2026, kaspersky-desktop, kaspersky-endpoint-security-12, kaspersky-endpoint-security-12-download, kaspersky-endpoint-security-12-free, kaspersky-endpoint-security-12-installer, kaspersky-endpoint-security-12-setup, kaspersky-endpoint-security-12-windows, kaspersky-free, kaspersky-full, kaspersky-latest, kaspersky-premium, kaspersky-pro, kaspersky-setup, kaspersky-standard, kaspersky-windows
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 smyrna-pergamum/anonymization-pseudonymization
+     ⭐ 1  🗣 PowerShell  📅 2026-12-08
+     🔗 https://github.com/smyrna-pergamum/anonymization-pseudonymization
+     📝 GDPR-compliant, fully local anonymization and pseudonymization of incident-respo…
+     🏷  agent-skills, anonymization, claude-code, dfir, dsgvo, forensics, gdpr, incident-response, logs, powershell, privacy, pseudonymization
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 feliperios-data/laboratorio-malware-simulado-defesa
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/feliperios-data/laboratorio-malware-simulado-defesa
+     📝 Projeto educacional da DIO para o curso Santander — simulação segura, em memória…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 xploiter123/Nullgate
+     ⭐ 0  🗣 C++  📅 2026-12-08
+     🔗 https://github.com/xploiter123/Nullgate
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 feliperios-data/relatorio-seguranca-simulado
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/feliperios-data/relatorio-seguranca-simulado
+     📝 Projeto prático desenvolvido para curso da DIO: relatório acadêmico simulado de …
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 carson-olaf/gaia-dr4-deep-dimming
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/carson-olaf/gaia-dr4-deep-dimming
+     📝 Deterministic Gaia DR4 white-dwarf deep-dimming search with independent DECam & …
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 ReifferHD/gspp-hostcheck
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/ReifferHD/gspp-hostcheck
+     📝 Prüft Linux-Server gegen Anforderungen des BSI Grundschutz++ und erzeugt Bericht…
+     🏷  audit, bsi, compliance-as-code, grundschutz, linux, oscal, security
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 sidneypsilva/dio-malware-simulation-python
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/sidneypsilva/dio-malware-simulation-python
+     📝 Simulação de Malwares em Python: Ransomware & Keylogger (Análise e Defesa)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 BobWithHuman/withhuman-enterprise
+     ⭐ 0  🗣 HTML  📅 2026-12-08
+     🔗 https://github.com/BobWithHuman/withhuman-enterprise
+     📝 WithHuman Enterprise: company central server release bundle, desktop viewer (Sec…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 jorgehenrique-sec/bluekit
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/jorgehenrique-sec/bluekit
+     📝 Blue team portátil: varredura defensiva somente leitura com nota de risco, relat…
+     🏷  appsec, blue-team, defensive-security, python, security-tools
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 DanielGodriNeto/honeyfile-guard
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/DanielGodriNeto/honeyfile-guard
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 BrunyTunes/malware-pcap-c2-investigation
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/BrunyTunes/malware-pcap-c2-investigation
+     📝 SOC network forensics investigation analyzing a real-world NetSupport RAT infect…
+     🏷  cybersecurity, dfir, incident-response, mitre-attack, network-forensics, pcap-analysis, soc-analyst, threat-hunting, wireshark
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 dgphaney-dev/dio-malware-defense-study
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/dgphaney-dev/dio-malware-defense-study
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 Busayo-O/Threat-Hunt-Wrong-Shell
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/Busayo-O/Threat-Hunt-Wrong-Shell
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 BMcGlo/BMcGlo
+     ⭐ 1  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/BMcGlo/BMcGlo
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 ruedajuanjo321-pixel/cybersecurity-portfolio
+     ⭐ 0  🗣 N/A  📅 2026-12-08
+     🔗 https://github.com/ruedajuanjo321-pixel/cybersecurity-portfolio
+     📝 Cybersecurity Portfolio by Juan José Mena: Python Automation, Blue Team SOC, API…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 abraham238990/Tutorial_GROMACS_transmembrana
+     ⭐ 0  🗣 Jupyter Notebook  📅 2026-12-08
+     🔗 https://github.com/abraham238990/Tutorial_GROMACS_transmembrana
+     📝 Este repositório contém um tutorial introdutório sobre simulações de dinâmica mo…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [NEW]   🆕 📦 SamyakGamre0/hybrid-cloud-layered-defense-blueprint
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/SamyakGamre0/hybrid-cloud-layered-defense-blueprint
+     📝 Comprehensive enterprise security architecture blueprint for hybrid cloud networ…
+     🏷  —
+[2026-12-09 03:22:09 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-09 03:22:09 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-09 03:22:09 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-09 03:22:11 UTC] [INFO]   → 27 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 6 NUOVI repository:
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 📦 Carloskun1/Prueba-nexthen
+     ⭐ 0  🗣 JavaScript  📅 2026-12-09
+     🔗 https://github.com/Carloskun1/Prueba-nexthen
+     📝 Next solo pruebas 
+     🏷  —
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 📦 Elhadidy55/0
+     ⭐ 0  🗣 JavaScript  📅 2026-12-08
+     🔗 https://github.com/Elhadidy55/0
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 📦 kiabi-design/NexHEN
+     ⭐ 0  🗣 C++  📅 2026-12-08
+     🔗 https://github.com/kiabi-design/NexHEN
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 📦 itsjustdeepred/tiz0wn-vetro-bridge
+     ⭐ 0  🗣 JavaScript  📅 2026-12-08
+     🔗 https://github.com/itsjustdeepred/tiz0wn-vetro-bridge
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 📦 M2WDOGPS4MAN/M2W.DOGMAN
+     ⭐ 0  🗣 JavaScript  📅 2026-12-08
+     🔗 https://github.com/M2WDOGPS4MAN/M2W.DOGMAN
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-09 03:22:11 UTC] [NEW]   🆕 📦 ConnorDev1337/agent-sandbox
+     ⭐ 0  🗣 Python  📅 2026-12-08
+     🔗 https://github.com/ConnorDev1337/agent-sandbox
+     📝 Hardened sandbox for LLM agents (seccomp + read-only root filesystem); outbound …
+     🏷  —
+[2026-12-09 03:22:11 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-09 03:22:11 UTC] [UPD]   📢 📦 Drmuji/joker-ps4
+     ⭐ 0  🗣 JavaScript  📅 2026-12-07
+     🔗 https://github.com/Drmuji/joker-ps4
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-09 03:22:11 UTC] [UPD]   📢 📦 dsancalm/ps5-force-120hz
+     ⭐ 0  🗣 C++  📅 2026-12-08
+     🔗 https://github.com/dsancalm/ps5-force-120hz
+     📝 Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. …
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-09 03:22:11 UTC] [INFO] ============================================================
+[2026-12-09 03:22:11 UTC] [INFO] Completato — 54 nuovi, 4 aggiornati, 0 errori
+[2026-12-09 03:22:11 UTC] [INFO] ============================================================
