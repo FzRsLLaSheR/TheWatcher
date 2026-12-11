@@ -154588,3 +154588,396 @@
 [2026-12-10 13:29:30 UTC] [INFO] ============================================================
 [2026-12-10 13:29:30 UTC] [INFO] Completato — 59 nuovi, 5 aggiornati, 0 errori
 [2026-12-10 13:29:30 UTC] [INFO] ============================================================
+[2026-12-11 08:57:45 UTC] [INFO] ============================================================
+[2026-12-11 08:57:45 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-11 08:57:45 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-11 08:57:45 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-11 08:57:45 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-11 08:57:45 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-11 08:57:45 UTC] [INFO] ============================================================
+[2026-12-11 08:57:45 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-11 08:57:45 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-11 08:57:47 UTC] [INFO]   → 1 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-11 08:57:47 UTC] [NEW]   🆕 1 NUOVI repository:
+[2026-12-11 08:57:47 UTC] [NEW]   🆕 📦 mbambosiphiwamandla-prog/byovdwatch
+     ⭐ 0  🗣 Python  📅 2026-12-10
+     🔗 https://github.com/mbambosiphiwamandla-prog/byovdwatch
+     📝 Detects signed-driver (BYOVD) AV-killers in Windows event logs and proves the de…
+     🏷  —
+[2026-12-11 08:57:47 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2026-12-11 08:57:47 UTC] [UPD]   📢 📦 ExSIEM/ExSIEM
+     ⭐ 1  🗣 TypeScript  📅 2026-12-04
+     🔗 https://github.com/ExSIEM/ExSIEM
+     📝 Main ExSIEM Repo
+     🏷  —
+     🔄 Motivo: repo recente (7gg)
+[2026-12-11 08:57:47 UTC] [UPD]   📢 📦 v8k6b2jjps-prog/KernelDriver
+     ⭐ 0  🗣 PowerShell  📅 2026-12-05
+     🔗 https://github.com/v8k6b2jjps-prog/KernelDriver
+     📝 KernelHelper Driver Project
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2026-12-11 08:57:47 UTC] [UPD]   📢 📦 mtbsk8/gv100-tuner-studio
+     ⭐ 1  🗣 N/A  📅 2026-12-09
+     🔗 https://github.com/mtbsk8/gv100-tuner-studio
+     📝 Windows tuning utility for NVIDIA Tesla V100 with real-time voltage/frequency cu…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-11 08:57:47 UTC] [UPD]   📢 📦 IHackPy/CyberFeed
+     ⭐ 0  🗣 JavaScript  📅 2026-12-07
+     🔗 https://github.com/IHackPy/CyberFeed
+     📝 Self-updating daily Cybersecurity & Threat Intelligence Brain Map aggregating CI…
+     🏷  ai-security, brainmap, cybersecurity, knowledge-graph, threat-intelligence
+     🔄 Motivo: repo recente (3gg)
+[2026-12-11 08:57:47 UTC] [UPD]   📢 📦 digital-bombyx/smoky
+     ⭐ 3  🗣 Rust  📅 2026-12-05
+     🔗 https://github.com/digital-bombyx/smoky
+     📝 Open-source on-demand antivirus for Windows: YARA and ClamAV file scanning plus …
+     🏷  antivirus, blue-team, clamav, dfir, incident-response, malware-detection, mitre-attack, persistence, rust, security-tools, tauri, threat-hunting, triage, windows, yara
+     🔄 Motivo: repo recente (5gg)
+[2026-12-11 08:57:47 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-11 08:57:47 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-11 08:57:50 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 45 NUOVI repository:
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 MWDLH/kaleidosec-dsh
+     ⭐ 0  🗣 Shell  📅 2026-12-11
+     🔗 https://github.com/MWDLH/kaleidosec-dsh
+     📝 dsh adapter for Kaleidosec: one Agent preset that makes the pentest judgment pro…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 madman4/edr
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/madman4/edr
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 sofiyanhaadi/synthlog
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/sofiyanhaadi/synthlog
+     📝 Synthetic vendor security logs for SIEM testing: YAML in, vendor-format log line…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 manoselva/nightmareeclipse-signdrop
+     ⭐ 0  🗣 C  📅 2026-12-11
+     🔗 https://github.com/manoselva/nightmareeclipse-signdrop
+     📝 Windows Common Log FileSystem Authentication 0day Local Privilege Escalation Vul…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 HARI1930/hari1930.github.io
+     ⭐ 0  🗣 HTML  📅 2026-12-11
+     🔗 https://github.com/HARI1930/hari1930.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 dkssudgo112/dynamic-immunity
+     ⭐ 1  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/dkssudgo112/dynamic-immunity
+     📝 Dynamic security for running servers and AI agents: an AI defender that blocks a…
+     🏷  ai-agents, ai-security, claude-code, llm-security, mcp, prompt-injection, python, runtime-security, security, waf
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 lizi1997/Grok-Editor-Shell
+     ⭐ 0  🗣 JavaScript  📅 2026-12-11
+     🔗 https://github.com/lizi1997/Grok-Editor-Shell
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 Badri2611/soc
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/Badri2611/soc
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 kense-labs/krun
+     ⭐ 1  🗣 Rust  📅 2026-12-11
+     🔗 https://github.com/kense-labs/krun
+     📝 Cross-platform microVM sandbox runtime
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 JoaoVictorKarline/JoaoVictorKarline
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/JoaoVictorKarline/JoaoVictorKarline
+     📝 Profile README
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 shaarkys/iiscream
+     ⭐ 0  🗣 PowerShell  📅 2026-12-11
+     🔗 https://github.com/shaarkys/iiscream
+     📝 Standalone PowerShell assessment for December 2026 IIS, HTTP.sys, and ASP.NET vu…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 LaceCelestia/switch-bt-controller
+     ⭐ 0  🗣 Rust  📅 2026-12-11
+     🔗 https://github.com/LaceCelestia/switch-bt-controller
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 ElvTech/alexis-varnier-cyber
+     ⭐ 0  🗣 Shell  📅 2026-12-11
+     🔗 https://github.com/ElvTech/alexis-varnier-cyber
+     📝 Alexis Varnier · Réseaux & cybersécurité : parcours, stage DSI (802.1X, SD-WAN),…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 hectormolgar/1112b1
+     ⭐ 0  🗣 HTML  📅 2026-12-11
+     🔗 https://github.com/hectormolgar/1112b1
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 p10057184-ship-it/MalwareGuardian-Offline-
+     ⭐ 0  🗣 C#  📅 2026-12-11
+     🔗 https://github.com/p10057184-ship-it/MalwareGuardian-Offline-
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 Ahmed-Emad-Nasr/cyber-defense-framework
+     ⭐ 0  🗣 HTML  📅 2026-12-11
+     🔗 https://github.com/Ahmed-Emad-Nasr/cyber-defense-framework
+     📝  Cyber Defense Framework — Built an offline-first cybersecurity training platfor…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 msageha/switch2-controller-api
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/msageha/switch2-controller-api
+     📝 Local REST API that drives a Nintendo Switch 2 as an emulated Pro Controller ove…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 devopscicd17/EDRNew
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/devopscicd17/EDRNew
+     📝 New EDR for Amazon Linux
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 bodaupender/pdf-malware-analysis
+     ⭐ 0  🗣 Python  📅 2026-12-10
+     🔗 https://github.com/bodaupender/pdf-malware-analysis
+     📝 Static, offline triage for suspicious PDF files. Parses bytes under hard limits …
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 JustEdrik/Edrik-links.github.io
+     ⭐ 0  🗣 HTML  📅 2026-12-10
+     🔗 https://github.com/JustEdrik/Edrik-links.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 JustEdrik/Edrik-shop.github.io
+     ⭐ 0  🗣 HTML  📅 2026-12-10
+     🔗 https://github.com/JustEdrik/Edrik-shop.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 NaiLuo003/CVE-2026-142748-NemesIIS-EXP
+     ⭐ 0  🗣 Python  📅 2026-12-10
+     🔗 https://github.com/NaiLuo003/CVE-2026-142748-NemesIIS-EXP
+     📝 CVE-2026-142748（NemesIIS）IIS + ASP.NET Framework 未授权远程代码执行利用工具。
+     🏷  cve, cve-2026-142748, exploit
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 willrochas/simulacao-malware-python-defesa
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/willrochas/simulacao-malware-python-defesa
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025
+     ⭐ 2  🗣 C#  📅 2026-12-11
+     🔗 https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025
+     📝 Windows Server 2012 でも利用可能な 暫定緊急パッチ「NemesIIS Guard」Windows IIS CVE-2026-142748 (…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 Null-Spectra/Debian_MF601STC
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/Null-Spectra/Debian_MF601STC
+     📝 Clean, pre-locked Debian Linux (6.6.0-msm8916) image, DTS, configs & hardware to…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 uddeshya-world/caveat
+     ⭐ 0  🗣 Go  📅 2026-12-11
+     🔗 https://github.com/uddeshya-world/caveat
+     📝 Re-check the excuses behind your security exceptions. Caveat turns each waiver, …
+     🏷  cisa-kev, cli, compliance, cyclonedx, devsecops, github-actions, golang, grc, opa, openvex, policy-as-code, rego, risk-management, sarif, sbom, secops, security, terraform, vex, vulnerability-management
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 PavloRadkoff/QCA-eBPF-Sentinel
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/PavloRadkoff/QCA-eBPF-Sentinel
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 mizanurhtx/Enterprise-SOC-Automation-SOAR
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/mizanurhtx/Enterprise-SOC-Automation-SOAR
+     📝 Local FastAPI and SQLite SOAR lab for authenticated alert intake, deduplication,…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 dravidmurugavel/dravidmurugavel
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/dravidmurugavel/dravidmurugavel
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 GurvinderSranCan/GurvinderSranCan
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/GurvinderSranCan/GurvinderSranCan
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 Zantiuan/Quercetin_ICH
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/Zantiuan/Quercetin_ICH
+     📝 Quercetin_ICH
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 cyanitol/nemIISploit
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/cyanitol/nemIISploit
+     📝 CVE-2026-142748 (NemesIIS) Verification Tool
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 Rajan2027/Defendra-Security-Suite
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/Rajan2027/Defendra-Security-Suite
+     📝 Defendra Security Suite v8 is a Python-based cybersecurity project designed to s…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 ghouseali/Microsoft-Sentinel-Cloud-SOC-Lab
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/ghouseali/Microsoft-Sentinel-Cloud-SOC-Lab
+     📝 Cloud SOC on Microsoft Sentinel built as code: Terraform deploys Sentinel, conne…
+     🏷  cloud-security, cybersecurity, detection-engineering, entra-id, incident-response, kql, kql-microsoft-sentinel, kql-queries, kql-siem, kusto, microsoft-sentinel, microsoft-sentinel-kql, mitre-attack, playbooks, siem, soar
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 GurvinderSranCan/IAM
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/GurvinderSranCan/IAM
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 yaseenselemane/transnet-ransomware-research
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/yaseenselemane/transnet-ransomware-research
+     📝 Threat-intel report on the 2021 Transnet ransomware attack: timeline, impact, li…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 abhinavkishor9/Lab-07-Controlled-Folder-Access-Configuration-and-Monitoring
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/abhinavkishor9/Lab-07-Controlled-Folder-Access-Configuration-and-Monitoring
+     📝 Hands-on endpoint security labs covering Microsoft Defender Controlled Folder Ac…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 vikneshvs/InfosecLab
+     ⭐ 1  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/vikneshvs/InfosecLab
+     📝  Hands-On Practical Training & Completed Labs 
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 MohitKB22/Threatflow
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/MohitKB22/Threatflow
+     📝 Rule-based SOC analysis pipeline that turns raw security logs into anomaly findi…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 erenakkus412-lang/SyscallLab
+     ⭐ 1  🗣 C++  📅 2026-12-10
+     🔗 https://github.com/erenakkus412-lang/SyscallLab
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 kowtham5155/IamAway
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/kowtham5155/IamAway
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 edrocha-oficial/edrocha-oficial.github.io
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/edrocha-oficial/edrocha-oficial.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 ghouseali/Sigma-Detection-Engineering-Lab
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/ghouseali/Sigma-Detection-Engineering-Lab
+     📝 Sigma rules mapped to MITRE ATT&CK v20, auto-converted to Splunk SPL, Microsoft …
+     🏷  blue-team, cybersecurity, defender, defensive-security, detection-engineering, kql, microsoft-sentinel, mitre-attack, siem, sigma, sigma-rules, soc, spl, splunk, threat-detection
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 diego-cardozo/diego-cardozo
+     ⭐ 0  🗣 N/A  📅 2026-12-11
+     🔗 https://github.com/diego-cardozo/diego-cardozo
+     📝 Software Quality Engineering, Test Architecture, Cloud-Native Automation & Agent…
+     🏷  —
+[2026-12-11 08:57:50 UTC] [NEW]   🆕 📦 elliottkennedy52-ux/linux-edr-agent
+     ⭐ 0  🗣 Python  📅 2026-12-11
+     🔗 https://github.com/elliottkennedy52-ux/linux-edr-agent
+     📝 Lightweight, zero-dependency Python Linux Endpoint Detection & Response (EDR) an…
+     🏷  blue-team, edr, file-integrity-monitoring, incident-response, linux-security, mitre-attack, python
+[2026-12-11 08:57:50 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-11 08:57:50 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-11 08:57:50 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-11 08:57:52 UTC] [INFO]   → 28 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 18 NUOVI repository:
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 Jbo201747/lara-harness
+     ⭐ 0  🗣 Swift  📅 2026-12-11
+     🔗 https://github.com/Jbo201747/lara-harness
+     📝 lara + SPTM UAT canary harness (this is a test!!! only keeping this public for f…
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 sionxd2003/RebornHEN
+     ⭐ 0  🗣 C++  📅 2026-12-11
+     🔗 https://github.com/sionxd2003/RebornHEN
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 paolo-santucci/airtight-box
+     ⭐ 0  🗣 Shell  📅 2026-12-10
+     🔗 https://github.com/paolo-santucci/airtight-box
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 Hexcored/Hex
+     ⭐ 0  🗣 JavaScript  📅 2026-12-11
+     🔗 https://github.com/Hexcored/Hex
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 Ghost-Bx1/linux-exploits
+     ⭐ 0  🗣 C  📅 2026-12-11
+     🔗 https://github.com/Ghost-Bx1/linux-exploits
+     📝 PoCs e exploits para vulnerabilidades criticas no kernel Linux
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 agatha0710/bergolinogamerbeyondlimit
+     ⭐ 0  🗣 HTML  📅 2026-12-11
+     🔗 https://github.com/agatha0710/bergolinogamerbeyondlimit
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 wdoshjsi/2million-htb
+     ⭐ 0  🗣 JavaScript  📅 2026-12-11
+     🔗 https://github.com/wdoshjsi/2million-htb
+     📝 It is a full walkthrough and thorough investigation of 2million-htb box.
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 ceruxiaoff/Azrael
+     ⭐ 0  🗣 JavaScript  📅 2026-12-11
+     🔗 https://github.com/ceruxiaoff/Azrael
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 hoanganhry/apppatch
+     ⭐ 0  🗣 Swift  📅 2026-12-10
+     🔗 https://github.com/hoanganhry/apppatch
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 ultran1te/installit
+     ⭐ 0  🗣 Python  📅 2026-12-10
+     🔗 https://github.com/ultran1te/installit
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 ceruxiaoff/webkitty
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/ceruxiaoff/webkitty
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 6hfy/test
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/6hfy/test
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 Casu6l/Jb
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/Casu6l/Jb
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 hit2345/Pbhen
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/hit2345/Pbhen
+     📝 Pbhen
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 hit2345/Jb
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/hit2345/Jb
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 xojiri/xojiriHEN
+     ⭐ 0  🗣 C++  📅 2026-12-10
+     🔗 https://github.com/xojiri/xojiriHEN
+     📝 Homebrew enabler for PS4 and PS5: native toolbox, instant plugins, cheats, packa…
+     🏷  cfw, exploit, hen, homebrew, jailbreak, payload, ps4, ps5, toolbox
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 iiiej8/m3o1404-test
+     ⭐ 0  🗣 JavaScript  📅 2026-12-10
+     🔗 https://github.com/iiiej8/m3o1404-test
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [NEW]   🆕 📦 bitplugg/iqoo_root
+     ⭐ 0  🗣 C  📅 2026-12-10
+     🔗 https://github.com/bitplugg/iqoo_root
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-11 08:57:52 UTC] [UPD]   📢 3 repository AGGIORNATI:
+[2026-12-11 08:57:52 UTC] [UPD]   📢 📦 hasan-Adibara/linux-hardening-baseline
+     ⭐ 0  🗣 Python  📅 2026-12-09
+     🔗 https://github.com/hasan-Adibara/linux-hardening-baseline
+     📝 Linux hardening baseline: CIS settings, SSH config, auditd rules
+     🏷  auditd, cis, defense, hardening, linux
+     🔄 Motivo: repo recente (1gg)
+[2026-12-11 08:57:52 UTC] [UPD]   📢 📦 EzioRamesha/MaxHEN
+     ⭐ 4  🗣 C++  📅 2026-12-10
+     🔗 https://github.com/EzioRamesha/MaxHEN
+     📝 MaxHEN — PS5 & PS4 Homebrew Enabler
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-11 08:57:52 UTC] [UPD]   📢 📦 TuanAnhCao/3105-Obsidian
+     ⭐ 0  🗣 Swift  📅 2026-12-09
+     🔗 https://github.com/TuanAnhCao/3105-Obsidian
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-11 08:57:52 UTC] [INFO] ============================================================
+[2026-12-11 08:57:52 UTC] [INFO] Completato — 64 nuovi, 8 aggiornati, 0 errori
+[2026-12-11 08:57:52 UTC] [INFO] ============================================================
