@@ -160376,3 +160376,295 @@
 [2026-12-19 11:37:18 UTC] [INFO] ============================================================
 [2026-12-19 11:37:18 UTC] [INFO] Completato — 49 nuovi, 8 aggiornati, 0 errori
 [2026-12-19 11:37:18 UTC] [INFO] ============================================================
+[2026-12-19 16:38:38 UTC] [INFO] ============================================================
+[2026-12-19 16:38:38 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-19 16:38:38 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-19 16:38:38 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-19 16:38:38 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-19 16:38:38 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-19 16:38:38 UTC] [INFO] ============================================================
+[2026-12-19 16:38:38 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-19 16:38:38 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-19 16:38:40 UTC] [INFO]   → 6 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-19 16:38:40 UTC] [NEW]   🆕 1 NUOVI repository:
+[2026-12-19 16:38:40 UTC] [NEW]   🆕 📦 socfortress/CoPilot-Playbook-Templates
+     ⭐ 0  🗣 N/A  📅 2026-12-18
+     🔗 https://github.com/socfortress/CoPilot-Playbook-Templates
+     📝 CoPilot-Playbook-Templates
+     🏷  —
+[2026-12-19 16:38:40 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-19 16:38:40 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-19 16:38:40 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-19 16:38:43 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 37 NUOVI repository:
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 peternguyenxnk/AIO_Tools_ITHelpdesk
+     ⭐ 0  🗣 C#  📅 2026-12-18
+     🔗 https://github.com/peternguyenxnk/AIO_Tools_ITHelpdesk
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 hor1zonx64/edrEvasionLab
+     ⭐ 0  🗣 C++  📅 2026-12-19
+     🔗 https://github.com/hor1zonx64/edrEvasionLab
+     📝 EDR evasion workshop lab loaders (authorized lab use only)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 mcastro0112-tech/Desafio-malware-python
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/mcastro0112-tech/Desafio-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 MaraDM/malware-simulado-python-dio
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/MaraDM/malware-simulado-python-dio
+     📝 Projeto educacional sobre ransomware e keylogger: funcionamento técnico, criptog…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 noraem2/mini-soc-wazuh-docker
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/noraem2/mini-soc-wazuh-docker
+     📝 Laboratorio SOC local con Wazuh 5.0 en Docker: SSH, FIM, demonios y regla Sigma …
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 sudoDainel-404/SysSentinel
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/sudoDainel-404/SysSentinel
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 2561769445/yueluo
+     ⭐ 0  🗣 JavaScript  📅 2026-12-19
+     🔗 https://github.com/2561769445/yueluo
+     📝 月落 v0.4.0 增强版 — 在 ARTEX 0.3.23 基础上新增：无头浏览器 CDP（JS 渲染/登录表单/验证码后页面） · crt.sh 被动子域聚…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Rafaellynovatski/Simulacao-Malware-Python
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Rafaellynovatski/Simulacao-Malware-Python
+     📝 Projeto educacional de simulação de Ransomware e Keylogger com Python.
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 igenexxx/bt-studio
+     ⭐ 0  🗣 Go  📅 2026-12-19
+     🔗 https://github.com/igenexxx/bt-studio
+     📝 BLE 5.2 & Classic radar, GATT Grade A-F, Honeypot, BTSnoop & 4-Model ML
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Rarees404/SysAnalys
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/Rarees404/SysAnalys
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 talhamirmd/talhamirmd
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/talhamirmd/talhamirmd
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 EGM-08/DIO-malware-simulado
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/EGM-08/DIO-malware-simulado
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 belexavier-droid/dio-lab-analise-malware-defesa
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/belexavier-droid/dio-lab-analise-malware-defesa
+     📝 Documentação técnica e estudo defensivo sobre o funcionamento de Ransomware e Ke…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 yu1745/esp32s3-classic-bt
+     ⭐ 0  🗣 C  📅 2026-12-19
+     🔗 https://github.com/yu1745/esp32s3-classic-bt
+     📝 Software Classic Bluetooth BR and RFCOMM echo on ESP32-S3, deeply inspired by No…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Didio135/projeto-santander-ransoware
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/Didio135/projeto-santander-ransoware
+     📝 Projeto do curso "Santander - Cibersegurança do Zero a prática". Nele criamos um…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 BEND0US/Threat-Triage-Workbench
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/BEND0US/Threat-Triage-Workbench
+     📝 Offline-first CLI for SOC and blue teams: triage suspicious emails, files and Io…
+     🏷  blue-team, dfir, email-security, incident-response, malware-analysis, phishing, phishing-detection, soc, threat-intelligence
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Mohammed-Khaledd/agent-tesla-pcap-analysis
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/Mohammed-Khaledd/agent-tesla-pcap-analysis
+     📝 Network forensics of an Agent Tesla infostealer infection: Wireshark + Suricata,…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 AttackerU/Cybersecurity-Foundation-and-Network-Security
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/AttackerU/Cybersecurity-Foundation-and-Network-Security
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 andkc21/projeto-keylogger-e-ransomware-santander
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/andkc21/projeto-keylogger-e-ransomware-santander
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Jemmy435/m365-iso27001-hardening
+     ⭐ 0  🗣 PowerShell  📅 2026-12-19
+     🔗 https://github.com/Jemmy435/m365-iso27001-hardening
+     📝 ISO 27001-aligned Microsoft 365 hardening: tenant audit, Intune Windows and macO…
+     🏷  conditional-access, entra-id, intune, iso27001, iso27001-2022, macos, microsoft-defender, microsoft365, powershell, purview, security-hardening
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 cleitonleinecker1-bot/dio-analise-defesa-malware-python
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/cleitonleinecker1-bot/dio-analise-defesa-malware-python
+     📝 Estudo conceitual e defesa em profundidade contra Ransomware e Keylogger.
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Lcsmen/Estudo-Conceitual-de-Amea-as-e-Defesa-Cibern-tica
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/Lcsmen/Estudo-Conceitual-de-Amea-as-e-Defesa-Cibern-tica
+     📝 Este repositório documenta meus estudos teóricos e reflexões sobre **defesa em p…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 FUZK4/keylogger-test
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/FUZK4/keylogger-test
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 solactivy/vigrix-agent
+     ⭐ 0  🗣 Go  📅 2026-12-19
+     🔗 https://github.com/solactivy/vigrix-agent
+     📝 Vigrix agent: read-only security checks and events for Linux and Windows
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Theux-Zill/malware-com-python
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Theux-Zill/malware-com-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 DevCoutiinho/Desafio2-DIO-CyberSecurity
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/DevCoutiinho/Desafio2-DIO-CyberSecurity
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/rbinrs666-collab/NemesIIS-CVE-2026-142748-main-ENGLISH
+     📝 NemesIIS-CVE-2026-142748-main-ENGLISH
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Deekshith-AIML/Cybermind-Lite
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Deekshith-AIML/Cybermind-Lite
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 prasanna-gorusetti07/CyberMemory-AI
+     ⭐ 0  🗣 JavaScript  📅 2026-12-19
+     🔗 https://github.com/prasanna-gorusetti07/CyberMemory-AI
+     📝 CyberMemory AI is an AI-powered cybersecurity platform that uses persistent memo…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 x7-sec/SOC-BlueTeam-Toolkit
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/x7-sec/SOC-BlueTeam-Toolkit
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 ranjinr21-debug/wazuh-homelab-soc-project
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/ranjinr21-debug/wazuh-homelab-soc-project
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 heguiantian7-prog/kinora
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/heguiantian7-prog/kinora
+     📝 SwiftUI video player for macOS and iOS powered by AVFoundation & libVLC
+     🏷  ios, libvlc, macos, swiftui, tmdb, video-player
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 danielworktechbr-bot/dexx-agente-soc
+     ⭐ 0  🗣 Python  📅 2026-12-18
+     🔗 https://github.com/danielworktechbr-bot/dexx-agente-soc
+     📝 Agente de cibersegurança defensivo: SOC + varredura autorizada com aprovação hum…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 wendellucas/ransomware_keylogger
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/wendellucas/ransomware_keylogger
+     📝 Simulação Educacional de Ransomware e Keylogger em Python + Estratégias de Defes…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 farez998/posturelens
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/farez998/posturelens
+     📝 Automated security posture assessment: firewall shadow analysis, IAM privilege e…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 Everton913/-dio-lab-defesa-ransomware-keylogger
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Everton913/-dio-lab-defesa-ransomware-keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:43 UTC] [NEW]   🆕 📦 srinija-stu/Sentinelx
+     ⭐ 0  🗣 JavaScript  📅 2026-12-19
+     🔗 https://github.com/srinija-stu/Sentinelx
+     📝 AI-powered cybersecurity monitoring and threat investigation platform using Hind…
+     🏷  —
+[2026-12-19 16:38:43 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-19 16:38:43 UTC] [UPD]   📢 📦 xiaohetao-home/my-home
+     ⭐ 2  🗣 N/A  📅 2026-12-15
+     🔗 https://github.com/xiaohetao-home/my-home
+     📝 破甲工具｜一键破甲安装包｜破甲工具下载与教程｜资源与交流群
+     🏷  ai-jailbreak, break-armor, codex, pojia, pojia-tools, prompt-engineering
+     🔄 Motivo: repo recente (4gg)
+[2026-12-19 16:38:43 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-19 16:38:43 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-19 16:38:45 UTC] [INFO]   → 31 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 7 NUOVI repository:
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 XiaoHen711/lara-zh
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/XiaoHen711/lara-zh
+     📝 lara 0.2 简体中文版（界面汉化）
+     🏷  —
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 Alh1nai/privesc-brain
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Alh1nai/privesc-brain
+     📝 Privilege-escalation decision layer for OSCP boxes: turns winPEAS/linPEAS output…
+     🏷  —
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 stuartlangridge/prosaic
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/stuartlangridge/prosaic
+     📝 have a local AI write tests for or otherwise inspect an existing codebase safely
+     🏷  —
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 hemaalialiali1-cpu/Hemo
+     ⭐ 0  🗣 JavaScript  📅 2026-12-19
+     🔗 https://github.com/hemaalialiali1-cpu/Hemo
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 re4/Gecko
+     ⭐ 4  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/re4/Gecko
+     📝 Remade Kamelion in a open src way <3
+     🏷  —
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 hemaalialiali1-cpu/Mesho
+     ⭐ 0  🗣 JavaScript  📅 2026-12-19
+     🔗 https://github.com/hemaalialiali1-cpu/Mesho
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:45 UTC] [NEW]   🆕 📦 vertexploit/ps5-homebrew-ref
+     ⭐ 0  🗣 N/A  📅 2026-12-19
+     🔗 https://github.com/vertexploit/ps5-homebrew-ref
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-19 16:38:45 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2026-12-19 16:38:45 UTC] [UPD]   📢 📦 velozmauricio921-ship-it/gian-xit-all-ios
+     ⭐ 0  🗣 Objective-C  📅 2026-12-19
+     🔗 https://github.com/velozmauricio921-ship-it/gian-xit-all-ios
+     📝 adw
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-19 16:38:45 UTC] [UPD]   📢 📦 BeiMaoKeJi/Nex---OnePlus11-ExploitTool
+     ⭐ 1  🗣 Java  📅 2026-12-18
+     🔗 https://github.com/BeiMaoKeJi/Nex---OnePlus11-ExploitTool
+     📝 一加11（PHB110）指定ColorOS17版本临时提权研究工具，仅供学习，风险自负。 本项目由豆包智能体与 DeepSeek 协同开发完成。 Tempora…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-19 16:38:45 UTC] [UPD]   📢 📦 dungleioshax-droid/DarkFF
+     ⭐ 0  🗣 Objective-C++  📅 2026-12-19
+     🔗 https://github.com/dungleioshax-droid/DarkFF
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-19 16:38:45 UTC] [UPD]   📢 📦 koval-yurko/pr-agents
+     ⭐ 0  🗣 TypeScript  📅 2026-12-13
+     🔗 https://github.com/koval-yurko/pr-agents
+     📝 Reusable workflows for PR agents on OpenCode
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2026-12-19 16:38:45 UTC] [UPD]   📢 📦 Pro-Kurdish/ps
+     ⭐ 0  🗣 JavaScript  📅 2026-12-18
+     🔗 https://github.com/Pro-Kurdish/ps
+     📝 I talk, I Joke, I laugh, I give advice But be careful, When I am silent.
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-19 16:38:45 UTC] [UPD]   📢 📦 mrsirvic71-star/Aura
+     ⭐ 0  🗣 Swift  📅 2026-12-17
+     🔗 https://github.com/mrsirvic71-star/Aura
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-19 16:38:45 UTC] [INFO] ============================================================
+[2026-12-19 16:38:45 UTC] [INFO] Completato — 45 nuovi, 7 aggiornati, 0 errori
+[2026-12-19 16:38:45 UTC] [INFO] ============================================================
