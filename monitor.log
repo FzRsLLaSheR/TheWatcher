@@ -161703,3 +161703,342 @@
 [2026-12-20 11:45:08 UTC] [INFO] ============================================================
 [2026-12-20 11:45:08 UTC] [INFO] Completato — 46 nuovi, 11 aggiornati, 0 errori
 [2026-12-20 11:45:08 UTC] [INFO] ============================================================
+[2026-12-20 16:57:56 UTC] [INFO] ============================================================
+[2026-12-20 16:57:56 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-20 16:57:56 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-20 16:57:56 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-20 16:57:56 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-20 16:57:56 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-20 16:57:56 UTC] [INFO] ============================================================
+[2026-12-20 16:57:56 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-20 16:57:56 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-20 16:57:57 UTC] [INFO]   → 7 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-20 16:57:57 UTC] [INFO]   ✓ Nessun repo nuovo
+[2026-12-20 16:57:57 UTC] [UPD]   📢 3 repository AGGIORNATI:
+[2026-12-20 16:57:57 UTC] [UPD]   📢 📦 xonoxitron/metamorph
+     ⭐ 1  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/xonoxitron/metamorph
+     📝 💀 Zero-day metamorphosis engine: CVE mapping, PoC forensics, patch diffing, pre-…
+     🏷  abliterated, agent-skills, apt, bug-bounty, cloud-security, cve-factory, cve-research, edr-evasion, exploit-development, kernel-exploitation, kev, llm, offensive-security, pentesting, pre-auth-rce, red-team, reverse-engineering, supply-chain, vulnerability-research, zero-day
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 16:57:57 UTC] [UPD]   📢 📦 Teutades/Teutades
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Teutades/Teutades
+     📝 Perfil e índice de mis repositorios organizado por temas, con descripciones en e…
+     🏷  espanol, github-profile, indice, repositorios
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 16:57:57 UTC] [UPD]   📢 📦 leonz74/ir-bench
+     ⭐ 0  🗣 Go  📅 2026-12-20
+     🔗 https://github.com/leonz74/ir-bench
+     📝 Black-box DFIR & AI Incident Response benchmark harness with 30 SHA-256-pinned p…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 16:57:57 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-20 16:57:57 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-20 16:58:00 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 45 NUOVI repository:
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 vincvan/defend-and-log
+     ⭐ 0  🗣 HCL  📅 2026-12-19
+     🔗 https://github.com/vincvan/defend-and-log
+     📝 Pure read-only Agent Skill auditing IaC and backend code for cloud-native defens…
+     🏷  agent-skills, aws, azure, claude-code, cloud-security, cloudflare, gcp, kubernetes, logging, terraform
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/layered-stash
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/layered-stash
+     📝 [BOF] Layered filter communication port for privileged data staging
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, filter-port, indirect-syscalls, minifilter, offensive-security, post-exploitation, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 TakumyAkita/malware-simulado-estudo-ciberseguranca
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/TakumyAkita/malware-simulado-estudo-ciberseguranca
+     📝 Estudo prático de ameaças digitais (ransomware e keylogger) em ambiente controla…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/signstomp
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/signstomp
+     📝 [BOF] Authenticode signature table modification for signed-binary manipulation
+     🏷  authenticode, beacon-object-file, bof, cobalt-strike, code-execution, indirect-syscalls, offensive-security, pe, post-exploitation, process-injection, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 Skillsub0/Malware-Simulado
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Skillsub0/Malware-Simulado
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/hotpatch-section-stage
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/hotpatch-section-stage
+     📝 [BOF] Hot-patch section metadata as data staging surface
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, hot-patch, indirect-syscalls, offensive-security, post-exploitation, red-team, section-object, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/vdl-stage
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/vdl-stage
+     📝 [BOF] VDL extension POSIX deletion for invisible file materialization
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, indirect-syscalls, ntfs, offensive-security, post-exploitation, red-team, security, vdl, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 DawidBochno/Analizator-dziennika-zdarzen
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/DawidBochno/Analizator-dziennika-zdarzen
+     📝 Analiza dziennika zdarzen Windows po polsku: nieudane logowania, blokady kont, b…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/ktm-prop
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/ktm-prop
+     📝 [BOF] KTM transaction propagation buffer as covert data channel
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, indirect-syscalls, ktm, lateral-movement, offensive-security, post-exploitation, red-team, security, transaction, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/deferred-wake
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/deferred-wake
+     📝 [BOF] Deferred wake via WNF and completion packet chain for callback execution
+     🏷  beacon-object-file, bof, cobalt-strike, code-execution, indirect-syscalls, iocp, offensive-security, post-exploitation, process-injection, red-team, security, windows, wnf, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 ZaeXT/Reverie
+     ⭐ 0  🗣 Swift  📅 2026-12-20
+     🔗 https://github.com/ZaeXT/Reverie
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 Architha21/SOC-Investigation-Copilot
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Architha21/SOC-Investigation-Copilot
+     📝 Python-based SOC investigation platform with event correlation, explainable risk…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 MatheusBS22/SantanderCyberSecurity_Ransomware-Keylogger
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/MatheusBS22/SantanderCyberSecurity_Ransomware-Keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/partition-signal
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/partition-signal
+     📝 [BOF] Memory partition-based cross-process signaling channel
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, indirect-syscalls, memory-partition, offensive-security, post-exploitation, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 fareedfauzi/hermes-custom-skills
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/fareedfauzi/hermes-custom-skills
+     📝 Custom Hermes Agent skills: DFIR, malware RE, threat intelligence, pentest/secur…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 akzhyyy/attiny85-badusb
+     ⭐ 0  🗣 C++  📅 2026-12-20
+     🔗 https://github.com/akzhyyy/attiny85-badusb
+     📝 ATtiny85-based BadUSB/HID injection PoC for physical security lab testing — demo…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 Ts-Joao/dio-analise-ameacas-defesa
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Ts-Joao/dio-analise-ameacas-defesa
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 KevinWang15/nolux
+     ⭐ 0  🗣 Rust  📅 2026-12-20
+     🔗 https://github.com/KevinWang15/nolux
+     📝 True 0-nit HDR / EDR OLED screensaver for Windows and macOS (Rust + GPUI)
+     🏷  gpui, hdr, macos, oled, rust, screensaver, windows
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 abhiabhinavc385/spy-x
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/abhiabhinavc385/spy-x
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 MinovKJ/MinovKJ
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/MinovKJ/MinovKJ
+     📝 Minov K Jomon - Profile README
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 fersombra22/sentinela-showcase
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/fersombra22/sentinela-showcase
+     📝 Presentación técnica y arquitectura de Sentinela — Plataforma multiplataforma (R…
+     🏷  asvs, cybersecurity, edr, linux, owasp, rust, security-audit, windows, xdr
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 fersombra22/fersombra22
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/fersombra22/fersombra22
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 jamessmhong-droid/caprun
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/jamessmhong-droid/caprun
+     📝 AI Agent Task Manager, Automatic Seatbelt, Data/API Exfiltration Shield & Contai…
+     🏷  ai-agents, cgroup, claude-code, linux, macos, mcp, python, sandbox, security, windows
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 Anuup-10/artex-defence
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Anuup-10/artex-defence
+     📝 Behavioural detection of agentic offensive frameworks (ARTEX-class) in a virtual…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 gabri-silva/desafio_dio_cybersecurity2
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/gabri-silva/desafio_dio_cybersecurity2
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 serhotonin/FENRIR
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/serhotonin/FENRIR
+     📝 Fenrir (Fast Endpoint Neutralization & Response, Isolation, Recovery): open-sour…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 elgunguluzade9-cpu/do-heuristics-learn
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/elgunguluzade9-cpu/do-heuristics-learn
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 kidandcat/esp32-ai-phone
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/kidandcat/esp32-ai-phone
+     📝 Open-source ESP32 Bluetooth Classic HFP bridge (16 kHz mSBC) & universal MCP ser…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/session-signal
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/session-signal
+     📝 [BOF] Cross-session signaling via named section objects
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, indirect-syscalls, lateral-movement, offensive-security, post-exploitation, red-team, section-object, security, session, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/hotpatch-exec
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/hotpatch-exec
+     📝 [BOF] Kernel-mediated hot-patch application for cross-process code modification
+     🏷  beacon-object-file, bof, cobalt-strike, code-execution, hot-patch, indirect-syscalls, kernel, offensive-security, post-exploitation, process-injection, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/factory-drain
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/factory-drain
+     📝 [BOF] Worker factory drain redirecting existing thread pool callbacks
+     🏷  beacon-object-file, bof, cobalt-strike, code-execution, indirect-syscalls, offensive-security, post-exploitation, process-injection, red-team, security, thread-pool, windows, worker-factory, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 devnicacio/studying-malwares
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/devnicacio/studying-malwares
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 veerulajwana/ai-augmented-soc
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/veerulajwana/ai-augmented-soc
+     📝 AI-Augmented SOC implementation with detection, threat hunting, SOAR, MITRE mapp…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 joshhernandez975/windows-endpoint-threat-detection-lab
+     ⭐ 0  🗣 PowerShell  📅 2026-12-20
+     🔗 https://github.com/joshhernandez975/windows-endpoint-threat-detection-lab
+     📝 Hands-on Windows endpoint security lab covering Sysmon, PowerShell, process anal…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/alpc-xview
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/alpc-xview
+     📝 [BOF] ALPC cross-process section view mapping without MapViewRemote
+     🏷  alpc, beacon-object-file, bof, cobalt-strike, code-execution, indirect-syscalls, offensive-security, post-exploitation, process-injection, red-team, section-object, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/bulk-stage
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/bulk-stage
+     📝 [BOF] PssNtCaptureVaSpaceBulk memory capture without ReadProcessMemory
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, indirect-syscalls, offensive-security, post-exploitation, process-snapshot, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 artciglesias-bot/Dio-Lab-MALWARE
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/artciglesias-bot/Dio-Lab-MALWARE
+     📝 Estudo de Malware, criação de ransomware e keylogger.
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/ring-vanish
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/ring-vanish
+     📝 [BOF] IoRing registered buffer MDL persistence through VA protection change
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, file-transfer, indirect-syscalls, ioring, mdl, offensive-security, post-exploitation, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 y637F9QQ2x/dbg-event-read
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/y637F9QQ2x/dbg-event-read
+     📝 [BOF] Debug event-based cross-process memory read without NtReadVirtualMemory
+     🏷  beacon-object-file, bof, cobalt-strike, data-staging, debug-object, file-transfer, indirect-syscalls, offensive-security, post-exploitation, red-team, security, windows, x64
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 picachu7048/picachu7048
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/picachu7048/picachu7048
+     📝 Raj Kumar | SOC Analyst internship portfolio | Alert triage, Windows Event Logs …
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 alexbmsw/Skill-de-Especialista-em-Purple-Team-para-Hermes.
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/alexbmsw/Skill-de-Especialista-em-Purple-Team-para-Hermes.
+     📝 A skill purple-team-mentor foi criada e validada diretamente no workspace seguin…
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 alberman3/DIO---Ransoware-e-Keylogger
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/alberman3/DIO---Ransoware-e-Keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 macedo-py/lab-malware-python-dio
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/macedo-py/lab-malware-python-dio
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 Agent44-eagle/jailbreak-Helium
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Agent44-eagle/jailbreak-Helium
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [NEW]   🆕 📦 FilipeGonc/desafioMalwareDIO
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/FilipeGonc/desafioMalwareDIO
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:00 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-20 16:58:00 UTC] [UPD]   📢 📦 Protocol-X-01/citadel
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Protocol-X-01/citadel
+     📝 CITADEL — BASTION x MIRAGE: unified ransomware defense with sinkhole containment…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 16:58:00 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-20 16:58:00 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-20 16:58:02 UTC] [INFO]   → 41 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 7 NUOVI repository:
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 Hitaishkg/wsl-colab-agents
+     ⭐ 0  🗣 Shell  📅 2026-12-20
+     🔗 https://github.com/Hitaishkg/wsl-colab-agents
+     📝 Sandbox for autonomous AI agents on Windows using only WSL2: open but logged int…
+     🏷  —
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 10/sendblue-rejailbreak
+     ⭐ 0  🗣 JavaScript  📅 2026-12-20
+     🔗 https://github.com/10/sendblue-rejailbreak
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2
+     ⭐ 0  🗣 C  📅 2026-12-20
+     🔗 https://github.com/tsalulsatou/CVE-2026-143147-PoC-SMAP-OFF-2
+     📝 Linux kernel LPE (CVE-2026-143147): XFRM AH-tunnel + UDP corked skb_shared_info …
+     🏷  cve-2026-143147, exploit, ipsec, kernel-exploit, linux-kernel, poc, privilege-escalation, xfrm
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 asasasasaaarrrrrr-dev/swiss-knife-clean
+     ⭐ 0  🗣 Swift  📅 2026-12-20
+     🔗 https://github.com/asasasasaaarrrrrr-dev/swiss-knife-clean
+     📝 переделка обычного swiss knife
+     🏷  —
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 jamessmhong-droid/caprun
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/jamessmhong-droid/caprun
+     📝 AI Agent Task Manager, Automatic Seatbelt, Data/API Exfiltration Shield & Contai…
+     🏷  ai-agents, cgroup, claude-code, linux, macos, mcp, python, sandbox, security, windows
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 sherifps5/14.04
+     ⭐ 0  🗣 JavaScript  📅 2026-12-20
+     🔗 https://github.com/sherifps5/14.04
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:02 UTC] [NEW]   🆕 📦 alexasriev2014-byte/ps4-1404-files
+     ⭐ 0  🗣 JavaScript  📅 2026-12-20
+     🔗 https://github.com/alexasriev2014-byte/ps4-1404-files
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 16:58:02 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2026-12-20 16:58:02 UTC] [UPD]   📢 📦 koval-yurko/pr-agents
+     ⭐ 0  🗣 TypeScript  📅 2026-12-13
+     🔗 https://github.com/koval-yurko/pr-agents
+     📝 Reusable workflows for PR agents on OpenCode
+     🏷  —
+     🔄 Motivo: repo recente (6gg)
+[2026-12-20 16:58:02 UTC] [UPD]   📢 📦 xonoxitron/metamorph
+     ⭐ 1  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/xonoxitron/metamorph
+     📝 💀 Zero-day metamorphosis engine: CVE mapping, PoC forensics, patch diffing, pre-…
+     🏷  abliterated, agent-skills, apt, bug-bounty, cloud-security, cve-factory, cve-research, edr-evasion, exploit-development, kernel-exploitation, kev, llm, offensive-security, pentesting, pre-auth-rce, red-team, reverse-engineering, supply-chain, vulnerability-research, zero-day
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 16:58:02 UTC] [UPD]   📢 📦 stuartlangridge/prosaic
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/stuartlangridge/prosaic
+     📝 have a local AI write tests for or otherwise inspect an existing codebase safely
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 16:58:02 UTC] [UPD]   📢 📦 dungleioshax-droid/DarkFF
+     ⭐ 0  🗣 Objective-C++  📅 2026-12-19
+     🔗 https://github.com/dungleioshax-droid/DarkFF
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 16:58:02 UTC] [UPD]   📢 📦 anjalicheriath003/linux-privesc-toolkit
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/anjalicheriath003/linux-privesc-toolkit
+     📝 Detection-only Linux privilege-escalation auditing toolkit (Python).
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 16:58:02 UTC] [INFO] ============================================================
+[2026-12-20 16:58:02 UTC] [INFO] Completato — 52 nuovi, 9 aggiornati, 0 errori
+[2026-12-20 16:58:02 UTC] [INFO] ============================================================
