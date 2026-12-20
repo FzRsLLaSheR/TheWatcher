@@ -161020,3 +161020,365 @@
 [2026-12-19 20:57:33 UTC] [INFO] ============================================================
 [2026-12-19 20:57:33 UTC] [INFO] Completato — 51 nuovi, 12 aggiornati, 0 errori
 [2026-12-19 20:57:33 UTC] [INFO] ============================================================
+[2026-12-20 03:58:48 UTC] [INFO] ============================================================
+[2026-12-20 03:58:48 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-20 03:58:48 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-20 03:58:48 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-20 03:58:48 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-20 03:58:48 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-20 03:58:48 UTC] [INFO] ============================================================
+[2026-12-20 03:58:48 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-20 03:58:48 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-20 03:58:49 UTC] [INFO]   → 4 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-20 03:58:49 UTC] [NEW]   🆕 2 NUOVI repository:
+[2026-12-20 03:58:49 UTC] [NEW]   🆕 📦 arimaML/Defender
+     ⭐ 0  🗣 PowerShell  📅 2026-12-20
+     🔗 https://github.com/arimaML/Defender
+     📝 AI Agent Skill for Windows incident response & anti-RAT cleanup. Audits WMI/COM …
+     🏷  ai, ai-skill, ai-skill-scanner, ai-skills, anti-rat, defender, rat, skill-md, skills
+[2026-12-20 03:58:49 UTC] [NEW]   🆕 📦 dolboebzxc000-gif/FortniteEsp
+     ⭐ 0  🗣 C#  📅 2026-12-20
+     🔗 https://github.com/dolboebzxc000-gif/FortniteEsp
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:49 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-20 03:58:49 UTC] [UPD]   📢 📦 account-IlIl/BLINK
+     ⭐ 1  🗣 N/A  📅 2026-12-18
+     🔗 https://github.com/account-IlIl/BLINK
+     📝 BLINK — external FiveM cheat and injection detector for staff screenshares.
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 03:58:49 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-20 03:58:49 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-20 03:58:51 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 46 NUOVI repository:
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 edremix/Donkey-Kong-NES-PC-Port-by-edremix
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/edremix/Donkey-Kong-NES-PC-Port-by-edremix
+     📝 Native NES recompilation PC port for Donkey Kong (World Rev. 1 and Original Edit…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 xitizbasnet/File-Artifacts-Attachments-Malware-Analysis-10-Practical-Tools-for-SOC-Analysts
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/xitizbasnet/File-Artifacts-Attachments-Malware-Analysis-10-Practical-Tools-for-SOC-Analysts
+     📝 File Artifacts, Attachments & Malware Analysis: 10 Practical Tools for SOC Analy…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 SauloMFreitas/Desafio-malware-python
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/SauloMFreitas/Desafio-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 AlyceOsbourne/IRIS
+     ⭐ 0  🗣 TypeScript  📅 2026-12-20
+     🔗 https://github.com/AlyceOsbourne/IRIS
+     📝 Prototype Unkernel Based OS. 
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Andy8647/windows-setup
+     ⭐ 0  🗣 Lua  📅 2026-12-20
+     🔗 https://github.com/Andy8647/windows-setup
+     📝 Non-admin Windows 11 dev setup notes (Scoop, PowerShell, Pi) and portable config…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 xitizbasnet/IP-Reputation-Check-11-Practical-Cybersecurity-Tools-for-SOC-Analysts
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/xitizbasnet/IP-Reputation-Check-11-Practical-Cybersecurity-Tools-for-SOC-Analysts
+     📝 IP Reputation Check: 11 Practical Cybersecurity Tools for SOC Analysts
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Xrl8vini/laboratorio-ransomware-keylogger
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Xrl8vini/laboratorio-ransomware-keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 vannuccisilva-web/desafio-malware-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/vannuccisilva-web/desafio-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 eternal-jhonata/dio-malware-python-simulacao
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/eternal-jhonata/dio-malware-python-simulacao
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 realmentesamuel/dio-cybersecurity-malware-educacional
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/realmentesamuel/dio-cybersecurity-malware-educacional
+     📝 Estudo de ransomware e keylogger com demonstração Python não destrutiva, testes …
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 caioalb/santander-cyber-malware-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/caioalb/santander-cyber-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 nandomattos6/dio-desafio-malware-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/nandomattos6/dio-desafio-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 abhinavkishor9/Windows-Persistence-Mechanism-Investigation
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/abhinavkishor9/Windows-Persistence-Mechanism-Investigation
+     📝 Hands-on Windows DFIR investigation of persistence mechanisms, including Registr…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 osu17103/VHS
+     ⭐ 0  🗣 Swift  📅 2026-12-20
+     🔗 https://github.com/osu17103/VHS
+     📝 video player
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 ixnoair/dio-malware-analysis-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/ixnoair/dio-malware-analysis-python
+     📝 Estudo defensivo de ransomware e keylogger com Python e dados sintéticos.
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 LagPray/malware-keylogger
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/LagPray/malware-keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 xitizbasnet/Top-15-Cybersecurity-Threats-Real-World-Examples-Attack-Methods-Prevention
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/xitizbasnet/Top-15-Cybersecurity-Threats-Real-World-Examples-Attack-Methods-Prevention
+     📝 Top 15 Cybersecurity Threats: Real-World Examples, Attack Methods & Prevention
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Avictuu/malware-projeto-dio
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Avictuu/malware-projeto-dio
+     📝 Implementação educacional de um ransomware simulado (criptografia/descriptografi…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 TatyL/dio-ciberseguranca-malwares-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/TatyL/dio-ciberseguranca-malwares-python
+     📝 Projeto educacional desenvolvido em Python para compreender o funcionamento de r…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 123Mirandinha123/Malware_Cdd_py
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/123Mirandinha123/Malware_Cdd_py
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 HilarioGouveia/cybersec-agent
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/HilarioGouveia/cybersec-agent
+     📝 Agente de CyberSegurança
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Vinicius-RC-7/Simulando-malware
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Vinicius-RC-7/Simulando-malware
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Gustav-dev97/malware-simulado-cyberseg
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Gustav-dev97/malware-simulado-cyberseg
+     📝 Estudo técnico sobre Ransomware e Keylogger: como funcionam, pseudocódigo didáti…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 chalapathi1122/EDR
+     ⭐ 0  🗣 TypeScript  📅 2026-12-20
+     🔗 https://github.com/chalapathi1122/EDR
+     📝 my realestate
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Protocol-X-01/citadel
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/Protocol-X-01/citadel
+     📝 CITADEL — BASTION x MIRAGE: unified ransomware defense with sinkhole containment…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 kalebebmartins/resolucao-arquivos-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/kalebebmartins/resolucao-arquivos-python
+     📝 Estratégias de defesa e prevenção contra malwares: antivírus e EDR, firewall, at…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 SleeperXr/Adminium
+     ⭐ 0  🗣 Rust  📅 2026-12-19
+     🔗 https://github.com/SleeperXr/Adminium
+     📝 Portables Admin-Toolkit für Windows: Systeminfos, Netzwerkdiagnose und -scanner,…
+     🏷  diagnostics, it-tools, msp, network-scanner, portable, powershell, rust, sysadmin, tauri, tauri-app, typescript, unifi, windows
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 RebecamLima/malware-simulation-edu
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/RebecamLima/malware-simulation-edu
+     📝 Simulação educacional de ransomware e keylogger em Python
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 arimaML/Defender
+     ⭐ 0  🗣 PowerShell  📅 2026-12-20
+     🔗 https://github.com/arimaML/Defender
+     📝 AI Agent Skill for Windows incident response & anti-RAT cleanup. Audits WMI/COM …
+     🏷  ai, ai-skill, ai-skill-scanner, ai-skills, anti-rat, defender, rat, skill-md, skills
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 antonioli81-gif/dio-python-malware-simulado
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/antonioli81-gif/dio-python-malware-simulado
+     📝 Simulando malwares educacionais em Python (Ransomware e Keylogger) em ambiente c…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 RomuloMarques7/projeto-ransomware-keylogger
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/RomuloMarques7/projeto-ransomware-keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 assuncaoraf/python-malware-lab
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/assuncaoraf/python-malware-lab
+     📝 Laboratório educacional de Cibersegurança com Python: simulações controladas de …
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 juan23jbjob-gif/Simulando-um-Malware-de-Captura-de-Dados-Simples-em-Python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/juan23jbjob-gif/Simulando-um-Malware-de-Captura-de-Dados-Simples-em-Python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Uriel-Fellype/Malware-sim
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Uriel-Fellype/Malware-sim
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 isahgoa/python-malware-analysis-lab-dio
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/isahgoa/python-malware-analysis-lab-dio
+     📝 Laboratório acadêmico de cibersegurança em Python, com análise de ransomware e k…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 NaieleFagundes/dio-malware-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/NaieleFagundes/dio-malware-python
+     📝 Atividade de entrega
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 olavomercesafk/desafio-dio-malware-python
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/olavomercesafk/desafio-dio-malware-python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Oluizf7/An-lise_de_Amea-as_-Ransomware-e-Keylogger-
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Oluizf7/An-lise_de_Amea-as_-Ransomware-e-Keylogger-
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Kai-bun/Simula-o-de-Ransomware-e-Keylogger-em-Python
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Kai-bun/Simula-o-de-Ransomware-e-Keylogger-em-Python
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 lemosrafael/keylogger
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/lemosrafael/keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Computershik73/renpy-ios
+     ⭐ 0  🗣 Makefile  📅 2026-12-19
+     🔗 https://github.com/Computershik73/renpy-ios
+     📝 Ren'Py 8 for iOS 5 and later: armv7 + arm64, debs and ipa, built with Theos
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 victoria-dos-santos/dio-simulador-ransomware
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/victoria-dos-santos/dio-simulador-ransomware
+     📝 Simulação educacional de criação de ransomware e restauração de arquivos em Pyth…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 miguelcavalcantii/cyber-malware-simulado
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/miguelcavalcantii/cyber-malware-simulado
+     📝 Projeto educacional (bootcamp DIO): ransomware e keylogger simulados em Python, …
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 MacrosSilva/desafio-malware-estudo
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/MacrosSilva/desafio-malware-estudo
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Rafinhamsz/dio-malware-sim-python
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/Rafinhamsz/dio-malware-sim-python
+     📝 Desafio DIO: simulação educacional de ransomware e keylogger em Python, com foco…
+     🏷  —
+[2026-12-20 03:58:51 UTC] [NEW]   🆕 📦 Bob-in-sky/malwaress
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Bob-in-sky/malwaress
+     📝 dio challenge about python malwares
+     🏷  —
+[2026-12-20 03:58:51 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-20 03:58:51 UTC] [UPD]   📢 📦 xiaohetao-home/my-home
+     ⭐ 2  🗣 N/A  📅 2026-12-15
+     🔗 https://github.com/xiaohetao-home/my-home
+     📝 破甲工具｜一键破甲安装包｜破甲工具下载与教程｜资源与交流群
+     🏷  ai-jailbreak, break-armor, codex, pojia, pojia-tools, prompt-engineering
+     🔄 Motivo: repo recente (4gg)
+[2026-12-20 03:58:51 UTC] [UPD]   📢 📦 Kshot3000/403
+     ⭐ 0  🗣 Rust  📅 2026-12-19
+     🔗 https://github.com/Kshot3000/403
+     📝 Local Ai security system for windows 
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 03:58:51 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-20 03:58:51 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-20 03:58:53 UTC] [INFO]   → 27 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-20 03:58:53 UTC] [NEW]   🆕 5 NUOVI repository:
+[2026-12-20 03:58:53 UTC] [NEW]   🆕 📦 Prime-0777/HERRAMIENTAS-Y-MAS
+     ⭐ 0  🗣 Objective-C  📅 2026-12-20
+     🔗 https://github.com/Prime-0777/HERRAMIENTAS-Y-MAS
+     📝 Saludos espero y se encuentren todos bien.
+     🏷  —
+[2026-12-20 03:58:53 UTC] [NEW]   🆕 📦 nguyenls3005-cell/3105-quiet-ui
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/nguyenls3005-cell/3105-quiet-ui
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:53 UTC] [NEW]   🆕 📦 blinkerstar/Gabacho-project
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/blinkerstar/Gabacho-project
+     📝 Gabacho 3105
+     🏷  —
+[2026-12-20 03:58:53 UTC] [NEW]   🆕 📦 velozmauricio921-ship-it/gustavo-all-version
+     ⭐ 0  🗣 Objective-C  📅 2026-12-19
+     🔗 https://github.com/velozmauricio921-ship-it/gustavo-all-version
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-20 03:58:53 UTC] [NEW]   🆕 📦 ndani7/Gigggga
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/ndani7/Gigggga
+     📝 Giiggaa
+     🏷  —
+[2026-12-20 03:58:53 UTC] [UPD]   📢 9 repository AGGIORNATI:
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 dungleioshax-droid/DarkFF
+     ⭐ 0  🗣 Objective-C++  📅 2026-12-19
+     🔗 https://github.com/dungleioshax-droid/DarkFF
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 mja00/galberik-userland
+     ⭐ 3  🗣 JavaScript  📅 2026-12-18
+     🔗 https://github.com/mja00/galberik-userland
+     📝 PS5 User's Guide WebKit userland + GPU-PTE kernel R/W research (galberik-userlan…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 blinkerstar/Hell-iOS
+     ⭐ 0  🗣 Swift  📅 2026-12-18
+     🔗 https://github.com/blinkerstar/Hell-iOS
+     📝 Larping like a hell
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 Mobimi/app-t-m-lum
+     ⭐ 0  🗣 Swift  📅 2026-12-19
+     🔗 https://github.com/Mobimi/app-t-m-lum
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 brhacket/arena-jail
+     ⭐ 0  🗣 Go  📅 2026-12-19
+     🔗 https://github.com/brhacket/arena-jail
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 phreaker56/Vue2.0-fast-mod-by-phreaker56
+     ⭐ 0  🗣 TypeScript  📅 2026-12-19
+     🔗 https://github.com/phreaker56/Vue2.0-fast-mod-by-phreaker56
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 velozmauricio921-ship-it/gian-xit-all-ios
+     ⭐ 0  🗣 Objective-C  📅 2026-12-19
+     🔗 https://github.com/velozmauricio921-ship-it/gian-xit-all-ios
+     📝 adw
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 stuartlangridge/prosaic
+     ⭐ 0  🗣 Python  📅 2026-12-19
+     🔗 https://github.com/stuartlangridge/prosaic
+     📝 have a local AI write tests for or otherwise inspect an existing codebase safely
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-20 03:58:53 UTC] [UPD]   📢 📦 velozmauricio921-ship-it/external-ios-15-27.3
+     ⭐ 0  🗣 Objective-C  📅 2026-12-14
+     🔗 https://github.com/velozmauricio921-ship-it/external-ios-15-27.3
+     📝 adw
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2026-12-20 03:58:53 UTC] [INFO] ============================================================
+[2026-12-20 03:58:53 UTC] [INFO] Completato — 53 nuovi, 12 aggiornati, 0 errori
+[2026-12-20 03:58:53 UTC] [INFO] ============================================================
