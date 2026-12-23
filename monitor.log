@@ -164048,3 +164048,229 @@
 [2026-12-22 22:48:35 UTC] [INFO] ============================================================
 [2026-12-22 22:48:35 UTC] [INFO] Completato — 59 nuovi, 11 aggiornati, 0 errori
 [2026-12-22 22:48:35 UTC] [INFO] ============================================================
+[2026-12-23 05:07:59 UTC] [INFO] ============================================================
+[2026-12-23 05:07:59 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-23 05:07:59 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-23 05:07:59 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-23 05:07:59 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-23 05:07:59 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-23 05:07:59 UTC] [INFO] ============================================================
+[2026-12-23 05:07:59 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-23 05:07:59 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-23 05:08:01 UTC] [INFO]   → 7 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-23 05:08:01 UTC] [NEW]   🆕 1 NUOVI repository:
+[2026-12-23 05:08:01 UTC] [NEW]   🆕 📦 lingxueji587-bot/silverfox
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/silverfox
+     📝 SilverFox / ValleyRAT loader-chain detection & analysis kit: YARA, Sigma, Surica…
+     🏷  byovd, dfir, ioc, malware-analysis, sigma, silverfox, stix, suricata, threat-intelligence, valleyrat, yara
+[2026-12-23 05:08:01 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2026-12-23 05:08:01 UTC] [UPD]   📢 📦 socfortress/CoPilot-Playbook-Templates
+     ⭐ 0  🗣 N/A  📅 2026-12-18
+     🔗 https://github.com/socfortress/CoPilot-Playbook-Templates
+     📝 CoPilot-Playbook-Templates
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-12-23 05:08:01 UTC] [UPD]   📢 📦 NicoQuei/warzone-esp
+     ⭐ 0  🗣 C++  📅 2026-12-22
+     🔗 https://github.com/NicoQuei/warzone-esp
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-23 05:08:01 UTC] [UPD]   📢 📦 adithyaramadugu-2207/siem_detections
+     ⭐ 0  🗣 CQL  📅 2026-12-21
+     🔗 https://github.com/adithyaramadugu-2207/siem_detections
+     📝 The rules here are updated on daily basis using my AI agents by analysing daily …
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-23 05:08:01 UTC] [UPD]   📢 📦 cryogenixx/ASTIC
+     ⭐ 0  🗣 Python  📅 2026-12-20
+     🔗 https://github.com/cryogenixx/ASTIC
+     📝 ASTIC — Cybersecurity RSS & Vulnerability Intelligence Aggregator with CVE/KEV/E…
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-23 05:08:01 UTC] [UPD]   📢 📦 mahadidev/UN-PC-Check
+     ⭐ 0  🗣 PowerShell  📅 2026-12-15
+     🔗 https://github.com/mahadidev/UN-PC-Check
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (7gg)
+[2026-12-23 05:08:01 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-23 05:08:01 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-23 05:08:03 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 29 NUOVI repository:
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 Kirito9316/BlueTeam-SOC-IR-Fintech
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/Kirito9316/BlueTeam-SOC-IR-Fintech
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 sarthak-dt/mf4u-blf-converter_EXC
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/sarthak-dt/mf4u-blf-converter_EXC
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 atemjerry2-cyber/EDR
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/atemjerry2-cyber/EDR
+     📝 Engineering Drawing Recognition
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 TharunEdrik1000/TharunEdrik1000
+     ⭐ 1  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/TharunEdrik1000/TharunEdrik1000
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 codewithdev13/CodewithDev13
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/codewithdev13/CodewithDev13
+     📝 about me
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 anke5995-a11y/sleep-multimodal-framework
+     ⭐ 1  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/anke5995-a11y/sleep-multimodal-framework
+     📝 Task-Axis and Timescale-Aware Multimodal Signal Analysis Framework (BSPC submiss…
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 ki3nqt/tripfuse
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/ki3nqt/tripfuse
+     📝 Bounded, self-reverting containment for attacks that move at machine speed
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 abhinavkishor9/Windows-Registry-Forensics-and-Sysmon-Analysis
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/abhinavkishor9/Windows-Registry-Forensics-and-Sysmon-Analysis
+     📝 Hands-on Windows Registry forensics investigation covering user activity artifac…
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 GGmenser/GGmenser
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/GGmenser/GGmenser
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 PROLX368/cyber-forensics
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/PROLX368/cyber-forensics
+     📝 Defensive log forensics, evidence verification and SOC investigation with FastAP…
+     🏷  dfir, digital-forensics, fastapi, security-monitoring, soc
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 cvn14-david/edronepower-production-line-3F-Finemat.
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/cvn14-david/edronepower-production-line-3F-Finemat.
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 jeffrey2leong/jeffrey2leong
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/jeffrey2leong/jeffrey2leong
+     📝 My GitHub profile page
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 duongbui234/edr-server-go
+     ⭐ 0  🗣 Go  📅 2026-12-22
+     🔗 https://github.com/duongbui234/edr-server-go
+     📝 EDR Server viết bằng Go: nhận sự kiện từ agent, lưu, tìm kiếm và phát hiện
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 Luxf1y/citadel-defense
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/Luxf1y/citadel-defense
+     📝 Citadel Security Operations — 可部署的本地主动防御网关与安全运营控制台（WAF、告警处置、RBAC、签名情报）
+     🏷  active-defense, cybersecurity, docker, honeypot, prometheus, python, security, security-operations, threat-intelligence, waf
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 Shenac10/Droid-Render
+     ⭐ 0  🗣 TypeScript  📅 2026-12-23
+     🔗 https://github.com/Shenac10/Droid-Render
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 edrees05/edrees05
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/edrees05/edrees05
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 angelagarcia2000/SI-GARCIA-ANGELA
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/angelagarcia2000/SI-GARCIA-ANGELA
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 EdroSoli/EdroSoli.github.io
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/EdroSoli/EdroSoli.github.io
+     📝 Portfolio of Abdallah Soliman, mechatronics engineer.
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 Salamat20/wazuh-macos-persistence-detection
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/Salamat20/wazuh-macos-persistence-detection
+     📝 Custom Wazuh SIEM rule detecting macOS Launch Agent persistence (MITRE ATT&CK T1…
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 srithdev/edrawing
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/srithdev/edrawing
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 whisperer1290/SeDebug-Migrate
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/whisperer1290/SeDebug-Migrate
+     📝 Windows SeDebugPrivilege abuse toolkit: PPID-spoofed SYSTEM shell + Meterpreter-…
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 GeospatialResearch/EDDIE_Weather
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/GeospatialResearch/EDDIE_Weather
+     📝 Implementation of EDDIE primarily focussed on providing weather data to downstre…
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 rjcabascangoa/2027-SI-ROMULOC
+     ⭐ 0  🗣 N/A  📅 2026-12-22
+     🔗 https://github.com/rjcabascangoa/2027-SI-ROMULOC
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 RonnalMontoya/2627-SI-Montoya-Ronnal
+     ⭐ 0  🗣 HTML  📅 2026-12-22
+     🔗 https://github.com/RonnalMontoya/2627-SI-Montoya-Ronnal
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 killukeren/eyesedr
+     ⭐ 1  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/killukeren/eyesedr
+     📝 EyesEDR - read-only web EDR scanner (Linux static binary releases)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 GIOSDQ/auditoria-ti-toolkit
+     ⭐ 0  🗣 PowerShell  📅 2026-12-22
+     🔗 https://github.com/GIOSDQ/auditoria-ti-toolkit
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 KDN-07/sodamusic-sparkrat-analysis
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/KDN-07/sodamusic-sparkrat-analysis
+     📝 Defensive malware analysis & reverse engineering of a trojanized SodaMusic_x64.e…
+     🏷  c2-analysis, detection-engineering, dfir, dynamic-analysis, golang-malware, ioc, malware-analysis, malware-analysis-reports, malware-analysis-windows-environment, malware-analysiss, osint, python, reverse-engineering-, sigma-rules, sparkrat, static-analysis, threat-hunting, threat-intelligence, windows-malware, yara-rules
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 mrrishit909/sentinel-incident-command
+     ⭐ 0  🗣 TypeScript  📅 2026-12-22
+     🔗 https://github.com/mrrishit909/sentinel-incident-command
+     📝 Multi-agent cyber incident investigation command center: tiered model routing, s…
+     🏷  —
+[2026-12-23 05:08:03 UTC] [NEW]   🆕 📦 matthewksc1219/lionrock-os
+     ⭐ 0  🗣 HTML  📅 2026-12-22
+     🔗 https://github.com/matthewksc1219/lionrock-os
+     📝 獅山 OS / LionRock OS — Hong Kong old-PC operating system prototype. 舊機有獅山精神，繼續行。
+     🏷  —
+[2026-12-23 05:08:03 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-23 05:08:03 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-23 05:08:03 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-23 05:08:05 UTC] [INFO]   → 23 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-23 05:08:05 UTC] [NEW]   🆕 3 NUOVI repository:
+[2026-12-23 05:08:05 UTC] [NEW]   🆕 📦 chickadeeer/Lantern
+     ⭐ 0  🗣 Swift  📅 2026-12-23
+     🔗 https://github.com/chickadeeer/Lantern
+     📝 Lantern: source code
+     🏷  —
+[2026-12-23 05:08:05 UTC] [NEW]   🆕 📦 hackcrist/ipa-
+     ⭐ 0  🗣 Swift  📅 2026-12-23
+     🔗 https://github.com/hackcrist/ipa-
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 05:08:05 UTC] [NEW]   🆕 📦 ArrayBolt3-BotUser/security-misc
+     ⭐ 0  🗣 Shell  📅 2026-12-23
+     🔗 https://github.com/ArrayBolt3-BotUser/security-misc
+     📝 For automated code scanning with Gemini
+     🏷  —
+[2026-12-23 05:08:05 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-23 05:08:05 UTC] [UPD]   📢 📦 Andrew-dll/AniketosHEN_2.0
+     ⭐ 15  🗣 C++  📅 2026-12-19
+     🔗 https://github.com/Andrew-dll/AniketosHEN_2.0
+     📝 AniketosHEN 2.1 — Discord: https://discord.gg/xFGK9vnve6
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-23 05:08:05 UTC] [INFO] ============================================================
+[2026-12-23 05:08:05 UTC] [INFO] Completato — 33 nuovi, 6 aggiornati, 0 errori
+[2026-12-23 05:08:05 UTC] [INFO] ============================================================
