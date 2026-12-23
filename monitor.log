@@ -164274,3 +164274,335 @@
 [2026-12-23 05:08:05 UTC] [INFO] ============================================================
 [2026-12-23 05:08:05 UTC] [INFO] Completato — 33 nuovi, 6 aggiornati, 0 errori
 [2026-12-23 05:08:05 UTC] [INFO] ============================================================
+[2026-12-23 13:15:40 UTC] [INFO] ============================================================
+[2026-12-23 13:15:40 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-23 13:15:40 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-23 13:15:40 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-23 13:15:40 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-23 13:15:40 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-23 13:15:40 UTC] [INFO] ============================================================
+[2026-12-23 13:15:40 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-23 13:15:40 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-23 13:15:42 UTC] [INFO]   → 15 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 8 NUOVI repository:
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 Nimesh-Nakum/nimesh-nakum.github.io
+     ⭐ 0  🗣 Astro  📅 2026-12-23
+     🔗 https://github.com/Nimesh-Nakum/nimesh-nakum.github.io
+     📝 knowledge-base for offensive security 
+     🏷  —
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 MyCodeHasBugs/kidguard
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/MyCodeHasBugs/kidguard
+     📝 家庭管控 —— 家长远程管控孩子电脑的 Windows 套件（C 语言）
+     🏷  —
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 lingxueji587-bot/lingxueji587-bot
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/lingxueji587-bot
+     📝 SilverFox / ValleyRAT defensive analysis toolkit - 16 repos: detection rules, de…
+     🏷  detection-engineering, dfir, malware-analysis, silverfox, threat-intelligence, valleyrat
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 lingxueji587-bot/velociraptor-artifacts
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/velociraptor-artifacts
+     📝 Velociraptor artifacts and KAPE targets for SilverFox / ValleyRAT host triage
+     🏷  byovd, dfir, incident-response, kape, silverfox, valleyrat, velociraptor
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 lingxueji587-bot/silverfox-explainer
+     ⭐ 0  🗣 JavaScript  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/silverfox-explainer
+     📝 Interactive single-page anatomy of the SilverFox / ValleyRAT loader chain (8 sta…
+     🏷  decoder, dfir, interactive, javascript, malware-analysis, reverse-engineering, silverfox, valleyrat
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 lingxueji587-bot/byovd-guard
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/byovd-guard
+     📝 Read-only BYOVD triage (snapshot + scanner + WDAC policy) with SilverFox / TrueS…
+     🏷  byovd, dfir, incident-response, powershell, security, silverfox, valleyrat, wdac, windows
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 satya-sl/bdapiutil-process-killer
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/satya-sl/bdapiutil-process-killer
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:42 UTC] [NEW]   🆕 📦 lingxueji587-bot/silverfox-sweep
+     ⭐ 0  🗣 PowerShell  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/silverfox-sweep
+     📝 Read-only host triage for SilverFox / ValleyRAT (BYOVD, persistence, C2)
+     🏷  byovd, dfir, incident-response, powershell, silverfox, triage, valleyrat, windows
+[2026-12-23 13:15:42 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2026-12-23 13:15:42 UTC] [UPD]   📢 📦 mahadidev/UN-PC-Check
+     ⭐ 0  🗣 PowerShell  📅 2026-12-15
+     🔗 https://github.com/mahadidev/UN-PC-Check
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (7gg)
+[2026-12-23 13:15:42 UTC] [UPD]   📢 📦 adithyaramadugu-2207/siem_detections
+     ⭐ 0  🗣 CQL  📅 2026-12-21
+     🔗 https://github.com/adithyaramadugu-2207/siem_detections
+     📝 The rules here are updated on daily basis using my AI agents by analysing daily …
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-23 13:15:42 UTC] [UPD]   📢 📦 lingxueji587-bot/silverfox
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/silverfox
+     📝 SilverFox / ValleyRAT loader-chain detection & analysis kit: YARA, Sigma, Surica…
+     🏷  byovd, dfir, ioc, malware-analysis, sigma, silverfox, stix, suricata, threat-intelligence, valleyrat, yara
+     🔄 Motivo: repo recente (0gg)
+[2026-12-23 13:15:42 UTC] [UPD]   📢 📦 digital-bombyx/smoky
+     ⭐ 15  🗣 Rust  📅 2026-12-05
+     🔗 https://github.com/digital-bombyx/smoky
+     📝 Open-source on-demand antivirus for Windows: scans files with YARA and ClamAV, l…
+     🏷  antivirus, blue-team, clamav, dfir, incident-response, malware-detection, mcp, mitre-attack, persistence, rust, security-tools, sigma, tauri, threat-hunting, triage, windows, yara
+     🔄 Motivo: nuovi topic: mcp, sigma
+[2026-12-23 13:15:42 UTC] [UPD]   📢 📦 codebasecentre/MinerGuard
+     ⭐ 0  🗣 Go  📅 2026-12-22
+     🔗 https://github.com/codebasecentre/MinerGuard
+     📝 Deterministic, cross-platform cryptojacker detection & safe quarantine agent (Go…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-23 13:15:42 UTC] [UPD]   📢 📦 socfortress/CoPilot-Playbook-Templates
+     ⭐ 0  🗣 N/A  📅 2026-12-18
+     🔗 https://github.com/socfortress/CoPilot-Playbook-Templates
+     📝 CoPilot-Playbook-Templates
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-12-23 13:15:42 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-23 13:15:42 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-23 13:15:46 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 36 NUOVI repository:
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 LCUstiEcho/Suncrow-OffSec-Skills
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/LCUstiEcho/Suncrow-OffSec-Skills
+     📝 OffSec skills and workflows customized for maintaining and operating Suncrow.
+     🏷  ai-agents, attack-surface, codex, cybersecurity, offensive-security, pentesting, skills, suncrow
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 A-Zapps/NLP
+     ⭐ 1  🗣 Jupyter Notebook  📅 2026-12-23
+     🔗 https://github.com/A-Zapps/NLP
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 asgar-wrteam/eDrama-presentation
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/asgar-wrteam/eDrama-presentation
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 jayeshkadam785/KernelGuard-Ai
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/jayeshkadam785/KernelGuard-Ai
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 aryangupta-au/soc-incident-response-platform
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/aryangupta-au/soc-incident-response-platform
+     📝 SOC incident response platform — Python, incident lifecycle, IOC store, playbook…
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 Nimesh-Nakum/nimesh-nakum.github.io
+     ⭐ 0  🗣 Astro  📅 2026-12-23
+     🔗 https://github.com/Nimesh-Nakum/nimesh-nakum.github.io
+     📝 knowledge-base for offensive security 
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 jj-scoll/trueroot
+     ⭐ 0  🗣 Rust  📅 2026-12-23
+     🔗 https://github.com/jj-scoll/trueroot
+     📝 Linux EDR that knows when a file access comes from an AI agent or a package inst…
+     🏷  ai-agents, bpf-lsm, ebpf, edr, linux, rust, security, supply-chain-security
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 dramitsinghindia/edr-airgap-stack
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/dramitsinghindia/edr-airgap-stack
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 dsal153267703-sudo/duoagent-security-platform
+     ⭐ 0  🗣 Java  📅 2026-12-23
+     🔗 https://github.com/dsal153267703-sudo/duoagent-security-platform
+     📝 DuoAgent 多智能体授权安全评估、证据门禁与连续性编排平台
+     🏷  java, multi-agent, pentest, red-team, security, spring-boot, typescript, vue
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 MyCodeHasBugs/kidguard
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/MyCodeHasBugs/kidguard
+     📝 家庭管控 —— 家长远程管控孩子电脑的 Windows 套件（C 语言）
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 BragadeeshSA/EDR-BFT
+     ⭐ 0  🗣 Go  📅 2026-12-23
+     🔗 https://github.com/BragadeeshSA/EDR-BFT
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 Devashish-1/edr
+     ⭐ 0  🗣 Rust  📅 2026-12-23
+     🔗 https://github.com/Devashish-1/edr
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 amithcr7/soc-study-tracker
+     ⭐ 0  🗣 TypeScript  📅 2026-12-23
+     🔗 https://github.com/amithcr7/soc-study-tracker
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-IT-Cloud-Workflow-Automation
+     ⭐ 1  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/ishandutta2007/Awesome-IT-Cloud-Workflow-Automation
+     📝 Top IT Cloud Workflow Automation (Opensource)  Star if you like it! 
+     🏷  awesome-list, cloud-automation, curated-list, runbook-automation, workflow-automation
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 3minbe/EDR-release
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/3minbe/EDR-release
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Enterprise-Cybersecurity
+     ⭐ 1  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/ishandutta2007/Awesome-Enterprise-Cybersecurity
+     📝 Top Enterprise Cybersecurity (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, cybersecurity, enterprise-security, siem, zero-trust
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 fourtytwo42/esp32s3-classic-headset
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/fourtytwo42/esp32s3-classic-headset
+     📝 Experimental ESP32-S3 software Bluetooth Classic central and hands-free headset …
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 friloo/OpenNIT-Releases
+     ⭐ 0  🗣 PHP  📅 2026-12-23
+     🔗 https://github.com/friloo/OpenNIT-Releases
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 ParsaSmahmoudi/orchardcore-tus-path-traversal
+     ⭐ 1  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/ParsaSmahmoudi/orchardcore-tus-path-traversal
+     📝 OrchardCore TUS upload-ID path traversal: authenticated arbitrary file deletion …
+     🏷  aspnetcore, bugbounty, cve, cwe-22, disclosure, orchardcore, path-traversal, pentest, security, vulnerability-research
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 0x0Ray/0x0Ray
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/0x0Ray/0x0Ray
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-IT-Security-Workflow-Automation
+     ⭐ 1  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/ishandutta2007/Awesome-IT-Security-Workflow-Automation
+     📝 Top IT Security Workflow Automation (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, security-automation, soar, workflow-automation
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 dicks6n/edreams
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/dicks6n/edreams
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 blairbbell/HonkSec
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/blairbbell/HonkSec
+     📝 HonkSec — formally verified homelab security toolkit (starting with GooseWatch, …
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 maochin1022/AudioConsole-Web
+     ⭐ 0  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/maochin1022/AudioConsole-Web
+     📝 解決尾牙與活動播音痛點｜免安裝軟體、不受公司資安限制，打開瀏覽器網頁就能播本機音檔的活動音控台
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 lingxueji587-bot/byovd-guard
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/lingxueji587-bot/byovd-guard
+     📝 Read-only BYOVD triage (snapshot + scanner + WDAC policy) with SilverFox / TrueS…
+     🏷  byovd, dfir, incident-response, powershell, security, silverfox, valleyrat, wdac, windows
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 abhinaypilli88/SOC-Home-Lab
+     ⭐ 1  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/abhinaypilli88/SOC-Home-Lab
+     📝 Windows-based SOC home lab featuring endpoint monitoring, automated threat detec…
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 HelloTianxu/VirtualDisplayStudio
+     ⭐ 0  🗣 Swift  📅 2026-12-22
+     🔗 https://github.com/HelloTianxu/VirtualDisplayStudio
+     📝 Lightweight macOS virtual display & image quality tuning studio for headless Mac…
+     🏷  4k, apple-silicon, headless, hidpi, macos, swift, swiftui, virtual-display
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 JamJam985/as20-repo
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/JamJam985/as20-repo
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 Mr-Manish-Pal/esp32-3d-explorer
+     ⭐ 0  🗣 JavaScript  📅 2026-12-23
+     🔗 https://github.com/Mr-Manish-Pal/esp32-3d-explorer
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 alihadid96/NetGateLimiter
+     ⭐ 0  🗣 C#  📅 2026-12-23
+     🔗 https://github.com/alihadid96/NetGateLimiter
+     📝 Windows gateway bandwidth manager for internet cafes — per-device speed limit & …
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 Frozenka/CyberCriseGame
+     ⭐ 2  🗣 HTML  📅 2026-12-23
+     🔗 https://github.com/Frozenka/CyberCriseGame
+     📝 Simulateur d'exercices de crise cyber : ransomware, fuite dark web, reverse shel…
+     🏷  active-directory, blue-team, crisis-management, cyber-crisis, cybersecurity, incident-response, php, ransomware-simulation, security-awareness, simulation, tabletop-exercise, training
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 Akixama/vuln-research
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/Akixama/vuln-research
+     📝 Claude Code skill for security vulnerability research: bug bounty, CTF, authoriz…
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 gerkim62/cisco-proxy-guard
+     ⭐ 0  🗣 C#  📅 2026-12-22
+     🔗 https://github.com/gerkim62/cisco-proxy-guard
+     📝 Zero-admin Windows 10/11 tray helper that automatically toggles manual proxy aro…
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 thethreatlens-inc/threatlens
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/thethreatlens-inc/threatlens
+     📝 ThreatLens Core: the AI SOC that shows its work.
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 kironr/VRAMbo-model-benchmark
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/kironr/VRAMbo-model-benchmark
+     📝 Benchmarking local LLMs on a 16 GB RTX 5080 with Ollama: chat, agent, decisions,…
+     🏷  —
+[2026-12-23 13:15:46 UTC] [NEW]   🆕 📦 mamadaliyevkamronbek236-cell/SOCC
+     ⭐ 0  🗣 TypeScript  📅 2026-12-23
+     🔗 https://github.com/mamadaliyevkamronbek236-cell/SOCC
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:46 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-23 13:15:46 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-23 13:15:46 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-23 13:15:49 UTC] [INFO]   → 31 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 9 NUOVI repository:
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 SnoopyTools/Controller2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-23
+     🔗 https://github.com/SnoopyTools/Controller2
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 axelrdz-4766/TALOS
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/axelrdz-4766/TALOS
+     📝 TALOS — autonomous pentesting harness built on Pi: auditable fact/intent graph, …
+     🏷  ai-agents, cybersecurity, hackthebox, pentesting, pi, security-automation
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 KippCodes/s10-ghostlock
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/KippCodes/s10-ghostlock
+     📝 Samsung Galaxy S10 (SM-G973U1) memory-only root: Android app and open-source Gho…
+     🏷  android, cve-2026-43499, ghostlock, root, samsung-galaxy-s10, security-research
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 rayenekebiti/okliz-stopper
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/rayenekebiti/okliz-stopper
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 sufyanshabbir255/rounds-public
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/sufyanshabbir255/rounds-public
+     📝 Training platform with automated, sandboxed grading
+     🏷  —
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 nickyvanurk/forge
+     ⭐ 1  🗣 Rust  📅 2026-12-23
+     🔗 https://github.com/nickyvanurk/forge
+     📝 Run a fleet of AI coding agents on one machine. Each gets its own sandboxed copy…
+     🏷  —
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 levelxpp/gavel
+     ⭐ 0  🗣 C++  📅 2026-12-23
+     🔗 https://github.com/levelxpp/gavel
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 M4LivesAgain/4oot
+     ⭐ 0  🗣 C++  📅 2026-12-23
+     🔗 https://github.com/M4LivesAgain/4oot
+     📝 4oot is a recreated local privilege escalation for Meta Quest 3 / 3S headsets.
+     🏷  —
+[2026-12-23 13:15:49 UTC] [NEW]   🆕 📦 brianbri6/Ps5-dhcp6-exp
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/brianbri6/Ps5-dhcp6-exp
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-23 13:15:49 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-23 13:15:49 UTC] [UPD]   📢 📦 ayjaytech/ayjaytech
+     ⭐ 0  🗣 N/A  📅 2026-12-22
+     🔗 https://github.com/ayjaytech/ayjaytech
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-23 13:15:49 UTC] [INFO] ============================================================
+[2026-12-23 13:15:49 UTC] [INFO] Completato — 53 nuovi, 7 aggiornati, 0 errori
+[2026-12-23 13:15:49 UTC] [INFO] ============================================================
