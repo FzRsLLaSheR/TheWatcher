@@ -164921,3 +164921,225 @@
 [2026-12-23 22:39:04 UTC] [INFO] ============================================================
 [2026-12-23 22:39:04 UTC] [INFO] Completato — 52 nuovi, 5 aggiornati, 0 errori
 [2026-12-23 22:39:04 UTC] [INFO] ============================================================
+[2026-12-24 05:14:35 UTC] [INFO] ============================================================
+[2026-12-24 05:14:35 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-24 05:14:35 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-24 05:14:35 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-24 05:14:35 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-24 05:14:35 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-24 05:14:35 UTC] [INFO] ============================================================
+[2026-12-24 05:14:35 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-24 05:14:35 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-24 05:14:38 UTC] [INFO]   → 12 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-24 05:14:38 UTC] [NEW]   🆕 1 NUOVI repository:
+[2026-12-24 05:14:38 UTC] [NEW]   🆕 📦 voidresearcher/voidresearcher.github.io
+     ⭐ 0  🗣 Astro  📅 2026-12-24
+     🔗 https://github.com/voidresearcher/voidresearcher.github.io
+     📝 offensive security knowledge-base
+     🏷  —
+[2026-12-24 05:14:38 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-24 05:14:38 UTC] [UPD]   📢 📦 adithyaramadugu-2207/siem_detections
+     ⭐ 0  🗣 CQL  📅 2026-12-21
+     🔗 https://github.com/adithyaramadugu-2207/siem_detections
+     📝 The rules here are updated on daily basis using my AI agents by analysing daily …
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-24 05:14:38 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-24 05:14:38 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-24 05:14:40 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 23 NUOVI repository:
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 nagi930/cybersecurity-benchmark
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/nagi930/cybersecurity-benchmark
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 kennyshi/s3wifibledongle
+     ⭐ 0  🗣 C  📅 2026-12-24
+     🔗 https://github.com/kennyshi/s3wifibledongle
+     📝 ESP32-S3 Super Mini / S3-Zero composite USB Wi-Fi (CDC-NCM NAT) + BLE 5.0 (HCI/b…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 abhinavkishor9/Windows-Endpoint-Network-Connection-Investigation
+     ⭐ 0  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/abhinavkishor9/Windows-Endpoint-Network-Connection-Investigation
+     📝 Hands-on Windows endpoint network investigation covering TCP connections, listen…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 voidresearcher/voidresearcher.github.io
+     ⭐ 0  🗣 Astro  📅 2026-12-24
+     🔗 https://github.com/voidresearcher/voidresearcher.github.io
+     📝 offensive security knowledge-base
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 tabitob/Singularity
+     ⭐ 0  🗣 C  📅 2026-12-24
+     🔗 https://github.com/tabitob/Singularity
+     📝 Stealthy Linux Kernel Rootkit
+     🏷  ebpf, kernel-module, linux-kernel, lkm, red-team, rootkit, security
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 kjsu1994/erp-auto
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/kjsu1994/erp-auto
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 Vitorius-Crazy-Alchemy/NewsVito
+     ⭐ 0  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/Vitorius-Crazy-Alchemy/NewsVito
+     📝 Hacking - AI - Security - News
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 vasukhan/mars-rover-segmentation
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/vasukhan/mars-rover-segmentation
+     📝 Explore how a ResNet-18 U-Net maps four types of Martian terrain in Curiosity ro…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 Didixbtt/claude-red-guide
+     ⭐ 1  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/Didixbtt/claude-red-guide
+     📝 Claude-Red Breakdown & Quickstart — 78 offensive security skills across 23 categ…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 caina94/desafiodio-simulando-keylogger-ransomware
+     ⭐ 0  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/caina94/desafiodio-simulando-keylogger-ransomware
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 johnbercero/johnbercero
+     ⭐ 0  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/johnbercero/johnbercero
+     📝 GitHub profile README — Cybersecurity Practitioner · VAPT · AI-Agent & Zero-Trus…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 cuicui02/LumaPlayer
+     ⭐ 0  🗣 Swift  📅 2026-12-24
+     🔗 https://github.com/cuicui02/LumaPlayer
+     📝 光影 Luma · Apple Silicon Mac 本地视频播放器，支持剧集管理、HDR 播放和 DLNA 原画投屏。
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 DatApplePy/screenflux
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/DatApplePy/screenflux
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 dramitsinghindia/Prahari
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/dramitsinghindia/Prahari
+     📝 Prahari- open-source AI Security Operations Center
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 ersstr/edry
+     ⭐ 0  🗣 HTML  📅 2026-12-24
+     🔗 https://github.com/ersstr/edry
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 100-Kilo-Sec/soar-phishing-adware-scareware-triage
+     ⭐ 0  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/100-Kilo-Sec/soar-phishing-adware-scareware-triage
+     📝 Automated SOAR triage playbook for phishing, adware, and scareware incidents bui…
+     🏷  blue-team, crowdstrike, falcon-fusion, incident-response, phishing, power-automate, security-automation, soar
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 edavlo/badusb-rpi-zero-hid
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/edavlo/badusb-rpi-zero-hid
+     📝 From-scratch BadUSB / USB-HID keystroke-injection device on a Raspberry Pi Zero …
+     🏷  badusb, configfs, cybersecurity, embedded, hid-injection, keystroke-injection, python, raspberry-pi, raspberry-pi-zero, security-research, systemd, usb-hid
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 meechiebeechie/vennviz
+     ⭐ 0  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/meechiebeechie/vennviz
+     📝 Venn diagram and UpSet plot visualizations for Splunk
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 NavaneethPuklath/evidence-guard
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/NavaneethPuklath/evidence-guard
+     📝 Automated audit evidence for Okta, Google Workspace, GCP IAM and endpoints, with…
+     🏷  ai-agents, gcp, grc, iam, okta, python, security
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 virtueistheonlygood/soc-triage-skills
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/virtueistheonlygood/soc-triage-skills
+     📝 Vendor-neutral Claude Code skills for SOC analysts to triage and investigate sec…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 groundmasterwhisper/zvzfwo
+     ⭐ 0  🗣 YARA  📅 2026-12-23
+     🔗 https://github.com/groundmasterwhisper/zvzfwo
+     📝 Full-chain CTI investigation of Lynx ransomware (INC lineage) — binary RE, crypt…
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 oliad-ali/edr-ticket-watcher
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/oliad-ali/edr-ticket-watcher
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [NEW]   🆕 📦 rasimSAT/icedid-pcap-incident-report
+     ⭐ 0  🗣 N/A  📅 2026-12-23
+     🔗 https://github.com/rasimSAT/icedid-pcap-incident-report
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:40 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-24 05:14:40 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-24 05:14:40 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-24 05:14:43 UTC] [INFO]   → 30 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 7 NUOVI repository:
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 escobarxieta-cpu/WQFiles
+     ⭐ 0  🗣 Objective-C  📅 2026-12-24
+     🔗 https://github.com/escobarxieta-cpu/WQFiles
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 magdycarlos00-hub/ST-Injector-HEN
+     ⭐ 0  🗣 C++  📅 2026-12-24
+     🔗 https://github.com/magdycarlos00-hub/ST-Injector-HEN
+     📝 Custom Gold-themed PS4 14.04 HEN (ST Injector) built on nexHEN
+     🏷  —
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 magdycarlos00-hub/PS4-webkitty
+     ⭐ 0  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/magdycarlos00-hub/PS4-webkitty
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 gamedev123-pro/3168
+     ⭐ 0  🗣 Swift  📅 2026-12-24
+     🔗 https://github.com/gamedev123-pro/3168
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 rmd23-dias/ElKerninoStuff-0.1.0
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/rmd23-dias/ElKerninoStuff-0.1.0
+     📝 ElKerninoStuff 0.1.0
+     🏷  —
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 Andrew-dll/galberik-userland-2.0
+     ⭐ 28  🗣 JavaScript  📅 2026-12-23
+     🔗 https://github.com/Andrew-dll/galberik-userland-2.0
+     📝 PS5 Galberik Userland 2.0 WebKit exploit for firmware 13.60 through 14.42 (UAF t…
+     🏷  exploit, javascript, playstation-5, poc, ps5, rop, security-research, userland, webkit
+[2026-12-24 05:14:43 UTC] [NEW]   🆕 📦 dozeotarios/gecko
+     ⭐ 0  🗣 Swift  📅 2026-12-23
+     🔗 https://github.com/dozeotarios/gecko
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-24 05:14:43 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2026-12-24 05:14:43 UTC] [UPD]   📢 📦 axelrdz-4766/TALOS
+     ⭐ 1  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/axelrdz-4766/TALOS
+     📝 TALOS — autonomous pentesting harness built on Pi: auditable fact/intent graph, …
+     🏷  ai-agents, cybersecurity, hackthebox, pentesting, pi, security-automation
+     🔄 Motivo: repo recente (0gg)
+[2026-12-24 05:14:43 UTC] [UPD]   📢 📦 rayenekebiti/okliz-stopper
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/rayenekebiti/okliz-stopper
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-24 05:14:43 UTC] [UPD]   📢 📦 gireevbatyr2-a11y/BlackSword
+     ⭐ 0  🗣 Objective-C  📅 2026-12-23
+     🔗 https://github.com/gireevbatyr2-a11y/BlackSword
+     📝 BlackSword - iOS 17.0-26.0.1 Free Fire external ESP via DarkSword kernel r/w
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-24 05:14:43 UTC] [UPD]   📢 📦 tobioffice/NyxRoot
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/tobioffice/NyxRoot
+     📝 One-tap, per-boot root manager for Realme 5 Pro (RMX1971 A.20)
+     🏷  android, rmx1971, root, rust, security
+     🔄 Motivo: repo recente (0gg)
+[2026-12-24 05:14:43 UTC] [UPD]   📢 📦 KippCodes/s10-ghostlock
+     ⭐ 0  🗣 C  📅 2026-12-23
+     🔗 https://github.com/KippCodes/s10-ghostlock
+     📝 Samsung Galaxy S10 (SM-G973U1) memory-only root: Android app and open-source Gho…
+     🏷  android, cve-2026-43499, ghostlock, root, samsung-galaxy-s10, security-research
+     🔄 Motivo: repo recente (1gg)
+[2026-12-24 05:14:43 UTC] [UPD]   📢 📦 adanglingpointer/port.authority
+     ⭐ 0  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/adanglingpointer/port.authority
+     📝 Self-hosted intrusion filter for Linux servers. Watches SSH and web logs, scores…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-24 05:14:43 UTC] [INFO] ============================================================
+[2026-12-24 05:14:43 UTC] [INFO] Completato — 31 nuovi, 7 aggiornati, 0 errori
+[2026-12-24 05:14:43 UTC] [INFO] ============================================================
