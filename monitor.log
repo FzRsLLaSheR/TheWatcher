@@ -165702,3 +165702,185 @@
 [2026-12-24 22:34:07 UTC] [INFO] ============================================================
 [2026-12-24 22:34:07 UTC] [INFO] Completato — 37 nuovi, 10 aggiornati, 0 errori
 [2026-12-24 22:34:07 UTC] [INFO] ============================================================
+[2026-12-25 04:58:25 UTC] [INFO] ============================================================
+[2026-12-25 04:58:25 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-25 04:58:25 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-25 04:58:25 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-25 04:58:25 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-25 04:58:25 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-25 04:58:25 UTC] [INFO] ============================================================
+[2026-12-25 04:58:25 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-25 04:58:25 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-25 04:58:27 UTC] [INFO]   → 5 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-25 04:58:27 UTC] [NEW]   🆕 1 NUOVI repository:
+[2026-12-25 04:58:27 UTC] [NEW]   🆕 📦 9micedev/ArcRaidersCheatSourceCode
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/9micedev/ArcRaidersCheatSourceCode
+     📝 ArcRaidersCheatSourceCode
+     🏷  —
+[2026-12-25 04:58:27 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-25 04:58:27 UTC] [UPD]   📢 📦 adithyaramadugu-2207/siem_detections
+     ⭐ 0  🗣 CQL  📅 2026-12-21
+     🔗 https://github.com/adithyaramadugu-2207/siem_detections
+     📝 The rules here are updated on daily basis using my AI agents by analysing daily …
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-25 04:58:27 UTC] [UPD]   📢 📦 gaofeng-arcadedevhouse/fuck-360
+     ⭐ 2  🗣 Rust  📅 2026-12-24
+     🔗 https://github.com/gaofeng-arcadedevhouse/fuck-360
+     📝 Rust Windows guard & SafeBoot purger with ETW, IFEO, Cert block, ACL lock and pa…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-25 04:58:27 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-25 04:58:27 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-25 04:58:29 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 16 NUOVI repository:
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 jegarciaveliz8-sys/centinela-edr
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/jegarciaveliz8-sys/centinela-edr
+     📝 CENTINELA EDR v7.0 - Sensores eBPF en kernel, deteccion MITRE ATT&CK, Threat Int…
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 imtuaz/ecu-fota
+     ⭐ 0  🗣 C  📅 2026-12-25
+     🔗 https://github.com/imtuaz/ecu-fota
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 nvsd/yellowstone
+     ⭐ 0  🗣 Objective-C  📅 2026-12-24
+     🔗 https://github.com/nvsd/yellowstone
+     📝 Native Windows-to-macOS Steam streaming rewritten in Blood (DXGI/Media Foundatio…
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 kiwen-song/CoBand
+     ⭐ 0  🗣 Kotlin  📅 2026-12-25
+     🔗 https://github.com/kiwen-song/CoBand
+     📝 Offline-first Android companion for Xiaomi Smart Band 11 NFC (Kotlin, Jetpack Co…
+     🏷  android, bluetooth-spp, health-connect, jetpack-compose, kotlin, miuix, offline-first, xiaomi-band
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 M4meShibA/M4meShibA
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/M4meShibA/M4meShibA
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 blairbbell/HonkSec
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/blairbbell/HonkSec
+     📝 HonkSec — formally verified homelab security toolkit (starting with GooseWatch, …
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 Greengecko81/MRGC-32_Arduino_Library
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/Greengecko81/MRGC-32_Arduino_Library
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 potatoheadmr43-a11y/Chrome-Grabber
+     ⭐ 0  🗣 C  📅 2026-12-25
+     🔗 https://github.com/potatoheadmr43-a11y/Chrome-Grabber
+     📝 This is a 'simple' piece of code that grabs passwords from browsers with ABE.
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 bizumoges/Azure-SOC-Home-Lab
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/bizumoges/Azure-SOC-Home-Lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 SaturnsVoid/BrowserDataInjector
+     ⭐ 0  🗣 Go  📅 2026-12-25
+     🔗 https://github.com/SaturnsVoid/BrowserDataInjector
+     📝 Inject fake Cookes, Logins, History and more into common Webbrowsers.
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 EdroSoli/EdroSoli.github.io
+     ⭐ 0  🗣 HTML  📅 2026-12-25
+     🔗 https://github.com/EdroSoli/EdroSoli.github.io
+     📝 Sends old links to abdallahmsoliman.github.io
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 Damien020/mea-dbt-elementary
+     ⭐ 0  🗣 PowerShell  📅 2026-12-24
+     🔗 https://github.com/Damien020/mea-dbt-elementary
+     📝 Our delivery checks are dbt tests (is the data fresh, are required fields filled…
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 jpanek/bike-fit
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/jpanek/bike-fit
+     📝 Assistant for bike fitting: which frames and sizes reproduce a fitted position
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 pedro-lucas-melo/wazuh-n8n-alerts
+     ⭐ 0  🗣 HTML  📅 2026-12-24
+     🔗 https://github.com/pedro-lucas-melo/wazuh-n8n-alerts
+     📝 Triagem de alertas do Wazuh com n8n. Seis fluxos por categoria, deduplicação de …
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 dlwndud72682/detection-engineering-public
+     ⭐ 0  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/dlwndud72682/detection-engineering-public
+     📝 Detection engineering treated as software — patterns, detections, system designs…
+     🏷  —
+[2026-12-25 04:58:29 UTC] [NEW]   🆕 📦 jllangley/SOC_AgentSwarm
+     ⭐ 0  🗣 N/A  📅 2026-12-24
+     🔗 https://github.com/jllangley/SOC_AgentSwarm
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:29 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-25 04:58:29 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-25 04:58:29 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-25 04:58:31 UTC] [INFO]   → 23 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 6 NUOVI repository:
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 📦 Snupedogs9345/snupedogs.github.io
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/Snupedogs9345/snupedogs.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 📦 ngoce248-afk/ipa
+     ⭐ 0  🗣 Swift  📅 2026-12-25
+     🔗 https://github.com/ngoce248-afk/ipa
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 📦 EmirHasan443/OceanBoxHenPS410-13
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/EmirHasan443/OceanBoxHenPS410-13
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 📦 geodox/ps5-blu-point-esp32
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/geodox/ps5-blu-point-esp32
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 📦 Senaxx/ps5-fw14-payloads-mirror
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/Senaxx/ps5-fw14-payloads-mirror
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:31 UTC] [NEW]   🆕 📦 chillythecoder/coolioboard3.0
+     ⭐ 0  🗣 Kotlin  📅 2026-12-24
+     🔗 https://github.com/chillythecoder/coolioboard3.0
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 04:58:31 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2026-12-25 04:58:31 UTC] [UPD]   📢 📦 eymenhuda/elnino-autoloader
+     ⭐ 30  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/eymenhuda/elnino-autoloader
+     📝 Offline ElNino WebKit autoloader installer for PS5 14.00-14.42
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-25 04:58:31 UTC] [UPD]   📢 📦 axelrdz-4766/TALOS
+     ⭐ 2  🗣 Python  📅 2026-12-23
+     🔗 https://github.com/axelrdz-4766/TALOS
+     📝 TALOS — autonomous pentesting harness built on Pi: auditable fact/intent graph, …
+     🏷  ai-agents, cybersecurity, hackthebox, pentesting, pi, security-automation
+     🔄 Motivo: repo recente (1gg)
+[2026-12-25 04:58:31 UTC] [UPD]   📢 📦 Andrew-dll/galberik-autoloader
+     ⭐ 0  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/Andrew-dll/galberik-autoloader
+     📝 Offline homescreen launcher for Galberik on PS5 13.60-14.42
+     🏷  appcache, autoloader, elf, homebrew, launcher, payload, playstation-5, ps5
+     🔄 Motivo: repo recente (0gg)
+[2026-12-25 04:58:31 UTC] [UPD]   📢 📦 Kingmike3608/open-antimalware
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/Kingmike3608/open-antimalware
+     📝 Open-source malware scanner for macOS: trojan detection, sandbox, real-time prot…
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-25 04:58:31 UTC] [UPD]   📢 📦 hackcrist/ipa-
+     ⭐ 0  🗣 Swift  📅 2026-12-23
+     🔗 https://github.com/hackcrist/ipa-
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-25 04:58:31 UTC] [INFO] ============================================================
+[2026-12-25 04:58:31 UTC] [INFO] Completato — 23 nuovi, 7 aggiornati, 0 errori
+[2026-12-25 04:58:31 UTC] [INFO] ============================================================
