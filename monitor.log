@@ -166207,3 +166207,338 @@
 [2026-12-25 13:14:33 UTC] [INFO] ============================================================
 [2026-12-25 13:14:33 UTC] [INFO] Completato — 50 nuovi, 8 aggiornati, 0 errori
 [2026-12-25 13:14:33 UTC] [INFO] ============================================================
+[2026-12-25 22:32:37 UTC] [INFO] ============================================================
+[2026-12-25 22:32:37 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-25 22:32:37 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-25 22:32:37 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-25 22:32:37 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-25 22:32:37 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-25 22:32:37 UTC] [INFO] ============================================================
+[2026-12-25 22:32:37 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-25 22:32:37 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-25 22:32:39 UTC] [INFO]   → 9 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-25 22:32:39 UTC] [NEW]   🆕 2 NUOVI repository:
+[2026-12-25 22:32:39 UTC] [NEW]   🆕 📦 wklpdev/windows-kernel-leaked-primitives
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/wklpdev/windows-kernel-leaked-primitives
+     📝 Signed kernel drivers with unexploited primitives. No CVE, no LOLDrivers, no pub…
+     🏷  —
+[2026-12-25 22:32:39 UTC] [NEW]   🆕 📦 wklpdev/wklpmapper
+     ⭐ 10  🗣 C  📅 2026-12-25
+     🔗 https://github.com/wklpdev/wklpmapper
+     📝 BYOVD kernel driver mapper — physical memory R/W, HalDispatch code cave executio…
+     🏷  —
+[2026-12-25 22:32:39 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-25 22:32:39 UTC] [UPD]   📢 📦 Teutades/Teutades
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Teutades/Teutades
+     📝 Perfil e índice de mis repositorios organizado por temas, con descripciones en e…
+     🏷  espanol, github-profile, indice, repositorios
+     🔄 Motivo: repo recente (5gg)
+[2026-12-25 22:32:39 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-25 22:32:39 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-25 22:32:42 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 41 NUOVI repository:
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 rahmankhanjohn/ransomguard
+     ⭐ 0  🗣 Go  📅 2026-12-25
+     🔗 https://github.com/rahmankhanjohn/ransomguard
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 praneethrajbhat/LabOps
+     ⭐ 0  🗣 PowerShell  📅 2026-12-25
+     🔗 https://github.com/praneethrajbhat/LabOps
+     📝 Reusable five-VM Active Directory lab for cybersecurity, red/blue teaming, infra…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 DavideSigurta/openstrap
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/DavideSigurta/openstrap
+     📝 Local-first physiological signal processing & wearable telemetry platform: 1 Hz …
+     🏷  biometrics, ble, fastapi, hrv, self-hosted, signal-processing, sleep-staging, swiftui, timescaledb, wearable, whoop
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 mknblch/cpa-webflasher
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/mknblch/cpa-webflasher
+     📝 WebFlasher PWA, documentation, SD card assets, and public firmware releases for …
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 devilgod1440/Woxsen-Credential-Registry
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/devilgod1440/Woxsen-Credential-Registry
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 CrepuscularRay/AntiGravity
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/CrepuscularRay/AntiGravity
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 alexc3295/macos-digital-color-meter-2.0
+     ⭐ 0  🗣 Swift  📅 2026-12-25
+     🔗 https://github.com/alexc3295/macos-digital-color-meter-2.0
+     📝 Free macOS color picker and screen eyedropper. Right-click to freeze a pixel, co…
+     🏷  appkit, color-management, color-picker, design-tools, digital-color-meter, display-p3, eyedropper, hex-color, liquid-glass, macos, macos-app, rgb, screencapturekit, srgb, swift
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 carl657ma-ctrl/AliPlay
+     ⭐ 0  🗣 Swift  📅 2026-12-25
+     🔗 https://github.com/carl657ma-ctrl/AliPlay
+     📝 AliPlay — Fast, native iOS local video player with Liquid Glass UI, AVFoundation…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 GBMilady/flashcua-apple9
+     ⭐ 0  🗣 Swift  📅 2026-12-24
+     🔗 https://github.com/GBMilady/flashcua-apple9
+     📝 Real-time local Computer-Use Agent on Apple Silicon (M3 Pro 36 GB) — Qwen4-35B-A…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 ljferdinand/ModernFlurry
+     ⭐ 0  🗣 C++  📅 2026-12-24
+     🔗 https://github.com/ljferdinand/ModernFlurry
+     📝 a modern upgrade to the classic Mac Screensaver Flurry for MacOS and Windows. GP…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 byahmadammar/netledger
+     ⭐ 0  🗣 Rust  📅 2026-12-25
+     🔗 https://github.com/byahmadammar/netledger
+     📝 Local-first, strictly read-only Windows outbound connection logger in Rust (IP H…
+     🏷  authenticode, ip-helper, local-first, network-monitoring, ratatui, rust, security, sqlite, tui, windows
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 0xauditx/trailglass
+     ⭐ 0  🗣 Go  📅 2026-12-25
+     🔗 https://github.com/0xauditx/trailglass
+     📝 Passive behavioral evidence correlation and containment simulation engine for de…
+     🏷  ai-security, api-security, blue-team, cybersecurity, go, incident-response, security-analytics, zero-dependencies
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 zerovexz/silentnet-field-report
+     ⭐ 2  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/zerovexz/silentnet-field-report
+     📝 SilentNet field report: a Fabric-disguised Java stealer, 30 recovered Python mod…
+     🏷  c2-infrastructure, fabric-mod, infostealer, java-malware, polygon-blockchain, python-decompilation, threat-research
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 DrOlu/hyp-plasma
+     ⭐ 0  🗣 TypeScript  📅 2026-12-25
+     🔗 https://github.com/DrOlu/hyp-plasma
+     📝 hyp.plasma: Pi Roam plugin for Plasma EDR fleet deployment, configuration and op…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 josartr/soar-system
+     ⭐ 0  🗣 Java  📅 2026-12-25
+     🔗 https://github.com/josartr/soar-system
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 kevin-coder25/sentinel-os-lite
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/kevin-coder25/sentinel-os-lite
+     📝 Real-time Linux process security and file integrity monitor. C++20 · .NET 10 · P…
+     🏷  cpp20, dotnet, file-integrity-monitoring, inotify, linux, operating-systems, process-monitor, pyqt6, python, security
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 cyberscout7/soc-lab
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/cyberscout7/soc-lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 jblack541-sketch/agent-guard-jev
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/jblack541-sketch/agent-guard-jev
+     📝 Open-source Jev-style structured probabilistic AI-agent safety classifier harden…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 TaoLe-si/pwsh
+     ⭐ 0  🗣 Rust  📅 2026-12-25
+     🔗 https://github.com/TaoLe-si/pwsh
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 Rajesh2107/Rajesh2107
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/Rajesh2107/Rajesh2107
+     📝 My GitHub profile
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 xxxizum1kxxx/PodsPaw
+     ⭐ 0  🗣 Kotlin  📅 2026-12-25
+     🔗 https://github.com/xxxizum1kxxx/PodsPaw
+     📝 AirPods manager for Android in the Yoin Material 3 Expressive design language, w…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 Ch0mpaa/pyligolo
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/Ch0mpaa/pyligolo
+     📝 Pure-python ligolo-ng v0.9.3 agent — deploy where you can't drop a Go binary. Pr…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 MurshiIsSniching/ps3-connect
+     ⭐ 0  🗣 C++  📅 2026-12-25
+     🔗 https://github.com/MurshiIsSniching/ps3-connect
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 arthurevaristo/lab-malware-simulado-python-dio
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/arthurevaristo/lab-malware-simulado-python-dio
+     📝 Simulação educacional de Ransomware e Keylogger em Python em ambiente controlado…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 zerovexz/bombay-stealer-casefile
+     ⭐ 2  🗣 PowerShell  📅 2026-12-25
+     🔗 https://github.com/zerovexz/bombay-stealer-casefile
+     📝 Bombay Stealer casefile: a builder-generated EXE, Ghidra notes, runtime XOR stri…
+     🏷  ghidra, infostealer, malware-casefile, pe-analysis, persistence, reverse-engineering, windows-internals
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 chirag-bhil/spigen-p10ctl
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/chirag-bhil/spigen-p10ctl
+     📝 Unofficial Linux controller for the Spigen SA-HP P10
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 desoky221/haris-edr
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/desoky221/haris-edr
+     📝 A small EDR: finds a blocked program, saves the proof, stops it.
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 bx1mdhz/cyber-resilience-management-platform
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/bx1mdhz/cyber-resilience-management-platform
+     📝 BIG offline cyber resilience platform: critical services, RTO/RPO, immutable bac…
+     🏷  business-continuity, cyber-resilience, cybersecurity, disaster-recovery, flask, python, ransomware-readiness
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 bx1mdhz/ot-ics-security-platform
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/bx1mdhz/ot-ics-security-platform
+     📝 BIG offline OT/ICS security platform: Purdue segmentation, remote access, PLC ba…
+     🏷  cybersecurity, flask, ics, industrial-security, ot-security, purdue-model, python, scada
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 IronAdamant/Legatus
+     ⭐ 0  🗣 Rust  📅 2026-12-25
+     🔗 https://github.com/IronAdamant/Legatus
+     📝 Pure-std zero-dependency Rust stratified 3-tier cross-model headless dispatcher …
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 nullbyter19/nullbyter19.github.io
+     ⭐ 0  🗣 HTML  📅 2026-12-25
+     🔗 https://github.com/nullbyter19/nullbyter19.github.io
+     📝 nullbyter19 — r19 security research index: AV/EDR evasion, payload delivery, exp…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 speed4andy/atrei
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/speed4andy/atrei
+     📝 ATREI — self-hosted pentest tool for authorized web & network security assessmen…
+     🏷  ai-agent, autonomous-agents, cybersecurity, docker, fastapi, llm, mit-license, pentest, pentesting, react, recon, security-scanner, security-tools, vulnerability-scanner, web-security
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 xiaohuang-6/pc-8465-flare-energy-partition
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/xiaohuang-6/pc-8465-flare-energy-partition
+     📝 PC-008465: Solar-flare reconnection 2D spectral-Maxwell PIC audit, relativistic/…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 darshankuberagowda/iam-architecture-diagrams
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/darshankuberagowda/iam-architecture-diagrams
+     📝 Enterprise IAM Architecture Portfolio: Identity Lifecycle (JML), SoD Enforcement…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 strawberryHunter/felens
+     ⭐ 0  🗣 TypeScript  📅 2026-12-25
+     🔗 https://github.com/strawberryHunter/felens
+     📝 Free energies from alchemical simulations (TI, BAR, MBAR) in the browser. Reads …
+     🏷  alchemical-free-energy, amber, computational-chemistry, free-energy, gromacs, mbar, molecular-dynamics, thermodynamic-integration
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 HamzaBourras/hyperdoc
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/HamzaBourras/hyperdoc
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 aishakhan0426-sys/mini-edr
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/aishakhan0426-sys/mini-edr
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 khidirmuazu23/rig-exploit-kit-cerber-analysis
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/khidirmuazu23/rig-exploit-kit-cerber-analysis
+     📝 SOC Analysis of RIG Exploit Kit delivering Cerber Ransomware - Kibana, Sguil, Wi…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 alexmontejodeluna/network-ids-zeroday-soc-platform
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/alexmontejodeluna/network-ids-zeroday-soc-platform
+     📝 Real-data Network IDS, 17-attack zero-day cliff, PCA+Mahalanobis anomaly fusion …
+     🏷  ai-education, anomaly-detection, conformal-prediction, cybersecurity, fastapi, intrusion-detection, mitre-attack, nis2, sqlite, zero-day
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 umarfarooq003/forensix-ai
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/umarfarooq003/forensix-ai
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:42 UTC] [NEW]   🆕 📦 ziyashalbuzlu/ziyashalbuzlu.github.io
+     ⭐ 0  🗣 Astro  📅 2026-12-25
+     🔗 https://github.com/ziyashalbuzlu/ziyashalbuzlu.github.io
+     📝 Personal cybersecurity portfolio featuring hands-on projects, SOC labs, Blue Tea…
+     🏷  —
+[2026-12-25 22:32:42 UTC] [UPD]   📢 3 repository AGGIORNATI:
+[2026-12-25 22:32:42 UTC] [UPD]   📢 📦 OskarGroth/ZeroKit
+     ⭐ 291  🗣 Swift  📅 2026-12-18
+     🔗 https://github.com/OskarGroth/ZeroKit
+     📝 An exploration of direct-to-Metal UI for Apple platforms in the agentic era.
+     🏷  accessibility, ai, appkit, ios, macos, metal, native, swift, swiftui, ui
+     🔄 Motivo: repo recente (7gg)
+[2026-12-25 22:32:42 UTC] [UPD]   📢 📦 ishandutta2007/Awesome-Enterprise-Security-Integrations
+     ⭐ 1  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/ishandutta2007/Awesome-Enterprise-Security-Integrations
+     📝 Top Enterprise Security Integrations (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, enterprise-security, secops, siem, soar
+     🔄 Motivo: repo recente (0gg)
+[2026-12-25 22:32:42 UTC] [UPD]   📢 📦 OpenDKG/LockTier
+     ⭐ 1  🗣 C#  📅 2026-12-18
+     🔗 https://github.com/OpenDKG/LockTier
+     📝 Local-first 12-layer endpoint shield, AI agent & MCP guard, ClickFix shield, Age…
+     🏷  ai-gateway, claude-code, clickfix, cursor, cybersecurity, dlp, endpoint-security, firewall, mcp-security, zero-telemetry
+     🔄 Motivo: repo recente (7gg)
+[2026-12-25 22:32:42 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-25 22:32:42 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-25 22:32:44 UTC] [INFO]   → 34 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 7 NUOVI repository:
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 The-OffSec-Desk/kernex
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/The-OffSec-Desk/kernex
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 bouaftehyoussef-dot/bft7x
+     ⭐ 1  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/bouaftehyoussef-dot/bft7x
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 scorpion511/PS4-NEX
+     ⭐ 0  🗣 JavaScript  📅 2026-12-25
+     🔗 https://github.com/scorpion511/PS4-NEX
+     📝 PS4 ALL FIRMWARES NEX/GOLD HEN
+     🏷  —
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 linobollansee/Cyber-Attack-and-Hacking-Methods-A-Defined-Taxonomy
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/linobollansee/Cyber-Attack-and-Hacking-Methods-A-Defined-Taxonomy
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 BloedeBleidd/muse-glimmer-cuda
+     ⭐ 0  🗣 Cuda  📅 2026-12-25
+     🔗 https://github.com/BloedeBleidd/muse-glimmer-cuda
+     📝 Bare-metal C++20/CUDA sm_120 inference server for Meta Muse Glimmer 1.5 30B (EXL…
+     🏷  blackwell, cpp20, cuda, exl3, flash-attention, kv-cache, llm-inference, multimodal, openai-api, rtx-5070-ti, sm120, speculative-decoding
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 cchopin/kernel-exploitation-fr
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/cchopin/kernel-exploitation-fr
+     📝 Traduction française d'un dojo communautaire pwn.college
+     🏷  —
+[2026-12-25 22:32:44 UTC] [NEW]   🆕 📦 xiaohuang-6/opb-44-rydberg-cz
+     ⭐ 0  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/xiaohuang-6/opb-44-rydberg-cz
+     📝 OpenPhysics-Bench Problem 44 (rydberg-robust-cz): interval-certified 2048-segmen…
+     🏷  —
+[2026-12-25 22:32:44 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2026-12-25 22:32:44 UTC] [UPD]   📢 📦 inaciopestana/Office365_on_ARM64_Termux
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/inaciopestana/Office365_on_ARM64_Termux
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-25 22:32:44 UTC] [UPD]   📢 📦 Senaxx/ps5-fw14-payloads-mirror
+     ⭐ 1  🗣 N/A  📅 2026-12-25
+     🔗 https://github.com/Senaxx/ps5-fw14-payloads-mirror
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-25 22:32:44 UTC] [UPD]   📢 📦 eymenhuda/elnino-autoloader
+     ⭐ 191  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/eymenhuda/elnino-autoloader
+     📝 Offline ElNino WebKit autoloader installer for PS5 14.00-14.42
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-25 22:32:44 UTC] [UPD]   📢 📦 XPANGWAN/XP-WOBKOT
+     ⭐ 0  🗣 Shell  📅 2026-12-20
+     🔗 https://github.com/XPANGWAN/XP-WOBKOT
+     📝 XP WOBKOT is an independent PlayStation 4 WebKit exploit project by XPANGWAN, fo…
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2026-12-25 22:32:44 UTC] [UPD]   📢 📦 prada101010/ghostlock-k419-adapter
+     ⭐ 0  🗣 C  📅 2026-12-22
+     🔗 https://github.com/prada101010/ghostlock-k419-adapter
+     📝 GhostLock CVE-2026-43499 adapter for 4.19.152-perf+ (K419)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-25 22:32:44 UTC] [UPD]   📢 📦 Edigax/ps5-14xx-host
+     ⭐ 68  🗣 JavaScript  📅 2026-12-24
+     🔗 https://github.com/Edigax/ps5-14xx-host
+     📝 Offline-capable PS5 14.00 – 14.42 WebKit & kernel exploit host (powered by ElNin…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-25 22:32:44 UTC] [INFO] ============================================================
+[2026-12-25 22:32:44 UTC] [INFO] Completato — 50 nuovi, 10 aggiornati, 0 errori
+[2026-12-25 22:32:44 UTC] [INFO] ============================================================
