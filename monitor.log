@@ -167140,3 +167140,409 @@
 [2026-12-26 12:35:20 UTC] [INFO] ============================================================
 [2026-12-26 12:35:20 UTC] [INFO] Completato — 53 nuovi, 8 aggiornati, 0 errori
 [2026-12-26 12:35:20 UTC] [INFO] ============================================================
+[2026-12-26 21:29:19 UTC] [INFO] ============================================================
+[2026-12-26 21:29:19 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-26 21:29:19 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-26 21:29:19 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-26 21:29:19 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-26 21:29:19 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-26 21:29:19 UTC] [INFO] ============================================================
+[2026-12-26 21:29:19 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-26 21:29:19 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-26 21:29:21 UTC] [INFO]   → 10 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-26 21:29:21 UTC] [NEW]   🆕 3 NUOVI repository:
+[2026-12-26 21:29:21 UTC] [NEW]   🆕 📦 LBarbosaSilva/rat-hunter
+     ⭐ 1  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/LBarbosaSilva/rat-hunter
+     📝 Offline Threat Hunting Query Builder & IoC/Behavior Workbench for Elastic, Panor…
+     🏷  —
+[2026-12-26 21:29:21 UTC] [NEW]   🆕 📦 mystness/MystHunter-
+     ⭐ 1  🗣 C#  📅 2026-12-26
+     🔗 https://github.com/mystness/MystHunter-
+     📝 Крутая программка для поиска читов для minecraft bedrock
+     🏷  —
+[2026-12-26 21:29:21 UTC] [NEW]   🆕 📦 LocalAlloc/WinSpy
+     ⭐ 0  🗣 C  📅 2026-12-26
+     🔗 https://github.com/LocalAlloc/WinSpy
+     📝 This is a malware I created during my inactivity of over 2 years from the malwar…
+     🏷  —
+[2026-12-26 21:29:21 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-26 21:29:21 UTC] [UPD]   📢 📦 adithyaramadugu-2207/siem_detections
+     ⭐ 0  🗣 CQL  📅 2026-12-21
+     🔗 https://github.com/adithyaramadugu-2207/siem_detections
+     📝 The rules here are updated on daily basis using my AI agents by analysing daily …
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2026-12-26 21:29:21 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-26 21:29:21 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-26 21:29:23 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 36 NUOVI repository:
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 Sipsup/Meteocore-animationer
+     ⭐ 0  🗣 HTML  📅 2026-12-26
+     🔗 https://github.com/Sipsup/Meteocore-animationer
+     📝 Animationer fra DMI api
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 heedguard/heedguard
+     ⭐ 1  🗣 Go  📅 2026-12-25
+     🔗 https://github.com/heedguard/heedguard
+     📝 Read-only security watcher for developers on macOS: tells you only about the vul…
+     🏷  cve, developer-tools, go, macos, menu-bar-app, osv, security, supply-chain-security, swiftui, vulnerability-scanner
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 Ryuk0x01/ransomware-lab
+     ⭐ 0  🗣 C++  📅 2026-12-26
+     🔗 https://github.com/Ryuk0x01/ransomware-lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 DeanMcCoppin/EDR_tollfree
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/DeanMcCoppin/EDR_tollfree
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 alexvikman/blick
+     ⭐ 0  🗣 Rust  📅 2026-12-25
+     🔗 https://github.com/alexvikman/blick
+     📝 Native GPU-rendered Apple Remote Desktop (ARD) & macOS Screen Sharing (RFB 003.8…
+     🏷  apple-remote-desktop, gpui, macos, remote-desktop, rfb, rust, screen-sharing, srtp, vnc, windows
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 mohamedsabryinfo3/miter-att-ck-ttps
+     ⭐ 0  🗣 HTML  📅 2026-12-26
+     🔗 https://github.com/mohamedsabryinfo3/miter-att-ck-ttps
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 stagefright5/ansuz
+     ⭐ 0  🗣 Rust  📅 2026-12-26
+     🔗 https://github.com/stagefright5/ansuz
+     📝 Ansuz (ᚨ) — macOS GPU-rendered media player built with Rune on a bundled libVLC …
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 nabhjee1/nabhjee1
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/nabhjee1/nabhjee1
+     📝 Cybersecurity Analyst portfolio | Microsoft Sentinel, KQL threat hunting, EDR tr…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 satperm/boletarian-apple
+     ⭐ 5  🗣 Rust  📅 2026-12-26
+     🔗 https://github.com/satperm/boletarian-apple
+     📝 Demon's Souls (PS5) running natively on Apple Silicon: the game's own code recom…
+     🏷  apple-silicon, demons-souls, game-port, macos, macos-gaming, metal, metal4, ps5, rust, static-recompilation, swiftui
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 tantawix/TriageKit
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/tantawix/TriageKit
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 SamuelBLong/Flipper-Forensic-Scripts-v2
+     ⭐ 0  🗣 PowerShell  📅 2026-12-26
+     🔗 https://github.com/SamuelBLong/Flipper-Forensic-Scripts-v2
+     📝 Reliability-hardened rewrite of Flipper Zero / Momentum BadUSB_MSC forensic tria…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 AttackerU/Task-4-Cloud-Security-Incident-Response-Capstone
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/AttackerU/Task-4-Cloud-Security-Incident-Response-Capstone
+     📝 Cloud Security, Incident Response & Cybersecurity Capstone Project
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 halilbuyukkayaer-lgtm/ecg-sleep-apnea-analysis
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/halilbuyukkayaer-lgtm/ecg-sleep-apnea-analysis
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 eful92/EDRA
+     ⭐ 0  🗣 TypeScript  📅 2026-12-26
+     🔗 https://github.com/eful92/EDRA
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 morrowww/zero-trust-vault
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/morrowww/zero-trust-vault
+     📝 Zero-Trust ABAC Policy Decision Point (PDP), JWT/JWS cryptographic auditor, SHA-…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 EvMac0/PatchShell32DLL
+     ⭐ 0  🗣 Rust  📅 2026-12-26
+     🔗 https://github.com/EvMac0/PatchShell32DLL
+     📝 Windows 11 test-signing desktop watermark patcher (ntdll hook / custom text)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 nabhjee1/sentinel-kql-threat-hunting
+     ⭐ 1  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/nabhjee1/sentinel-kql-threat-hunting
+     📝 Cloud SIEM incident investigation & KQL threat hunting lab using Microsoft Senti…
+     🏷  incident-response, kql, microsoft-sentinel, mitre-attack, soc-analyst, threat-hunting
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 redha-ferdi/AI-Projects
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/redha-ferdi/AI-Projects
+     📝 AI-powered IT operations, machine learning, RAG, local LLM, supervised AI agents…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 LBarbosaSilva/rat-hunter
+     ⭐ 1  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/LBarbosaSilva/rat-hunter
+     📝 Offline Threat Hunting Query Builder & IoC/Behavior Workbench for Elastic, Panor…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 uppercrusteve/cmdguard
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/uppercrusteve/cmdguard
+     📝 Offline read-only shell command risk triage: flags recursive deletes, download-p…
+     🏷  ai-agents, cli, destructive-command-guard, developer-tools, nightshift, python, security, shell, static-analysis, zero-dependencies
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 rj270387-maker/ProcessAuditor
+     ⭐ 0  🗣 C#  📅 2026-12-26
+     🔗 https://github.com/rj270387-maker/ProcessAuditor
+     📝 Lightweight Windows EDR prototype and TCP network auditor in C# (.NET 10)
+     🏷  csharp, cybersecurity, dotnet, edr, process-monitor, winapi
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 IT11GG/PulseLinux-Sycamore
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/IT11GG/PulseLinux-Sycamore
+     📝 Offline Linux bring-up for Lenovo Idea Tab TB336FU (MT6835). Experimental. See R…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 realbhavya/AI-NETWORK-THREAT-DETECTION-
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/realbhavya/AI-NETWORK-THREAT-DETECTION-
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 ivorsuarez/LumiMax
+     ⭐ 0  🗣 Swift  📅 2026-12-26
+     🔗 https://github.com/ivorsuarez/LumiMax
+     📝 ☀️ LumiMax: brillo XDR extra (hasta 1000 nits) para MacBook Pro. App gratuita de…
+     🏷  brightness, free, hdr, macbook-pro, macos, menu-bar-app, open-source, swift, swiftui, xdr
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 axe08/bluetooth-printer-pairing-fix
+     ⭐ 0  🗣 Java  📅 2026-12-26
+     🔗 https://github.com/axe08/bluetooth-printer-pairing-fix
+     📝 Fix for Bluetooth label/receipt printers that won't pair or connect on Android (…
+     🏷  android, bluetooth, bluetooth-printer, label-printer, makeid, p31s, pixel, thermal-printer
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 alexbez/bt-controller
+     ⭐ 1  🗣 C++  📅 2026-12-26
+     🔗 https://github.com/alexbez/bt-controller
+     📝 BT controller script
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 Hoanganhvu123/aegisgrid-soar
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/Hoanganhvu123/aegisgrid-soar
+     📝 AegisGrid SOAR v1.0.0 — Autonomous Security Operations, Visual Incident Playbook…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 Hoanganhvu123/legaldisco-edrm
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/Hoanganhvu123/legaldisco-edrm
+     📝 LegalDisco EDRM v1.0.0 — Enterprise Litigation eDiscovery Processing, Near-Dedup…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 ediproducer-byte/Edriis
+     ⭐ 0  🗣 HTML  📅 2026-12-26
+     🔗 https://github.com/ediproducer-byte/Edriis
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 DJPaprika/ops-agent
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/DJPaprika/ops-agent
+     📝 Lightweight local ReAct tool-calling agent for ops & security log analysis (pure…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 MichalisDBA/rustwatch
+     ⭐ 0  🗣 Rust  📅 2026-12-26
+     🔗 https://github.com/MichalisDBA/rustwatch
+     📝 Lightweight Linux inotify file watcher with PHP/Python/shell/ELF content scannin…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 liudonghua123/bluetooth-protocol-visualizer
+     ⭐ 0  🗣 TypeScript  📅 2026-12-26
+     🔗 https://github.com/liudonghua123/bluetooth-protocol-visualizer
+     📝 Interactive Bluetooth Classic (BR/EDR) & Low Energy protocol visualizer with ful…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 lhwlhw0829-cmd/lhwlhw0829-cmd
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/lhwlhw0829-cmd/lhwlhw0829-cmd
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 kartiknirwan18/vpn-ztna
+     ⭐ 0  🗣 Go  📅 2026-12-26
+     🔗 https://github.com/kartiknirwan18/vpn-ztna
+     📝 WireGuard-based Zero Trust Network Access Platform
+     🏷  —
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 bx1mdhz/detection-engineering-platform
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/bx1mdhz/detection-engineering-platform
+     📝 Detection engineering platform: MITRE coverage, rule testing, false-positive tun…
+     🏷  blue-team, cybersecurity, detection-engineering, flask, mitre-attack, python, sigma, soc
+[2026-12-26 21:29:23 UTC] [NEW]   🆕 📦 LocalAlloc/WinSpy
+     ⭐ 0  🗣 C  📅 2026-12-26
+     🔗 https://github.com/LocalAlloc/WinSpy
+     📝 This is a malware I created during my inactivity of over 2 years from the malwar…
+     🏷  —
+[2026-12-26 21:29:23 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-26 21:29:23 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-26 21:29:23 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-26 21:29:26 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 30 NUOVI repository:
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 amarko18/1405
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/amarko18/1405
+     📝 تعديل من 9:00 الى 14:05
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 nyushagn12/Cyanide-Terminus
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/nyushagn12/Cyanide-Terminus
+     📝 Cyanide with Terminus kernel backend and iPhone14,2 iOS 27.0.1 profile
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 abzalnurlanuly/Terminus
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/abzalnurlanuly/Terminus
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 RomashkaTea/Fluidity
+     ⭐ 7  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/RomashkaTea/Fluidity
+     📝 An iOS app for changing open/close app animation speed on iOS 27 (via RemoteCall…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 lol367032-dot/terminus-iphone17-2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/lol367032-dot/terminus-iphone17-2
+     📝 Terminus target profile for iPhone17,2 / 24A446 (private build workspace)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 miron302/Terminus-Universal
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/miron302/Terminus-Universal
+     📝 A port of terminus for every device, with proper offsets. (Most devices aren't t…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 jianku789/ps5upload
+     ⭐ 0  🗣 TypeScript  📅 2026-12-26
+     🔗 https://github.com/jianku789/ps5upload
+     📝 Personal PS5Upload build with connection-level WebDAV User-Agent and redirect-aw…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 Darkatek7/ps5-blu-point-autoloader
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/Darkatek7/ps5-blu-point-autoloader
+     📝 Boot-to-jailbreak PS5 autoloader: DHCPv6 blu-point pre-auth RCE -> Relapse -> el…
+     🏷  autoloader, dhcpv6, docker, homebrew, ps5, ps5-exploit, ps5-jailbreak, relapse
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 Justin-diaz-droid/terminus-iphone14
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/Justin-diaz-droid/terminus-iphone14
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 EricBriscoe/agent-airlock
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/EricBriscoe/agent-airlock
+     📝 Run a coding agent's task in a throwaway container, gate the change, and keep a …
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 Carloskun1/davidmazo2026
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/Carloskun1/davidmazo2026
+     📝 Host personal 
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 sherifps5/14.5
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/sherifps5/14.5
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 modey219/Terminus-iPad9
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/modey219/Terminus-iPad9
+     📝 iPad 9 (iPad12,1) / iPadOS 27.0.1 (24A446) Terminus kernel R/W profile generated…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 IloveMita-cx/terminus-144
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/IloveMita-cx/terminus-144
+     📝 Terminus port for iPhone14,4 iOS 27.2 (24B119) - device profile
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 nguyenls3005-cell/ios-flagflipper-main
+     ⭐ 1  🗣 Swift  📅 2026-12-26
+     🔗 https://github.com/nguyenls3005-cell/ios-flagflipper-main
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 soci-art/penumbra
+     ⭐ 2  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/soci-art/penumbra
+     📝 Penumbra: iOS 27.0-27.2.1 semi-jailbreak (Terminus ANE kernel R/W + Cyanide user…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 affanansari7718-tech/Linux-Security-Assessment-and-Hardening-Recommendations
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/affanansari7718-tech/Linux-Security-Assessment-and-Hardening-Recommendations
+     📝 Linux security assessment and hardening recommendations for Ubuntu 24.04.2 LTS i…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 modey220/Terminus-iPad9
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/modey220/Terminus-iPad9
+     📝 iPad 9 (iPad12,1) / iPadOS 27.0.1 (24A446) Terminus kernel R/W profile generated…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 yshen6441/Terminus-iphone13-1-24A446
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/yshen6441/Terminus-iphone13-1-24A446
+     📝 Terminus for iPhone 12 mini (iPhone13,1), iOS 27.0.1 (24A446) — H13 ANE kernel R…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 heyskylo/Terminus
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/heyskylo/Terminus
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 kolbicz/Cyanide-terminus
+     ⭐ 39  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/kolbicz/Cyanide-terminus
+     📝 Private Cyanide 2.0 / Terminus iOS 27 development
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 shyalice/lara
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/shyalice/lara
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 sechless/test
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/sechless/test
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 ghosthash9/09
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/ghosthash9/09
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 CHAMALY/terminus-ipa
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/CHAMALY/terminus-ipa
+     📝 Terminus ANE exploit - unsigned IPA cloud build
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 Mariaax/Dopamine-Terminus
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/Mariaax/Dopamine-Terminus
+     📝 Dopamine fork with the Terminus ANE kernel exploit for iOS 27.0-27.2.1
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 niyokistone/coruna-jailbreak
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/niyokistone/coruna-jailbreak
+     📝 Coruna Jailbreak: sanitized arm64e host, Engine patch and field notes for a veri…
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 a-chernobrov/k8s-pentest-roadmap
+     ⭐ 0  🗣 Shell  📅 2026-12-26
+     🔗 https://github.com/a-chernobrov/k8s-pentest-roadmap
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 nyushagn12/ios-flagflipper
+     ⭐ 1  🗣 Swift  📅 2026-12-26
+     🔗 https://github.com/nyushagn12/ios-flagflipper
+     📝 FlagFlipper with iPhone14,2 iOS 27.0.1 Terminus support
+     🏷  —
+[2026-12-26 21:29:26 UTC] [NEW]   🆕 📦 ZMzwzh/terminus-ipa-build
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/ZMzwzh/terminus-ipa-build
+     📝 Terminus build (iPhone15,3 / 24B156) - PR #12 snapshot + CI
+     🏷  —
+[2026-12-26 21:29:26 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2026-12-26 21:29:26 UTC] [UPD]   📢 📦 inaciopestana/Office365_on_ARM64_Termux
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/inaciopestana/Office365_on_ARM64_Termux
+     📝 Office 365 (build 2108) running on chroot Ubuntu 26.04 ARM64 via Termux
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-26 21:29:26 UTC] [UPD]   📢 📦 mendelsabb/argza
+     ⭐ 0  🗣 Go  📅 2026-12-25
+     🔗 https://github.com/mendelsabb/argza
+     📝 Finds the gaps that take Linux servers down or let attackers in, and alerts you …
+     🏷  alerting, devops, linux, mcp, monitoring, observability, security, sysadmin
+     🔄 Motivo: repo recente (1gg)
+[2026-12-26 21:29:26 UTC] [UPD]   📢 📦 prada101010/ghostlock-k419-adapter
+     ⭐ 0  🗣 C  📅 2026-12-22
+     🔗 https://github.com/prada101010/ghostlock-k419-adapter
+     📝 GhostLock CVE-2026-43499 adapter for 4.19.152-perf+ (K419)
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-12-26 21:29:26 UTC] [UPD]   📢 📦 Vladekbrov/terminus-bringup
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/Vladekbrov/terminus-bringup
+     📝 Terminus ANE krw bring-up for iPhone15,4 / 24A5380h
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-26 21:29:26 UTC] [UPD]   📢 📦 Revealer-team/Terminus
+     ⭐ 728  🗣 Objective-C  📅 2026-12-25
+     🔗 https://github.com/Revealer-team/Terminus
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-26 21:29:26 UTC] [INFO] ============================================================
+[2026-12-26 21:29:26 UTC] [INFO] Completato — 69 nuovi, 6 aggiornati, 0 errori
+[2026-12-26 21:29:26 UTC] [INFO] ============================================================
