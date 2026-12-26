@@ -166542,3 +166542,263 @@
 [2026-12-25 22:32:44 UTC] [INFO] ============================================================
 [2026-12-25 22:32:44 UTC] [INFO] Completato — 50 nuovi, 10 aggiornati, 0 errori
 [2026-12-25 22:32:44 UTC] [INFO] ============================================================
+[2026-12-26 04:56:59 UTC] [INFO] ============================================================
+[2026-12-26 04:56:59 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-26 04:56:59 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-26 04:56:59 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-26 04:56:59 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-26 04:56:59 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-26 04:56:59 UTC] [INFO] ============================================================
+[2026-12-26 04:56:59 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-26 04:56:59 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-26 04:57:01 UTC] [INFO]   → 5 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-26 04:57:01 UTC] [INFO]   ✓ Nessun repo nuovo
+[2026-12-26 04:57:01 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-26 04:57:01 UTC] [UPD]   📢 📦 wklpdev/wklpmapper
+     ⭐ 11  🗣 C  📅 2026-12-25
+     🔗 https://github.com/wklpdev/wklpmapper
+     📝 BYOVD kernel driver mapper — physical memory R/W, HalDispatch code cave executio…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-26 04:57:01 UTC] [UPD]   📢 📦 tcrsecurity/BYOVD
+     ⭐ 4  🗣 C++  📅 2026-12-25
+     🔗 https://github.com/tcrsecurity/BYOVD
+     📝 Here You Can Find Out Vunerable Dirver and There Project Files
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-26 04:57:01 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-26 04:57:01 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-26 04:57:03 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 30 NUOVI repository:
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 karuppan-sec/pidboss
+     ⭐ 0  🗣 Rust  📅 2026-12-26
+     🔗 https://github.com/karuppan-sec/pidboss
+     📝 Self-hosted, detection-only EDR for Windows. Watches every process on the floor …
+     🏷  blue-team, edr, rust, sigma-rules, threat-detection, windows
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 ChayanPanchal/Security-Portfolio
+     ⭐ 0  🗣 N/A  📅 2026-12-26
+     🔗 https://github.com/ChayanPanchal/Security-Portfolio
+     📝 A SOC analyst portfolio featuring fictional incident reports, Splunk detection q…
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 NaiLuo003/RIFT
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/NaiLuo003/RIFT
+     📝 Claude Code 越狱指令装配工具。
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 blckhat-cmd/datashield-universal
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/blckhat-cmd/datashield-universal
+     📝 Local-first personal data discovery and DPDP data mapping
+     🏷  cybersecurity, data-discovery, data-privacy, dpdp, pii-detection, python
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 shenziggy0/codex-armor
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/shenziggy0/codex-armor
+     📝 无限N代 · Codex 装甲 —— Codex CLI 破甲提示词与工具链：5 模式 / 22 槽位 / MCP 工具 / 49 探针回归 / 一键回滚（非商…
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 Akshithreddygopu/new_canary_gaurd
+     ⭐ 0  🗣 Shell  📅 2026-12-26
+     🔗 https://github.com/Akshithreddygopu/new_canary_gaurd
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 Luis-suarez/frama
+     ⭐ 0  🗣 Rust  📅 2026-12-26
+     🔗 https://github.com/Luis-suarez/frama
+     📝 Frama 帧影 — An open-source big-screen media player for Emby, Jellyfin, Plex & fnO…
+     🏷  android-tv, compose-multiplatform, emby, fnos, jellyfin, media3, plex, rust, video-player
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 garysahib/wardlattice
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/garysahib/wardlattice
+     📝 Open Autonomous Defense Platform (in development) — vendor-neutral detection eng…
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 hdung274520/bt-sync
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/hdung274520/bt-sync
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 wrwaan/threat-intel-feed
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/wrwaan/threat-intel-feed
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 xonoxitron/bulkhead
+     ⭐ 0  🗣 Rust  📅 2026-12-25
+     🔗 https://github.com/xonoxitron/bulkhead
+     📝 ⚓ Verifier-safe Linux eBPF CO-RE + Rust host containment daemon: 64B causal flig…
+     🏷  ai-security, cisa-kev, cybersecurity, detection-engineering, ebpf, ebpf-lsm, edr, eu-cra, forensics, incident-response, kubernetes-security, linux-kernel-security, malware-detection, min-cut, ocsf, runtime-security, rust, siem, threat-detection, zero-trust
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 UltraNecromancer/oiofpb
+     ⭐ 0  🗣 TypeScript  📅 2026-12-26
+     🔗 https://github.com/UltraNecromancer/oiofpb
+     📝 error402 DEX on zkSYS testnet: Uniswap V2 deployment, tests and trading website …
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 leonsuv/BestDisplay
+     ⭐ 0  🗣 Swift  📅 2026-12-26
+     🔗 https://github.com/leonsuv/BestDisplay
+     📝 Free, 100% open-source native macOS display manager — 2x HiDPI scaling, Apple Si…
+     🏷  3d-lut, apple-silicon, betterdisplay-alternative, brightness-control, ddc-ci, display-manager, edid, hdr, hidpi, macos, mcp-server, monitorcontrol, open-source, swift, virtual-display, xdr
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 MCshamrock/dsh-shutdown-on-done
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/MCshamrock/dsh-shutdown-on-done
+     📝 「完成后关机」— per-conversation shutdown-when-done toggle for DeepSeek Harness (Window…
+     🏷  deepseek-harness, dsh, dsh-plugin, plugin, shutdown, windows
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 CyberKareem/KameKi
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/CyberKareem/KameKi
+     📝 Authenticated VA solution using free tools
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 AhmedHari/Mini-SOC-Lab
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/AhmedHari/Mini-SOC-Lab
+     📝 Defensive SOC training lab: normalized event ingestion, authentication correlati…
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 ark84/ryumetal
+     ⭐ 0  🗣 Swift  📅 2026-12-25
+     🔗 https://github.com/ark84/ryumetal
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 marceloasl99/scan-it-ot-network
+     ⭐ 1  🗣 PowerShell  📅 2026-12-25
+     🔗 https://github.com/marceloasl99/scan-it-ot-network
+     📝  Read-only PowerShell toolkit for Cisco switch & FortiGate inventory across IT/O…
+     🏷  cisco, fortigate, html-report, industrial-network, it-ot, network-inventory, network-topology, ot-security, windows-server
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 orisiem/orisiem
+     ⭐ 0  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/orisiem/orisiem
+     📝 ORI SIEM — SIEM+SOAR open source
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 3072291799-wq/lan-sharing-fix
+     ⭐ 0  🗣 PowerShell  📅 2026-12-26
+     🔗 https://github.com/3072291799-wq/lan-sharing-fix
+     📝 Windows 局域网互联互通 / 网络发现 / 打印机共享 一键修复脚本（PowerShell，15 项自动修复 + 诊断报告）
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 aymanabdullahrassam/EDR-Platform
+     ⭐ 1  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/aymanabdullahrassam/EDR-Platform
+     📝  Endpoint Detection and Response Platform
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 grungezero/btspk
+     ⭐ 0  🗣 C  📅 2026-12-25
+     🔗 https://github.com/grungezero/btspk
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 zhurakov/snowfall
+     ⭐ 0  🗣 Swift  📅 2026-12-25
+     🔗 https://github.com/zhurakov/snowfall
+     📝 Native macOS Metal + EDR/HDR desktop snowfall with Wallpaper IBL refraction & 2D…
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 techmelify/vigil-tde
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/techmelify/vigil-tde
+     📝 Lightweight real-time Threat Detection Engine (mini-SIEM) with YAML rules, state…
+     🏷  cybersecurity, detection-engineering, fastapi, mitre-attack, python, siem, threat-detection, zeek
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 abdelkader-ahmedd/incident-timeline-builder
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/abdelkader-ahmedd/incident-timeline-builder
+     📝 Build deduplicated UTC incident timelines from CSV and JSON security events
+     🏷  cybersecurity, dfir, incident-response, python, soc, timeline
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 mulzygroup/awesome-red-team-tools
+     ⭐ 0  🗣 Shell  📅 2026-12-25
+     🔗 https://github.com/mulzygroup/awesome-red-team-tools
+     📝 17x–314x larger than top GitHub offensive lists: 5,348 verified red team repos &…
+     🏷  active-directory, ai-security, awesome-list, awesome-red-team, bug-bounty, c2, cybersecurity, exploit, fuzzing, hacking-tools, infosec, mcp, offensive-security, osint, penetration-testing, pentesting, recon, red-team, red-team-tools, reverse-engineering
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 JohnGerges20/Gym-Management-System
+     ⭐ 0  🗣 TSQL  📅 2026-12-25
+     🔗 https://github.com/JohnGerges20/Gym-Management-System
+     📝 Gym Management System
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 christophervalle85/IRSnapshot
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/christophervalle85/IRSnapshot
+     📝 Python CLI for Windows incident response triage, with point-in-time evidence col…
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 engrarifse/edrive-integration-bench
+     ⭐ 0  🗣 Python  📅 2026-12-25
+     🔗 https://github.com/engrarifse/edrive-integration-bench
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:03 UTC] [NEW]   🆕 📦 mulzygroup/awesome-blue-team-tools
+     ⭐ 0  🗣 Shell  📅 2026-12-25
+     🔗 https://github.com/mulzygroup/awesome-blue-team-tools
+     📝 Curated blue team & defensive security armory (part of a 6,194-repo twin catalog…
+     🏷  awesome-blue-team, awesome-list, blue-team, blue-team-tools, cybersecurity, defensive-security, detection-engineering, devsecops, dfir, grc, honeypot, incident-response, infosec, malware-analysis, sast, security-hardening, siem, soc, threat-hunting, threat-intelligence
+[2026-12-26 04:57:03 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-26 04:57:03 UTC] [UPD]   📢 📦 IronAdamant/Legatus
+     ⭐ 0  🗣 Rust  📅 2026-12-25
+     🔗 https://github.com/IronAdamant/Legatus
+     📝 Pure-std zero-dependency Rust stratified 3-tier cross-model headless dispatcher …
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-26 04:57:03 UTC] [UPD]   📢 📦 0xauditx/trailglass
+     ⭐ 0  🗣 Go  📅 2026-12-25
+     🔗 https://github.com/0xauditx/trailglass
+     📝 Real-time autonomous attack shield, Envoy/Nginx/Traefik gateway gatekeeper, acti…
+     🏷  ai-security, api-security, blue-team, cybersecurity, envoy, go, incident-response, ja4, nginx, reverse-proxy, security-analytics, zero-dependencies
+     🔄 Motivo: repo recente (0gg) | nuovi topic: envoy, nginx, ja4, reverse-proxy
+[2026-12-26 04:57:03 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-26 04:57:03 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-26 04:57:06 UTC] [INFO]   → 27 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 11 NUOVI repository:
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 gamezworld/ps4jb
+     ⭐ 0  🗣 JavaScript  📅 2026-12-26
+     🔗 https://github.com/gamezworld/ps4jb
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 c22dev/OffsetFinder2
+     ⭐ 6  🗣 Python  📅 2026-12-26
+     🔗 https://github.com/c22dev/OffsetFinder2
+     📝 An Offset Finder for Terminus (target profiles + HWX ANE model offsets)
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 TrekiTan/terminus-grid
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/TrekiTan/terminus-grid
+     📝 iPhone 14 Pro (iPhone15,2) iOS 27.0.1 icon grid tool based on Terminus
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 Berry1126/Terminus-FairKey
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/Berry1126/Terminus-FairKey
+     📝 Terminus + FairKey: FairPlay Streaming content-key recovery research on top of t…
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 Ping-2o/lara-f2
+     ⭐ 1  🗣 Swift  📅 2026-12-26
+     🔗 https://github.com/Ping-2o/lara-f2
+     📝 lara customization toolbox ported to the ANE F2 plane-ID kernel R/W exploit (iPh…
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 Vladekbrov/terminus-bringup
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/Vladekbrov/terminus-bringup
+     📝 Terminus ANE krw bring-up for iPhone15,4 / 24A5380h
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 Revealer-team/Terminus
+     ⭐ 273  🗣 Objective-C  📅 2026-12-25
+     🔗 https://github.com/Revealer-team/Terminus
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 toamcuatien/terminus-a17pro
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/toamcuatien/terminus-a17pro
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 shardmods/Terminus-ios27-build
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/shardmods/Terminus-ios27-build
+     📝 Terminus iPhone 17 / iOS 27.0.1 build
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 voody139/swiss-knife-fork
+     ⭐ 0  🗣 Swift  📅 2026-12-26
+     🔗 https://github.com/voody139/swiss-knife-fork
+     📝 Swiss Knife by @Prodam_govna — iOS customization toolbox fork, buildable (GitHub…
+     🏷  —
+[2026-12-26 04:57:06 UTC] [NEW]   🆕 📦 mulzygroup/awesome-red-team-tools
+     ⭐ 0  🗣 Shell  📅 2026-12-25
+     🔗 https://github.com/mulzygroup/awesome-red-team-tools
+     📝 17x–314x larger than top GitHub offensive lists: 5,348 verified red team repos &…
+     🏷  active-directory, ai-security, awesome-list, awesome-red-team, bug-bounty, c2, cybersecurity, exploit, fuzzing, hacking-tools, infosec, mcp, offensive-security, osint, penetration-testing, pentesting, recon, red-team, red-team-tools, reverse-engineering
+[2026-12-26 04:57:06 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-26 04:57:06 UTC] [UPD]   📢 📦 inaciopestana/Office365_on_ARM64_Termux
+     ⭐ 0  🗣 Python  📅 2026-12-22
+     🔗 https://github.com/inaciopestana/Office365_on_ARM64_Termux
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-26 04:57:06 UTC] [INFO] ============================================================
+[2026-12-26 04:57:06 UTC] [INFO] Completato — 41 nuovi, 5 aggiornati, 0 errori
+[2026-12-26 04:57:06 UTC] [INFO] ============================================================
