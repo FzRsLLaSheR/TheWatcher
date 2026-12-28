@@ -168581,3 +168581,290 @@
 [2026-12-27 21:56:31 UTC] [INFO] ============================================================
 [2026-12-27 21:56:31 UTC] [INFO] Completato — 54 nuovi, 11 aggiornati, 0 errori
 [2026-12-27 21:56:31 UTC] [INFO] ============================================================
+[2026-12-28 05:11:01 UTC] [INFO] ============================================================
+[2026-12-28 05:11:01 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-28 05:11:01 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-28 05:11:01 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-28 05:11:01 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-28 05:11:01 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-28 05:11:01 UTC] [INFO] ============================================================
+[2026-12-28 05:11:01 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-28 05:11:01 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-28 05:11:04 UTC] [INFO]   → 11 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-28 05:11:04 UTC] [NEW]   🆕 2 NUOVI repository:
+[2026-12-28 05:11:04 UTC] [NEW]   🆕 📦 kaeraierkaer-creator/CMP40HX-TPC-Test
+     ⭐ 0  🗣 N/A  📅 2026-12-27
+     🔗 https://github.com/kaeraierkaer-creator/CMP40HX-TPC-Test
+     📝 CMP 40HX — TPC 强开测试（36 SM 验证）：判断被屏蔽的 TPC 是真坏还是只被标坏；强开 + SM 满载烤机实测
+     🏷  —
+[2026-12-28 05:11:04 UTC] [NEW]   🆕 📦 AlbionDevTeam/albion-security-disclosure
+     ⭐ 339  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/AlbionDevTeam/albion-security-disclosure
+     📝 Security vulnerability reporting guidelines for Albion Online, including respons…
+     🏷  —
+[2026-12-28 05:11:04 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2026-12-28 05:11:04 UTC] [UPD]   📢 📦 voidresearcher/voidresearcher.github.io
+     ⭐ 0  🗣 Python  📅 2026-12-24
+     🔗 https://github.com/voidresearcher/voidresearcher.github.io
+     📝 offensive security knowledge-base
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-12-28 05:11:04 UTC] [UPD]   📢 📦 Teutades/Teutades
+     ⭐ 0  🗣 N/A  📅 2026-12-20
+     🔗 https://github.com/Teutades/Teutades
+     📝 Perfil e índice de mis repositorios organizado por temas, con descripciones en e…
+     🏷  espanol, github-profile, indice, repositorios
+     🔄 Motivo: repo recente (7gg)
+[2026-12-28 05:11:04 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-28 05:11:04 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-28 05:11:06 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 22 NUOVI repository:
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 nholuongut/security-hardening
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/nholuongut/security-hardening
+     📝 Portable defensive application security and AI-agent security skill for Claude C…
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 nholuongut/security-operating-model
+     ⭐ 0  🗣 Shell  📅 2026-12-28
+     🔗 https://github.com/nholuongut/security-operating-model
+     📝 Pragmatic security operating model for engineering-driven organizations. Strateg…
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 maxez77/gcp-cloud-sre-2027
+     ⭐ 0  🗣 Python  📅 2026-12-27
+     🔗 https://github.com/maxez77/gcp-cloud-sre-2027
+     📝 Aegis-SRE — AI Cloud SRE Assistant & Telemetry Platform on Google Cloud (Cloud R…
+     🏷  ai-agents, cloud-run, devsecops, finops, gke, google-cloud, kubernetes, sre, terraform, vertex-ai
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 TheVeller/awesome-programs-perks
+     ⭐ 0  🗣 JavaScript  📅 2026-12-28
+     🔗 https://github.com/TheVeller/awesome-programs-perks
+     📝 Free, curated directory of 308 public ambassador programs, grants, scholarships,…
+     🏷  ambassador-programs, awesome, dataset, developer-perks, fellowships, grants, programs, scholarships
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 xitizbasnet/Windows-Forensics-Extracting-and-Interpreting-Browser-Artifacts-on-Windows
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/xitizbasnet/Windows-Forensics-Extracting-and-Interpreting-Browser-Artifacts-on-Windows
+     📝 Windows-Forensics-Extracting and Interpreting Browser Artifacts on Windows
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 sean-tests/edrum-midi-adapter
+     ⭐ 0  🗣 Rust  📅 2026-12-28
+     🔗 https://github.com/sean-tests/edrum-midi-adapter
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 lingawakad/wd
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/lingawakad/wd
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 chienbien1991-beep/decathlon-bike-monitor
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/chienbien1991-beep/decathlon-bike-monitor
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 nizartuanku/scor-labs
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/nizartuanku/scor-labs
+     📝 Free lab scenarios and topology diagrams for Cisco 350-701 SCOR (Security Core T…
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 1565bhj/JL_Unicore
+     ⭐ 0  🗣 C  📅 2026-12-28
+     🔗 https://github.com/1565bhj/JL_Unicore
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 Armin-hamidi/The-Invisible-Leak-DLP-Research
+     ⭐ 0  🗣 TeX  📅 2026-12-28
+     🔗 https://github.com/Armin-hamidi/The-Invisible-Leak-DLP-Research
+     📝 Independent cybersecurity research on enterprise Data Loss Prevention (DLP), end…
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 csjony/vaultline
+     ⭐ 0  🗣 Solidity  📅 2026-12-28
+     🔗 https://github.com/csjony/vaultline
+     📝 ERC-4626 lending pool with a price oracle that refuses to guess, fuzz and invari…
+     🏷  chainlink, defi, erc4626, fuzzing, hardhat, invariant-testing, price-oracle, rust, solana, solidity
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 wartw/wolfnet-ddos-waf
+     ⭐ 0  🗣 Go  📅 2026-12-28
+     🔗 https://github.com/wartw/wolfnet-ddos-waf
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 1neptune/rusttls-loader
+     ⭐ 0  🗣 HTML  📅 2026-12-28
+     🔗 https://github.com/1neptune/rusttls-loader
+     📝 fuckAV
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 amineboutiba10-bot/amineboutiba10-bot
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/amineboutiba10-bot/amineboutiba10-bot
+     📝 Cybersecurity Profile — Mohamed El Amine Boutiba | Network Security, FortiGate, …
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 albertsousa54/Santander-Ciberseguranca-do-Zero-a-pratica-desafio02
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/albertsousa54/Santander-Ciberseguranca-do-Zero-a-pratica-desafio02
+     📝 Repositório criado para documentar o segundo desafio do Bootcamp Santander Ciber…
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 Porokh10/cybersecurity-portfolio
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/Porokh10/cybersecurity-portfolio
+     📝 Cybersecurity projects, SOC analyst labs, and security documentation.
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 madmax-dev-br/sentinela-cybersec-ai
+     ⭐ 0  🗣 TypeScript  📅 2026-12-27
+     🔗 https://github.com/madmax-dev-br/sentinela-cybersec-ai
+     📝 Sentinela — Curso interativo completo de Cibersegurança Moderna e Segurança de I…
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 scaredofpoo/WU-T
+     ⭐ 0  🗣 PowerShell  📅 2026-12-28
+     🔗 https://github.com/scaredofpoo/WU-T
+     📝 Windows Update Tool
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 ramtin-mirabedini/heat-exchanger-design-aspen-edr
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/ramtin-mirabedini/heat-exchanger-design-aspen-edr
+     📝 Process simulation, design, and hydraulic rating of a 10 MW Lean Amine Cooler (P…
+     🏷  aspen-edr, aspen-hysys, chemical-engineering, heat-exchanger, plate-heat-exchanger, process-simulation, shell-and-tube
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 nickiminaj67/office-activation
+     ⭐ 0  🗣 PowerShell  📅 2026-12-27
+     🔗 https://github.com/nickiminaj67/office-activation
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [NEW]   🆕 📦 AurilioMarcio/simulando_malwares_ambiente_controlado
+     ⭐ 0  🗣 N/A  📅 2026-12-27
+     🔗 https://github.com/AurilioMarcio/simulando_malwares_ambiente_controlado
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:06 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-28 05:11:06 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-28 05:11:06 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-28 05:11:08 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 14 NUOVI repository:
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 hcy848/fluidity-iphone17-24b156
+     ⭐ 0  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/hcy848/fluidity-iphone17-24b156
+     📝 Fluidity iPhone17/iOS27.2.1 24B156 动画调速
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 bts2019amo-ctrl/WQFiles-com-RobertUI-login-patches
+     ⭐ 0  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/bts2019amo-ctrl/WQFiles-com-RobertUI-login-patches
+     📝 WQ Files iOS project uploaded for macOS build verification
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 husaensony/14
+     ⭐ 0  🗣 HTML  📅 2026-12-28
+     🔗 https://github.com/husaensony/14
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 lxreeeeeeeeenz/flagflipper-solarivm
+     ⭐ 0  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/lxreeeeeeeeenz/flagflipper-solarivm
+     📝 Terminus fork with extended device profiles
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 dongwei-huang/fluidity-build
+     ⭐ 0  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/dongwei-huang/fluidity-build
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 elixss/CameraTorch
+     ⭐ 1  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/elixss/CameraTorch
+     📝 Camera Control to native flashlight via Terminus; GPL-3.0 source for two tested …
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 blinkerstar/wade-shop
+     ⭐ 0  🗣 Objective-C  📅 2026-12-27
+     🔗 https://github.com/blinkerstar/wade-shop
+     📝 The best digital products on wade shop
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 TrialAndErrror/claude-cage
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/TrialAndErrror/claude-cage
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 ahmadmouhand14-sys/cyanide-gemini
+     ⭐ 0  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/ahmadmouhand14-sys/cyanide-gemini
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 Shura5860/agent-hypervisor
+     ⭐ 1  🗣 Rust  📅 2026-12-28
+     🔗 https://github.com/Shura5860/agent-hypervisor
+     📝 Single-binary Linux runtime for isolating and governing autonomous AI agents: cg…
+     🏷  ai-agents, ai-safety, cgroups, ebpf, hypervisor, landlock, linux, llm-security, opentelemetry, rust, sandbox, seccomp
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 XLR8Gaming/6thGearAwakened
+     ⭐ 0  🗣 JavaScript  📅 2026-12-28
+     🔗 https://github.com/XLR8Gaming/6thGearAwakened
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 opsec4ever/dopamine
+     ⭐ 0  🗣 Shell  📅 2026-12-27
+     🔗 https://github.com/opsec4ever/dopamine
+     📝 A unblocked website for school. And for clarification, no it doesnt actually roo…
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 TrunchbullCI/sandspec
+     ⭐ 0  🗣 Go  📅 2026-12-27
+     🔗 https://github.com/TrunchbullCI/sandspec
+     📝 Declare Linux sandboxes in Go and run agents in them
+     🏷  —
+[2026-12-28 05:11:08 UTC] [NEW]   🆕 📦 lxreeeeeeeeenz/ios-flagflipper
+     ⭐ 1  🗣 Swift  📅 2026-12-27
+     🔗 https://github.com/lxreeeeeeeeenz/ios-flagflipper
+     📝 ios-flagflipper (private mirror)
+     🏷  —
+[2026-12-28 05:11:08 UTC] [UPD]   📢 10 repository AGGIORNATI:
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 2wrp9rfv6p-oss/fontcover
+     ⭐ 0  🗣 Objective-C  📅 2026-12-27
+     🔗 https://github.com/2wrp9rfv6p-oss/fontcover
+     📝 字体覆盖 - 基于 lara 二次编译
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 Ping-2o/lara-f2
+     ⭐ 541  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/Ping-2o/lara-f2
+     📝 lara customization toolbox ported to the ANE kernel R/W exploit.
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 Revealer-team/Terminus
+     ⭐ 989  🗣 Objective-C  📅 2026-12-25
+     🔗 https://github.com/Revealer-team/Terminus
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 fucknima/terminus-shiba
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/fucknima/terminus-shiba
+     📝 Terminus demo fork: bouncing Shiba Inu SpringBoard overlay with 30s auto-hide an…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 lol367032-dot/terminus-iphone17-2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/lol367032-dot/terminus-iphone17-2
+     📝 Terminus target profile for iPhone17,2 / 24A446 (private build workspace)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 Carloskun1/carlos2027h
+     ⭐ 0  🗣 JavaScript  📅 2026-12-27
+     🔗 https://github.com/Carloskun1/carlos2027h
+     📝 Hen2 golfñd hen 
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 userneger/Rh2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-27
+     🔗 https://github.com/userneger/Rh2
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 halkent/ps4
+     ⭐ 0  🗣 JavaScript  📅 2026-12-23
+     🔗 https://github.com/halkent/ps4
+     📝 Halkent Gaming Lounge — PS4 sürüm ve host merkezi
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 yshen6441/Terminus-iphone13-1-24A446
+     ⭐ 1  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/yshen6441/Terminus-iphone13-1-24A446
+     📝 Terminus for iPhone 12 mini (iPhone13,1), iOS 27.0.1 (24A446) — H13 ANE kernel R…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-28 05:11:08 UTC] [UPD]   📢 📦 ClutchKickin/cyanide-terminus-fix
+     ⭐ 0  🗣 Objective-C  📅 2026-12-27
+     🔗 https://github.com/ClutchKickin/cyanide-terminus-fix
+     📝 Unofficial AGPL-3.0 fork of kolbicz/Cyanide-terminus: MTE tag-preserving xpaci f…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-28 05:11:08 UTC] [INFO] ============================================================
+[2026-12-28 05:11:08 UTC] [INFO] Completato — 38 nuovi, 12 aggiornati, 0 errori
+[2026-12-28 05:11:08 UTC] [INFO] ============================================================
