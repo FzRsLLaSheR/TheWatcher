@@ -170086,3 +170086,354 @@
 [2026-12-29 14:40:43 UTC] [INFO] ============================================================
 [2026-12-29 14:40:43 UTC] [INFO] Completato — 71 nuovi, 6 aggiornati, 0 errori
 [2026-12-29 14:40:43 UTC] [INFO] ============================================================
+[2026-12-29 23:12:00 UTC] [INFO] ============================================================
+[2026-12-29 23:12:00 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-29 23:12:00 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-29 23:12:00 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-29 23:12:00 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-29 23:12:00 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-29 23:12:00 UTC] [INFO] ============================================================
+[2026-12-29 23:12:00 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-29 23:12:00 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-29 23:12:03 UTC] [INFO]   → 13 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-29 23:12:03 UTC] [NEW]   🆕 1 NUOVI repository:
+[2026-12-29 23:12:03 UTC] [NEW]   🆕 📦 papiniz/is-it-true
+     ⭐ 0  🗣 C++  📅 2026-12-29
+     🔗 https://github.com/papiniz/is-it-true
+     📝 Is It True? - Multi-layer, low-false-positive HWID Spoofer & Forensic Detector f…
+     🏷  —
+[2026-12-29 23:12:03 UTC] [UPD]   📢 3 repository AGGIORNATI:
+[2026-12-29 23:12:03 UTC] [UPD]   📢 📦 aprilsmeeow/vigil
+     ⭐ 0  🗣 Rust  📅 2026-12-29
+     🔗 https://github.com/aprilsmeeow/vigil
+     📝 Free, lightweight Windows security that stays out of your way — built for gamers…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-29 23:12:03 UTC] [UPD]   📢 📦 honeyx86/byovdmap-rs
+     ⭐ 8  🗣 Rust  📅 2026-08-10
+     🔗 https://github.com/honeyx86/byovdmap-rs
+     📝 a modular unsigned driver mapper written in Rust
+     🏷  byovd, kernel, kernel-development, kernel-driver, kernel-methods, windows, windows-10, windows-11, windows-kernel, windows-kernel-exploitation, windows-kernel-hook, windows-kernel-patching
+     🔄 Motivo: nuovi topic: kernel-driver, windows, windows-kernel-exploitation, windows-kernel-hook, byovd, kernel-methods, windows-11, windows-kernel, kernel, windows-10, kernel-development, windows-kernel-patching
+[2026-12-29 23:12:03 UTC] [UPD]   📢 📦 keelspar/Aether
+     ⭐ 0  🗣 Rust  📅 2026-12-29
+     🔗 https://github.com/keelspar/Aether
+     📝 Aether
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-29 23:12:03 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-29 23:12:03 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-29 23:12:05 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 35 NUOVI repository:
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 CBRanso/CBRanso
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/CBRanso/CBRanso
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 sneurlax/bredr
+     ⭐ 0  🗣 Rust  📅 2026-12-29
+     🔗 https://github.com/sneurlax/bredr
+     📝 Bluetooth Classic (BR/EDR) baseband and link security in no_std Rust, ported fro…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 Username8733/cdc-portal
+     ⭐ 0  🗣 JavaScript  📅 2026-12-28
+     🔗 https://github.com/Username8733/cdc-portal
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 e3so/threat-research-archive
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/e3so/threat-research-archive
+     📝 Open archive of Cyber Threat Intelligence (CTI) reports, PhaaS kit dissections, …
+     🏷  cti, cybersecurity, infosec, study-notes, threat-intelligence
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 Tapasvi48/Aether-security-center
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/Tapasvi48/Aether-security-center
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 LuisGabrielMelo/CyberMonitor-PRO-monitor-de-ciberseguridad-para-Windows-y-Linux
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/LuisGabrielMelo/CyberMonitor-PRO-monitor-de-ciberseguridad-para-Windows-y-Linux
+     📝 Monitor defensivo de ciberseguridad en Python: usuarios, sesiones, conexiones de…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 pjamesiii-boop/veriark-soc
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/pjamesiii-boop/veriark-soc
+     📝 Veriark managed-SOC vertical — governed MSSP app on the Raptor platform (Node/JS…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 spekofc2/blood-malware-edu
+     ⭐ 0  🗣 PowerShell  📅 2026-12-29
+     🔗 https://github.com/spekofc2/blood-malware-edu
+     📝 Educational Blood-language malware PoC: sandbox-only credential looter and local…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 sebastiansantos1986/SecSuture
+     ⭐ 0  🗣 Swift  📅 2026-12-29
+     🔗 https://github.com/sebastiansantos1986/SecSuture
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 podgorskiwojtek7-creator/EDR--Elektryczny.Dziennik.Ruchu
+     ⭐ 0  🗣 HTML  📅 2026-12-29
+     🔗 https://github.com/podgorskiwojtek7-creator/EDR--Elektryczny.Dziennik.Ruchu
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 mohamedalnabtety/soc-log-analyzer
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/mohamedalnabtety/soc-log-analyzer
+     📝 Parse Windows, Linux and CSV security logs and report MITRE ATT&CK mapped detect…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 yarrowmartin3-prog/aegis-seal
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/yarrowmartin3-prog/aegis-seal
+     📝 Offline-first integrity and fail-closed governance tool
+     🏷  audit, ed25519, governance, iso-27001, nist-csf, sha256
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 rcornall/zephyr
+     ⭐ 0  🗣 C  📅 2026-12-29
+     🔗 https://github.com/rcornall/zephyr
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 khronicservices/alpineassistant
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/khronicservices/alpineassistant
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 muradnuriyev/helpdesk-autopilot
+     ⭐ 0  🗣 PowerShell  📅 2026-12-29
+     🔗 https://github.com/muradnuriyev/helpdesk-autopilot
+     📝 Autonomous IT helpdesk technician for ManageEngine ServiceDesk Plus and Windows …
+     🏷  active-directory, ai-agents, claude-code, helpdesk, it-automation, manageengine, powershell, servicedesk-plus
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 urwurw-code/MTCO
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/urwurw-code/MTCO
+     📝 Windows desktop app for DDR3/DDR4/DDR5 SPD reading, live memory timing analysis,…
+     🏷  ddr3, ddr4, ddr5, hardware-detection, memory, overclocking, pyside6, python, spd, timing-calculator, windows
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 cyberwitsaif/cyber-fundamentals-labs
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/cyberwitsaif/cyber-fundamentals-labs
+     📝 Hands-on Cyber Fundamentals labs by Cyber with Saif — IP, DNS, DHCP, ports and S…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 alikaanfps-gif/edranor-indir
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/alikaanfps-gif/edranor-indir
+     📝 Edranor: Boş Taht, indirme deposu
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 AxxzyWasTaken/aurora-m1max-installer
+     ⭐ 0  🗣 Shell  📅 2026-12-29
+     🔗 https://github.com/AxxzyWasTaken/aurora-m1max-installer
+     📝 All-in-one daily-driver, battery, kernel, Mesa, and adaptive brightness bundle f…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 Afthab-IN/fleet-posture
+     ⭐ 0  🗣 TypeScript  📅 2026-12-29
+     🔗 https://github.com/Afthab-IN/fleet-posture
+     📝 Endpoint compliance dashboard: scores every device against a HIPAA and CIS basel…
+     🏷  cis-controls, endpoint-security, hipaa, it-admin, mdm, react, typescript
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 angelrosariobv-cpu/super-connect
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/angelrosariobv-cpu/super-connect
+     📝 One-click Bluetooth controller reconnect for Windows 10/11 - PyQt6, WinRT, BLE, …
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 Ilin-Maksym/Ransomware-Mechanics_Defensive-Lab
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/Ilin-Maksym/Ransomware-Mechanics_Defensive-Lab
+     📝 File/Folder encryptor script for tests and education.
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 vinniboy021-blip/WinEnum
+     ⭐ 0  🗣 PowerShell  📅 2026-12-29
+     🔗 https://github.com/vinniboy021-blip/WinEnum
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 Megachesya/ovid-herculaneum
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/Megachesya/ovid-herculaneum
+     📝 Is CIL IV 10695 at Herculaneum a line of Ovid? A conjecture with data and code. …
+     🏷  digital-humanities, epigraphy, graffiti, herculaneum, latin, metamorphoses, ovid
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 Leanderlorenzo/violet-os
+     ⭐ 0  🗣 Rust  📅 2026-12-29
+     🔗 https://github.com/Leanderlorenzo/violet-os
+     📝 Violet OS with my design and the camera (version 29 in work). Open GET-VIOLET-OS…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 nano-rs/nano-bench
+     ⭐ 3  🗣 HTML  📅 2026-12-29
+     🔗 https://github.com/nano-rs/nano-bench
+     📝 Open-source MITRE ATT&CK & Decision Model AI benchmark over OCSF 1.10.0 telemetr…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 EleuchAhmed/leurre
+     ⭐ 0  🗣 Go  📅 2026-12-29
+     🔗 https://github.com/EleuchAhmed/leurre
+     📝 Open-source tool that measures how easily the AIs on a PC can leak secrets, sets…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 insticnt213536-hub/edrakx
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/insticnt213536-hub/edrakx
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 cycyfy595-max/Edrak-
+     ⭐ 0  🗣 TypeScript  📅 2026-12-29
+     🔗 https://github.com/cycyfy595-max/Edrak-
+     📝 منصة تعليمية ذكية شاملة مع المدرس الذكي أثَر (ATHAR) — شرح صوتي مباشر، سبورة تفا…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 ahmedhassanwork21/edress-preview
+     ⭐ 0  🗣 HTML  📅 2026-12-29
+     🔗 https://github.com/ahmedhassanwork21/edress-preview
+     📝 Edress — Interactive store preview (10 handmade marble + 10 furniture demo produ…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 mohandeva1701-web/MD_GROMACS_Script
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/mohandeva1701-web/MD_GROMACS_Script
+     📝 MD_GROMACS_Script
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 L1iyuu/AutoSplatoon-S3
+     ⭐ 0  🗣 C++  📅 2026-12-29
+     🔗 https://github.com/L1iyuu/AutoSplatoon-S3
+     📝 Use AutoSplatoon with an ESP32-S3 via a USB wired gamepad bridge
+     🏷  autosplatoon, esp32, esp32-s3
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 xKemo/Houghton-Security-Toolkit
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/xKemo/Houghton-Security-Toolkit
+     📝 Python security toolkit for SOC work: mini SIEM, EDR, phishing, network and IOC …
+     🏷  blue-team, cybersecurity, edr, mitre-attack, pcap-analysis, phishing, python, siem, soc, threat-detection
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 koyelj/WindowsRegistryMonitor
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/koyelj/WindowsRegistryMonitor
+     📝 Python-based Windows Registry Monitoring and Security Alert SystemPython-based W…
+     🏷  —
+[2026-12-29 23:12:05 UTC] [NEW]   🆕 📦 omarallani/soar-project
+     ⭐ 0  🗣 Shell  📅 2026-12-29
+     🔗 https://github.com/omarallani/soar-project
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:05 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-29 23:12:05 UTC] [UPD]   📢 📦 Anseltsmreall/edra-trader
+     ⭐ 0  🗣 N/A  📅 2026-12-28
+     🔗 https://github.com/Anseltsmreall/edra-trader
+     📝 EDRA Trader Android app
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-29 23:12:05 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-29 23:12:05 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-29 23:12:08 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 16 NUOVI repository:
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 Zaffiron/OctopusRelay
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/Zaffiron/OctopusRelay
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 ljrseals-dev/machine-pipeline
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/ljrseals-dev/machine-pipeline
+     📝 A turnkey, locked-down container pair that lets a local LLM (Ollama) write small…
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 Kayd-06/kernelwatch
+     ⭐ 0  🗣 Rust  📅 2026-12-29
+     🔗 https://github.com/Kayd-06/kernelwatch
+     📝 eBPF runtime security agent for Kubernetes, written in Rust with Aya
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 JBDesigner/jimmy-exploit-main
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/JBDesigner/jimmy-exploit-main
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 Dadapy04/yukka-skills
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/Dadapy04/yukka-skills
+     📝 Skill paket kerja Yukka untuk agent AI: bug hunter, Shorts, garap free-only, pro…
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 EthicalExplorers/android-sec-tool
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/EthicalExplorers/android-sec-tool
+     📝 Defensive Android security assessment, posture & OWASP MASVS toolkit (Android 6 …
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 aidasjurk/lara-f2-build
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/aidasjurk/lara-f2-build
+     📝 Temporary lara-f2 iPhone 17 Pro build with signed-profile aperture fix
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 mihai2mn/android17-systemless-root-guide
+     ⭐ 2  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/mihai2mn/android17-systemless-root-guide
+     📝 Systemless late-load root (ExtractKit + KernelSU Jailbreak + Zygisk Next + Vecto…
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 brstation/ps4.github.io
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/brstation/ps4.github.io
+     📝 PS4 Webkit Exploits
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 rebar-logic/ps5-payloads
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/rebar-logic/ps5-payloads
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 Nick403/Nick403
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/Nick403/Nick403
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 maksimdzoban/webkitty-cats
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/maksimdzoban/webkitty-cats
+     📝 WebKitty with a custom cat wallpaper background
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 CHAMALY/lara-f2-ipa
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/CHAMALY/lara-f2-ipa
+     📝 lara-f2 IPA build workspace
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 sherifps5/14.5
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/sherifps5/14.5
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260
+     ⭐ 1  🗣 C  📅 2026-12-29
+     🔗 https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260
+     📝 This is a program to get root in OnePlusAce5Racing-Edition, Kernel is  6.1.157-a…
+     🏷  —
+[2026-12-29 23:12:08 UTC] [NEW]   🆕 📦 Lisalic/coldboot
+     ⭐ 1  🗣 Go  📅 2026-12-29
+     🔗 https://github.com/Lisalic/coldboot
+     📝 Self-hosted museum of historic operating systems running in ephemeral QEMU conta…
+     🏷  docker, golang, kubernetes, nextjs, novnc, operating-systems, qemu, retro-computing, vnc
+[2026-12-29 23:12:08 UTC] [UPD]   📢 7 repository AGGIORNATI:
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 HayaraLV/Sileo-lite
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/HayaraLV/Sileo-lite
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 champfrungfring-collab/3105-kns
+     ⭐ 0  🗣 Swift  📅 2026-12-29
+     🔗 https://github.com/champfrungfring-collab/3105-kns
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 ethanbanker/zmora
+     ⭐ 0  🗣 Go  📅 2026-12-28
+     🔗 https://github.com/ethanbanker/zmora
+     📝 Run AI agents on your own Linux machine: one program, signed releases, one-comma…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 kolbicz/Cyanide-terminus
+     ⭐ 409  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/kolbicz/Cyanide-terminus
+     📝 Private Cyanide 2.0 / Terminus iOS 27 development
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 shadow8777/standoff-radar
+     ⭐ 0  🗣 Objective-C++  📅 2026-12-29
+     🔗 https://github.com/shadow8777/standoff-radar
+     📝 Standoff 2 cloud radar: Terminus kernel exploit + IL2CPP dylib + PC radar
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 Amamamam9777-lang/ab
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/Amamamam9777-lang/ab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-29 23:12:08 UTC] [UPD]   📢 📦 LilaThorneor/Relapse-Exploit
+     ⭐ 0  🗣 JavaScript  📅 2026-12-28
+     🔗 https://github.com/LilaThorneor/Relapse-Exploit
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-29 23:12:08 UTC] [INFO] ============================================================
+[2026-12-29 23:12:08 UTC] [INFO] Completato — 52 nuovi, 11 aggiornati, 0 errori
+[2026-12-29 23:12:08 UTC] [INFO] ============================================================
