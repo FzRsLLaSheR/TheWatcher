@@ -170437,3 +170437,253 @@
 [2026-12-29 23:12:08 UTC] [INFO] ============================================================
 [2026-12-29 23:12:08 UTC] [INFO] Completato — 52 nuovi, 11 aggiornati, 0 errori
 [2026-12-29 23:12:08 UTC] [INFO] ============================================================
+[2026-12-30 05:23:39 UTC] [INFO] ============================================================
+[2026-12-30 05:23:39 UTC] [INFO] GitHub Keyword Watcher avviato
+[2026-12-30 05:23:39 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2026-12-30 05:23:39 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2026-12-30 05:23:39 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2026-12-30 05:23:39 UTC] [INFO] Token GitHub: ✓ presente
+[2026-12-30 05:23:39 UTC] [INFO] ============================================================
+[2026-12-30 05:23:39 UTC] [INFO] Query: 'byovd-killers'
+[2026-12-30 05:23:39 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2026-12-30 05:23:40 UTC] [INFO]   → 8 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-30 05:23:40 UTC] [INFO]   ✓ Nessun repo nuovo
+[2026-12-30 05:23:40 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2026-12-30 05:23:40 UTC] [UPD]   📢 📦 hquip/Guardian
+     ⭐ 0  🗣 Go  📅 2026-12-29
+     🔗 https://github.com/hquip/Guardian
+     📝 Windows / Linux 主机应急响应（DFIR）排查工具（纯 Go、无 CGO、单文件）
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-30 05:23:40 UTC] [INFO] Query: 'edr-evasion'
+[2026-12-30 05:23:40 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2026-12-30 05:23:43 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 24 NUOVI repository:
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 yarrowmartin3-prog/novasuite-showcase
+     ⭐ 0  🗣 N/A  📅 2026-12-30
+     🔗 https://github.com/yarrowmartin3-prog/novasuite-showcase
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 jaiminzala-dev/python-suspicious-process-monitor
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/jaiminzala-dev/python-suspicious-process-monitor
+     📝 A beginner-friendly Python cybersecurity tool that monitors running system proce…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 jaiminzala-dev/python-file-integrity-monitor
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/jaiminzala-dev/python-file-integrity-monitor
+     📝 A beginner-friendly Python cybersecurity tool that monitors file integrity using…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 mancap314/negam
+     ⭐ 0  🗣 C  📅 2026-12-30
+     🔗 https://github.com/mancap314/negam
+     📝 Ultra-lightweight, fully offline C11 behaviour IDS sensor for Linux (eBPF) and W…
+     🏷  c, ebpf, etw, hids, ids, linux, security, windows
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 Fab-Lab10/cybersecurity-portfolio
+     ⭐ 0  🗣 N/A  📅 2026-12-30
+     🔗 https://github.com/Fab-Lab10/cybersecurity-portfolio
+     📝 Cybersecurity projects: detection, threat intelligence, GRC and AI security
+     🏷  cybersecurity, cybersecurity-portfolio, cybersecurity-projects, grc, secuirty-triage, security, threat-intelligence
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 saideepak-nethala/EDR
+     ⭐ 0  🗣 N/A  📅 2026-12-30
+     🔗 https://github.com/saideepak-nethala/EDR
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 rohith2025/edr-full
+     ⭐ 0  🗣 JavaScript  📅 2026-12-30
+     🔗 https://github.com/rohith2025/edr-full
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 Zibzeus/Agentic-SoC
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/Zibzeus/Agentic-SoC
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 r06u3-004/my-security-analyst-journey
+     ⭐ 0  🗣 N/A  📅 2026-12-30
+     🔗 https://github.com/r06u3-004/my-security-analyst-journey
+     📝 Professional cybersecurity portfolio documenting operational work, investigation…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 EnzoMSS/desafio_DIO_Malwares
+     ⭐ 0  🗣 N/A  📅 2026-12-30
+     🔗 https://github.com/EnzoMSS/desafio_DIO_Malwares
+     📝 Repositório para o desafio acerca de Malwares da DIO
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 KevPatterson/1Hora-Connect
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/KevPatterson/1Hora-Connect
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 BlackandWhiteThinking/open-thymus
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/BlackandWhiteThinking/open-thymus
+     📝 OPEN-THYMUS: automated agentic red teaming with a global immune network — opt-in…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 Bsnt/PCI-DSS-v4.0-Compliance-Assessment-Gap-Analysis-for-E-Commerce-Platforms
+     ⭐ 0  🗣 N/A  📅 2026-12-30
+     🔗 https://github.com/Bsnt/PCI-DSS-v4.0-Compliance-Assessment-Gap-Analysis-for-E-Commerce-Platforms
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 Jguea24/2627-SI-Andulfo_Bladimir_Marmolejo_Diaz_B
+     ⭐ 0  🗣 HTML  📅 2026-12-30
+     🔗 https://github.com/Jguea24/2627-SI-Andulfo_Bladimir_Marmolejo_Diaz_B
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 HeyImCA/threat-hunting
+     ⭐ 0  🗣 YARA  📅 2026-12-30
+     🔗 https://github.com/HeyImCA/threat-hunting
+     📝 (nessuna descrizione)
+     🏷  blueteam, blueteaming, cybersecurity, cybersecurity-research, malware, malware-analysis, malware-detection, malware-research, sigma, sigma-rules, threathunting, xml, yara, yara-rules
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 oyasmi/b13pro-ctl
+     ⭐ 1  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/oyasmi/b13pro-ctl
+     📝 Native Apple Silicon macOS CLI to optimize Bigme B13 Pro (ICND 8001D0) E-Ink dis…
+     🏷  b13pro, bigme, display, dithering, edid, eink, hidpi, iokit, macos
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 donxud/AI-Agent-Security-Projects
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/donxud/AI-Agent-Security-Projects
+     📝 15 hands-on AI agent security engineering projects covering prompt injection, MC…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 valystrum/Valystrum-Halo2Shell-Hunt
+     ⭐ 0  🗣 PowerShell  📅 2026-12-29
+     🔗 https://github.com/valystrum/Valystrum-Halo2Shell-Hunt
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 GuiPadoDevs/MalwareAndKeyloggerDIO
+     ⭐ 0  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/GuiPadoDevs/MalwareAndKeyloggerDIO
+     📝 Repositorio para estudo de Malware e Keylogger pelo Boot Camp DIO 
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 sbagirici/otsec-sim
+     ⭐ 0  🗣 HTML  📅 2026-12-29
+     🔗 https://github.com/sbagirici/otsec-sim
+     📝 What about this way? An interactive OT cybersecurity simulation. One factory, el…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 tamperproofai/seal-mode-c-lite-refarch
+     ⭐ 0  🗣 HCL  📅 2026-12-29
+     🔗 https://github.com/tamperproofai/seal-mode-c-lite-refarch
+     📝 Seal Mode C-Lite Reference Architecture: Commodity CPU-TEE (Intel TDX / AMD SEV-…
+     🏷  —
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 dmitrenkoivan/edrpou-validator-js
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/dmitrenkoivan/edrpou-validator-js
+     📝 Zero-dependency JavaScript (Node.js & browser) validator for 8-digit Ukrainian E…
+     🏷  edrpou, fintech, javascript, kyc, ukraine
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 PashalisKoukos/threatlens
+     ⭐ 1  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/PashalisKoukos/threatlens
+     📝 An open-source Python security log analyzer with behavioral threat detection and…
+     🏷  blue-team, cybersecurity, log-analysis, python, security-analytics, soc, threat-detection
+[2026-12-30 05:23:43 UTC] [NEW]   🆕 📦 stonecode-cyber/MALWARE_ANALYSIS
+     ⭐ 0  🗣 N/A  📅 2026-12-29
+     🔗 https://github.com/stonecode-cyber/MALWARE_ANALYSIS
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:43 UTC] [INFO]   ✓ Nessun aggiornamento rilevante
+[2026-12-30 05:23:43 UTC] [INFO] Query: 'kernel-exploit'
+[2026-12-30 05:23:43 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2026-12-30 05:23:46 UTC] [INFO]   → 46 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 9 NUOVI repository:
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 Relic-OfThePast/BreadBox
+     ⭐ 0  🗣 JavaScript  📅 2026-12-30
+     🔗 https://github.com/Relic-OfThePast/BreadBox
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 superlexicon/adamant
+     ⭐ 0  🗣 Rust  📅 2026-12-29
+     🔗 https://github.com/superlexicon/adamant
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 shafuneko/krw-engine
+     ⭐ 0  🗣 Objective-C  📅 2026-12-30
+     🔗 https://github.com/shafuneko/krw-engine
+     📝 Minimal iOS 27 kernel R/W + process memory reader + SpringBoard overlay tool (Te…
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 mastersword64/ps5-blu-wob-point
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/mastersword64/ps5-blu-wob-point
+     📝 PS5 DHCPv6 Pre-Auth RCE + Wobkot Deterministic Kernel UAF — Full jailbreak chain…
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 zerantium/ps4
+     ⭐ 0  🗣 JavaScript  📅 2026-12-30
+     🔗 https://github.com/zerantium/ps4
+     📝 Host de desbloqueio (Kernel Exploit) via navegador para PS4 nas versões 12.00 at…
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 EthicalExplorers/android-sec-tool
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/EthicalExplorers/android-sec-tool
+     📝 Defensive Android security assessment, posture & OWASP MASVS toolkit (Android 6 …
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 proskopina/elnino-autoloader
+     ⭐ 0  🗣 JavaScript  📅 2026-12-30
+     🔗 https://github.com/proskopina/elnino-autoloader
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 akadriu98/Moto_TempRoot
+     ⭐ 1  🗣 C  📅 2026-12-30
+     🔗 https://github.com/akadriu98/Moto_TempRoot
+     📝 (nessuna descrizione)
+     🏷  —
+[2026-12-30 05:23:46 UTC] [NEW]   🆕 📦 lkusinski/realme-5i-rmx2030-unlock
+     ⭐ 0  🗣 C  📅 2026-12-29
+     🔗 https://github.com/lkusinski/realme-5i-rmx2030-unlock
+     📝 Bootloader unlock for realme 5i RMX2030 (C.73) via QSEE storage/KMTB exploit, pl…
+     🏷  —
+[2026-12-30 05:23:46 UTC] [UPD]   📢 9 repository AGGIORNATI:
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 ethanbanker/zmora
+     ⭐ 0  🗣 Go  📅 2026-12-28
+     🔗 https://github.com/ethanbanker/zmora
+     📝 Run AI agents on your own Linux machine: one program, signed releases, one-comma…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 fucknima/terminus-shiba
+     ⭐ 0  🗣 Objective-C  📅 2026-12-28
+     🔗 https://github.com/fucknima/terminus-shiba
+     📝 Terminus demo fork: Mugi 柴犬桌宠（sprite-film, SpringBoard RemoteCall, iPhone19,2 / …
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 lubluniky/berth
+     ⭐ 4  🗣 Go  📅 2026-12-29
+     🔗 https://github.com/lubluniky/berth
+     📝 Run your agents' builds and tests on your own servers instead of your Mac
+     🏷  claude-code, codex, coding-agents, developer-tools, go, macos, podman, self-hosted
+     🔄 Motivo: repo recente (0gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 alexisxitff-coder/proyecto-casawa
+     ⭐ 0  🗣 Objective-C  📅 2026-12-27
+     🔗 https://github.com/alexisxitff-coder/proyecto-casawa
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 Amamamam9777-lang/ab
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/Amamamam9777-lang/ab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 Zaffiron/OctopusRelay
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/Zaffiron/OctopusRelay
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 pumpkinhasaura/KernelX
+     ⭐ 0  🗣 Swift  📅 2026-12-28
+     🔗 https://github.com/pumpkinhasaura/KernelX
+     📝 AIO Toolkit for iOS Devices.
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 rxky067/project-cheat
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/rxky067/project-cheat
+     📝 lara customization toolbox ported to the ANE kernel R/W exploit.
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2026-12-30 05:23:46 UTC] [UPD]   📢 📦 brstation/ps4.github.io
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/brstation/ps4.github.io
+     📝 PS4 Webkit Exploits
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2026-12-30 05:23:46 UTC] [INFO] ============================================================
+[2026-12-30 05:23:46 UTC] [INFO] Completato — 33 nuovi, 10 aggiornati, 0 errori
+[2026-12-30 05:23:46 UTC] [INFO] ============================================================
