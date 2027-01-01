@@ -173094,3 +173094,271 @@
 [2027-01-01 14:39:22 UTC] [INFO] ============================================================
 [2027-01-01 14:39:22 UTC] [INFO] Completato — 52 nuovi, 7 aggiornati, 0 errori
 [2027-01-01 14:39:22 UTC] [INFO] ============================================================
+[2027-01-01 23:19:55 UTC] [INFO] ============================================================
+[2027-01-01 23:19:55 UTC] [INFO] GitHub Keyword Watcher avviato
+[2027-01-01 23:19:55 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2027-01-01 23:19:55 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2027-01-01 23:19:55 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2027-01-01 23:19:55 UTC] [INFO] Token GitHub: ✓ presente
+[2027-01-01 23:19:55 UTC] [INFO] ============================================================
+[2027-01-01 23:19:55 UTC] [INFO] Query: 'byovd-killers'
+[2027-01-01 23:19:55 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2027-01-01 23:19:57 UTC] [INFO]   → 9 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 23:19:57 UTC] [NEW]   🆕 1 NUOVI repository:
+[2027-01-01 23:19:57 UTC] [NEW]   🆕 📦 ghostshell-org/maldev
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/ghostshell-org/maldev
+     📝 Production-grade maldev engineering skill + agent profiles for OpenCode and othe…
+     🏷  —
+[2027-01-01 23:19:57 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2027-01-01 23:19:57 UTC] [UPD]   📢 📦 joaocunhaciberseguranca-glitch/aegis-open
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/joaocunhaciberseguranca-glitch/aegis-open
+     📝 Lightweight, zero-dependency, offline-first Secure-by-Default auditor (Lynis-sty…
+     🏷  cis-benchmarks, cybersecurity, hardening, iso27001, linux-security, macos-security, mitre-attack, nis2, python, windows-security
+     🔄 Motivo: repo recente (2gg)
+[2027-01-01 23:19:57 UTC] [INFO] Query: 'edr-evasion'
+[2027-01-01 23:19:57 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2027-01-01 23:20:00 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 31 NUOVI repository:
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Francishager/bluetooth-controller
+     ⭐ 0  🗣 Kotlin  📅 2027-01-01
+     🔗 https://github.com/Francishager/bluetooth-controller
+     📝 bluetooth controller
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 sousamarcio828-crypto/dio-simulacao-malware-keylogger
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/sousamarcio828-crypto/dio-simulacao-malware-keylogger
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 MUNIZAH1305/placement-ztcg-internship
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/MUNIZAH1305/placement-ztcg-internship
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 beachvolleyballer/windows-edr
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/beachvolleyballer/windows-edr
+     📝 Windows EDR Client
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 sammonsempes/ostyr
+     ⭐ 1  🗣 Rust  📅 2027-01-01
+     🔗 https://github.com/sammonsempes/ostyr
+     📝 Open source IT and security platform in Rust: monitoring, RMM, EDR, SIEM, respon…
+     🏷  agpl, ebpf, edr, it-management, monitoring, rmm, rust, security, self-hosted, siem, waf, xdr
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 roffe/openCDP
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/roffe/openCDP
+     📝 Open source firmware for the Autocom CDP+ with j2534 driver
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 aleztech/pwnglish
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/aleztech/pwnglish
+     📝 Practise difficult cybersecurity conversations in English, out loud, with a coac…
+     🏷  cybersecurity, english-learning, fastapi, local-first, ollama, whisper
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 alexandre-gambuto/ClassicOutlook-Toolkit
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/alexandre-gambuto/ClassicOutlook-Toolkit
+     📝 Productivity automation suite for Outlook Classic by Alexandre Gambuto. Pure VBA…
+     🏷  email-automation, excel-vba, microsoft-365, office-automation, outlook, outlook-vba, productivity, vba
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 BrightBoard/securityhound-mcp
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/BrightBoard/securityhound-mcp
+     📝 Built in Norway. #1 in independent code & AI safety tests (0 false alarms on 348…
+     🏷  ai-security, appsec, chatgpt, claude, cursor, cybersecurity, devsecops, github-copilot, mcp, mcp-server, model-context-protocol, prompt-injection, sast, security, static-analysis, supply-chain-security, vulnerability-scanner
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Jayyyyy246/wazuh-security-monitoring-lab
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/Jayyyyy246/wazuh-security-monitoring-lab
+     📝 A hands-on Wazuh security monitoring lab documenting SOC dashboard exploration, …
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Autonomous-Security-Operations-Xsiam
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Autonomous-Security-Operations-Xsiam
+     📝 Top Autonomous Security Operations Xsiam (Opensource)  Star if you like it! 
+     🏷  autonomous-soc, awesome-list, curated-list, next-gen-siem, secops, soar, xsiam
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Automated-Cyber-Recovery
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Automated-Cyber-Recovery
+     📝 Top Automated Cyber Recovery (Opensource)  Star if you like it! 
+     🏷  awesome-list, clean-room, curated-list, cyber-recovery, disaster-recovery, ransomware-recovery
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Prithamredy1/soc-noc-cybersecurity-lab
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/Prithamredy1/soc-noc-cybersecurity-lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Metgala2727/josiah-burns-it-portfolio
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/Metgala2727/josiah-burns-it-portfolio
+     📝 Professional IT portfolio: leadership, cybersecurity, managed services, enterpri…
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 yaswanth5880/Break-The-Shield
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/yaswanth5880/Break-The-Shield
+     📝 My version of Hack The Box 
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 lean4human-staging/L4H-20270101-173805-AE89-StagingOptimalLowerBoundsForEpisturmianExponents
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/lean4human-staging/L4H-20270101-173805-AE89-StagingOptimalLowerBoundsForEpisturmianExponents
+     📝 Lean4Human publication Edr_Qcwmq6jBIlLuVAOm9Q
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Kaycee131/small-office-networkframework
+     ⭐ 0  🗣 Mermaid  📅 2027-01-01
+     🔗 https://github.com/Kaycee131/small-office-networkframework
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 MemMori1/FlowLight
+     ⭐ 0  🗣 Swift  📅 2027-01-01
+     🔗 https://github.com/MemMori1/FlowLight
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 gilsilva23/incident-response-automation
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/gilsilva23/incident-response-automation
+     📝 SOAR-style incident response playbooks in Python: YAML playbooks, dry-run by def…
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 liulijun-byte/attack2detect
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/liulijun-byte/attack2detect
+     📝 Attack-to-detection rule replay library: executable YAML rules, synthetic positi…
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 soumen29405/agentic-soc-automation-v1
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/soumen29405/agentic-soc-automation-v1
+     📝 AI-powered Agentic SOC Automation System built with Python and FastAPI for intel…
+     🏷  agentic-ai, ai-agents, ai-powered-soc-analyst, ai-security, azure-security, cybersecurity, fastapi, incident-response, langgraph, llm-security, microsoft-defender, microsoft-sentinel, python, security-operations, siem, soar, soc-automation, threat-detection, threat-hunting
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 SovereignReaper/trace-forge
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/SovereignReaper/trace-forge
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 tylerDurdenGolang/diploma
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/tylerDurdenGolang/diploma
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Raffles1712/NJRAT-SOVIET-VERSION
+     ⭐ 1  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/Raffles1712/NJRAT-SOVIET-VERSION
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 NadaBadri/dfir-agent
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/NadaBadri/dfir-agent
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 BufferBrorsan/xor-shellcode-loader
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/BufferBrorsan/xor-shellcode-loader
+     📝 Educational demo: XOR-obfuscated shellcode loader for Windows x64 — NASM assembl…
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 kentzjh-cmd/sophon
+     ⭐ 0  🗣 Go  📅 2027-01-01
+     🔗 https://github.com/kentzjh-cmd/sophon
+     📝 CI/CD 驱动的 LLM 拟真欺骗防御与渐进式 Traceroute 层级蜜网框架 —— 灵感源自《三体》之智子：接管外部攻击者的观测，向蓝队交付完整可观测的…
+     🏷  blue-team, deception, honeynet, kubernetes, llm, nginx, security, threat-intelligence
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 syauqiirvan/AEGISX-SPECTRA
+     ⭐ 2  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/syauqiirvan/AEGISX-SPECTRA
+     📝 Integrated Cybersecurity Platform – AEGISX Management Console & SPECTRA Endpoint…
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 yaswanth5880/Soc-the-hack
+     ⭐ 0  🗣 TypeScript  📅 2027-01-01
+     🔗 https://github.com/yaswanth5880/Soc-the-hack
+     📝 my version of hack the box 
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 Phuc1/stalecopy
+     ⭐ 0  🗣 Go  📅 2027-01-01
+     🔗 https://github.com/Phuc1/stalecopy
+     📝 Find copied source code that misses a known security fix
+     🏷  —
+[2027-01-01 23:20:00 UTC] [NEW]   🆕 📦 gununduguidance630-glitch/healthcare-soc-detection-pack
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/gununduguidance630-glitch/healthcare-soc-detection-pack
+     📝 Sigma and Splunk detection rules for healthcare ransomware precursors and identi…
+     🏷  —
+[2027-01-01 23:20:00 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2027-01-01 23:20:00 UTC] [UPD]   📢 📦 digdast/ertech-aegisshield
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/digdast/ertech-aegisshield
+     📝 Unified, zero-bloat Endpoint Security, GravityZone-class MDM, 7-Layer Anti-Ranso…
+     🏷  antivirus, clamav, cybersecurity, dns-blocking, edr, fastapi, homelab, ids, mdm, pihole, python, ransomware-protection, suricata, vlan-scanner
+     🔄 Motivo: repo recente (1gg)
+[2027-01-01 23:20:00 UTC] [INFO] Query: 'kernel-exploit'
+[2027-01-01 23:20:00 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2027-01-01 23:20:03 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 7 NUOVI repository:
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 Kaledrabee/arjuan
+     ⭐ 0  🗣 HTML  📅 2027-01-01
+     🔗 https://github.com/Kaledrabee/arjuan
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 tintedslug/Terminus-Bridge
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/tintedslug/Terminus-Bridge
+     📝 Terminus fork with in-app KRW bridge (kernel r/w over line-JSON TCP :7655) and h…
+     🏷  —
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 kaazyxx/DTB11-A14
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/kaazyxx/DTB11-A14
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 yongjhih/devsandbox
+     ⭐ 0  🗣 Rust  📅 2027-01-01
+     🔗 https://github.com/yongjhih/devsandbox
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 Lefty123xd/Linux-for-android-
+     ⭐ 0  🗣 Kotlin  📅 2027-01-01
+     🔗 https://github.com/Lefty123xd/Linux-for-android-
+     📝 Linux in rooted android devices
+     🏷  —
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 elhout-exploit/ps4
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/elhout-exploit/ps4
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:03 UTC] [NEW]   🆕 📦 neojlroeder-alt/Quest-3-and-3s-Root
+     ⭐ 1  🗣 Shell  📅 2027-01-01
+     🔗 https://github.com/neojlroeder-alt/Quest-3-and-3s-Root
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 23:20:03 UTC] [UPD]   📢 6 repository AGGIORNATI:
+[2027-01-01 23:20:03 UTC] [UPD]   📢 📦 Amamamam9777-lang/ab
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/Amamamam9777-lang/ab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2027-01-01 23:20:03 UTC] [UPD]   📢 📦 netsec-it/ios-exploit-delivery-tracker
+     ⭐ 53  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/netsec-it/ios-exploit-delivery-tracker
+     📝 Threat intelligence on web-based iOS exploit delivery (Coruna, DarkSword, GhostW…
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2027-01-01 23:20:03 UTC] [UPD]   📢 📦 lol367032-dot/terminus-iphone17-2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/lol367032-dot/terminus-iphone17-2
+     📝 Terminus target profile for iPhone17,2 / 24A446 (private build workspace)
+     🏷  —
+     🔄 Motivo: repo recente (6gg)
+[2027-01-01 23:20:03 UTC] [UPD]   📢 📦 kolbicz/Cyanide-terminus
+     ⭐ 719  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/kolbicz/Cyanide-terminus
+     📝 Cyanide 2.0, powered by Terminus. An open-source tweak runner and system customi…
+     🏷  —
+     🔄 Motivo: repo recente (6gg)
+[2027-01-01 23:20:03 UTC] [UPD]   📢 📦 kietfb921-cyber/Terminus-iOS27
+     ⭐ 0  🗣 Objective-C  📅 2026-12-30
+     🔗 https://github.com/kietfb921-cyber/Terminus-iOS27
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2027-01-01 23:20:03 UTC] [UPD]   📢 📦 raj200501/SWE-Fork
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/raj200501/SWE-Fork
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-01 23:20:03 UTC] [INFO] ============================================================
+[2027-01-01 23:20:03 UTC] [INFO] Completato — 39 nuovi, 8 aggiornati, 0 errori
+[2027-01-01 23:20:03 UTC] [INFO] ============================================================
