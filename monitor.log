@@ -172520,3 +172520,250 @@
 [2026-12-31 23:14:12 UTC] [INFO] ============================================================
 [2026-12-31 23:14:12 UTC] [INFO] Completato — 58 nuovi, 8 aggiornati, 0 errori
 [2026-12-31 23:14:12 UTC] [INFO] ============================================================
+[2027-01-01 05:47:01 UTC] [INFO] ============================================================
+[2027-01-01 05:47:01 UTC] [INFO] GitHub Keyword Watcher avviato
+[2027-01-01 05:47:01 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2027-01-01 05:47:01 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2027-01-01 05:47:01 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2027-01-01 05:47:01 UTC] [INFO] Token GitHub: ✓ presente
+[2027-01-01 05:47:01 UTC] [INFO] ============================================================
+[2027-01-01 05:47:01 UTC] [INFO] Query: 'byovd-killers'
+[2027-01-01 05:47:01 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2027-01-01 05:47:03 UTC] [INFO]   → 7 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 05:47:03 UTC] [INFO]   ✓ Nessun repo nuovo
+[2027-01-01 05:47:03 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2027-01-01 05:47:03 UTC] [UPD]   📢 📦 joaocunhaciberseguranca-glitch/aegis-open
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/joaocunhaciberseguranca-glitch/aegis-open
+     📝 Lightweight, zero-dependency, offline-first Secure-by-Default auditor (Lynis-sty…
+     🏷  cis-benchmarks, cybersecurity, hardening, iso27001, linux-security, macos-security, mitre-attack, nis2, python, windows-security
+     🔄 Motivo: repo recente (2gg)
+[2027-01-01 05:47:03 UTC] [INFO] Query: 'edr-evasion'
+[2027-01-01 05:47:03 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2027-01-01 05:47:05 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 23 NUOVI repository:
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 daniel-camacho-dev/SentinelSecurity
+     ⭐ 0  🗣 C#  📅 2027-01-01
+     🔗 https://github.com/daniel-camacho-dev/SentinelSecurity
+     📝 Herramienta educativa en C# WPF para inspección local de firewall, hashes SHA-25…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 tbols2721/linux-endpoint-workbench
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/tbols2721/linux-endpoint-workbench
+     📝 First-party Linux endpoint security and AI workload defense research (offline-fi…
+     🏷  ai-security, defensive-security, endpoint-security, linux, local-first, observability
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 lito688/KermezLinkF4
+     ⭐ 0  🗣 C++  📅 2027-01-01
+     🔗 https://github.com/lito688/KermezLinkF4
+     📝 Read-only Fallout 4 carry weight plugin for F4SE 0.7.9 and runtime 1.11.240
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 abhinavkishor9/Windows-Endpoint-Threat-Hunting-with-Sysmon
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/abhinavkishor9/Windows-Endpoint-Threat-Hunting-with-Sysmon
+     📝 Hands-on Windows endpoint threat hunting using Sysmon telemetry, covering proces…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 ALBINPRAVEEN/Sysadmin-
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/ALBINPRAVEEN/Sysadmin-
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 jw5812018/repo-index
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/jw5812018/repo-index
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 onbestgore/tresleches
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/onbestgore/tresleches
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 DanielAziz/reh-business-guardian
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/DanielAziz/reh-business-guardian
+     📝 REH Business Guardian — Self-Hosted Sovereign Security Appliance, Endpoint Agent…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 cook0001/MetalStressBench
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/cook0001/MetalStressBench
+     📝 Universal2 macOS Metal 1/2/3 GPU validation, legacy driver probes, Liquid Glass …
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 slapknuts/Aegida
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/slapknuts/Aegida
+     📝 Self-hosted security monitoring for your own computers, servers and phones. Find…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 wormy638/SOC-Agent-Skills
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/wormy638/SOC-Agent-Skills
+     📝 Production-ready skill modules for Microsoft Sentinel, Splunk, and Google Chroni…
+     🏷  cti, dfir, edr, purple-team, siem, sigma-rules, vulnerability-management
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 dizthebot/Obfusk8_2
+     ⭐ 0  🗣 C++  📅 2027-01-01
+     🔗 https://github.com/dizthebot/Obfusk8_2
+     📝 [hub-preserve source-id=990885265] x86byte/Obfusk8
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 dizthebot/emp3r0r_4
+     ⭐ 0  🗣 Go  📅 2027-01-01
+     🔗 https://github.com/dizthebot/emp3r0r_4
+     📝 [hub-preserve source-id=236146680] jm33-m0/emp3r0r
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 rhammell/m365-configuration-guide
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/rhammell/m365-configuration-guide
+     📝 Guide for configuring a new Microsoft 365 tenant using online admin centers and …
+     🏷  entra-id, microsoft-365, microsoft-365-guide, microsoft-graph, powershell, sysadmin
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 mhejaz/SOC_Security_Log_Analyzer
+     ⭐ 1  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/mhejaz/SOC_Security_Log_Analyzer
+     📝 Python-based SOC log analyzer with threat detection, MITRE ATT&CK mapping, and A…
+     🏷  ai-assisted, incident-response, log-analysis, mitre-attack, python, security-automation, soc
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 michael-ungar/edr-xdr-project
+     ⭐ 0  🗣 PowerShell  📅 2027-01-01
+     🔗 https://github.com/michael-ungar/edr-xdr-project
+     📝 EDR/XDR lab with Wazuh: alert investigation, automatic response and CIS Benchmar…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 josephkimball1982-ux/nts-nist-cis-readiness-assessment
+     ⭐ 1  🗣 HTML  📅 2026-12-31
+     🔗 https://github.com/josephkimball1982-ux/nts-nist-cis-readiness-assessment
+     📝 Client-facing NIST CSF 2.0 & CIS Controls v8.1 Readiness Assessment Portal with …
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 xavierclementegarcia/DynamicsX
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/xavierclementegarcia/DynamicsX
+     📝 Molecular dynamics preparation and post-processing for any engine (GROMACS, NAMD…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 danmo-ai/danmo-sec
+     ⭐ 0  🗣 Rust  📅 2027-01-01
+     🔗 https://github.com/danmo-ai/danmo-sec
+     📝 Enterprise Agentic AppSec control plane with authorized review, findings, intell…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 onbestgore/fckmycomptr
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/onbestgore/fckmycomptr
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 watmin/kev-icewall-tandem-poc
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/watmin/kev-icewall-tandem-poc
+     📝 KeV-0.8B gate + IceWall-8B adjudicator tandem for LLM gateway filtering — proof …
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 hvb-xx7/enterprise-network-security-architecture
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/hvb-xx7/enterprise-network-security-architecture
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 05:47:05 UTC] [NEW]   🆕 📦 ryanmusante/reconnect-middleton-ii
+     ⭐ 0  🗣 Shell  📅 2026-12-31
+     🔗 https://github.com/ryanmusante/reconnect-middleton-ii
+     📝 Fish script to reconnect a Marshall Middleton II on CachyOS over Bluetooth LE Au…
+     🏷  —
+[2027-01-01 05:47:05 UTC] [UPD]   📢 2 repository AGGIORNATI:
+[2027-01-01 05:47:05 UTC] [UPD]   📢 📦 alisills/sentinel-sweep
+     ⭐ 0  🗣 Java  📅 2026-12-31
+     🔗 https://github.com/alisills/sentinel-sweep
+     📝 Command-line endpoint triage scanner in Java featuring chunked SHA-256 IOC hunti…
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-01 05:47:05 UTC] [UPD]   📢 📦 0xf00y11/twenty-years-of-attack-and-defense
+     ⭐ 0  🗣 N/A  📅 2026-12-31
+     🔗 https://github.com/0xf00y11/twenty-years-of-attack-and-defense
+     📝 《攻防二十年》：2007 到今天，渗透、防守与竞技
+     🏷  attack-defense, book, chinese-ebook, ctf, cybersecurity, infosec, penetration-testing, red-team, security
+     🔄 Motivo: repo recente (0gg)
+[2027-01-01 05:47:05 UTC] [INFO] Query: 'kernel-exploit'
+[2027-01-01 05:47:05 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2027-01-01 05:47:07 UTC] [INFO]   → 45 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 7 NUOVI repository:
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 AshwinNarayanan2011/randomflip-jinsb
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/AshwinNarayanan2011/randomflip-jinsb
+     📝 Random Icon Flip for iOS 27 - jinsb source
+     🏷  —
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 milanvudev/MilTroll27
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/milanvudev/MilTroll27
+     📝 MilTroll - TrollStore installer for iOS 27 (CoreTrust)
+     🏷  —
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 PoorMaid/pchm00-kit
+     ⭐ 0  🗣 C  📅 2026-12-31
+     🔗 https://github.com/PoorMaid/pchm00-kit
+     📝 PCHM00 / OPPO A11n local bring-up kit: env probe and kernel exploitation experim…
+     🏷  —
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 IR1S-VIR1S/ps5-payloads
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/IR1S-VIR1S/ps5-payloads
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 abmonkey2014/8121x-exploits
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/abmonkey2014/8121x-exploits
+     📝 Full exploit chain for TCL 32S331 / Roku 8121X: ParseJSON UAF -> MStar RegOP/SPI…
+     🏷  —
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 lengyue520/MotoRoot
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/lengyue520/MotoRoot
+     📝 MotoRoot 1.0.0: Motorola Edge 70 Max temporary root app (com.motoroot), 5 exploi…
+     🏷  —
+[2027-01-01 05:47:07 UTC] [NEW]   🆕 📦 k794432k-tech/AppDecrypt-standalone
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/k794432k-tech/AppDecrypt-standalone
+     📝 Cyanide-terminus fork: single-screen App Decrypt + GitHub Actions IPA build
+     🏷  —
+[2027-01-01 05:47:07 UTC] [UPD]   📢 9 repository AGGIORNATI:
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 mrcyzia-hub/3105-patches
+     ⭐ 0  🗣 Swift  📅 2026-12-30
+     🔗 https://github.com/mrcyzia-hub/3105-patches
+     📝 3105 Patches edition - patches library with a new Aurora UI theme
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 AshwinNarayanan2011/motion-jinsb
+     ⭐ 0  🗣 JavaScript  📅 2026-12-31
+     🔗 https://github.com/AshwinNarayanan2011/motion-jinsb
+     📝 Motion for the iOS 27 Home Screen as a jinsb tweak source
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 rxky067/project-cheat
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/rxky067/project-cheat
+     📝 lara customization toolbox ported to the ANE kernel R/W exploit.
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 githubdulong/lara-f2-1.0.40
+     ⭐ 0  🗣 Objective-C  📅 2026-12-31
+     🔗 https://github.com/githubdulong/lara-f2-1.0.40
+     📝 复刻原作者 Ping-2o/lara-f2 v1.0.40 稳定版，仅修复 3 App Bypass 的 sbx xattr 回归
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 MusubiResearch/blood-box
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/MusubiResearch/blood-box
+     📝 Local-first Linux containment, network firewall, and credential doors for AI cod…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 lol367032-dot/terminus-iphone17-2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/lol367032-dot/terminus-iphone17-2
+     📝 Terminus target profile for iPhone17,2 / 24A446 (private build workspace)
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 brstation/ps4.github.io
+     ⭐ 0  🗣 JavaScript  📅 2026-12-29
+     🔗 https://github.com/brstation/ps4.github.io
+     📝 PS4 Webkit Exploits
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 georgejenkins/ci-guard
+     ⭐ 0  🗣 Go  📅 2026-12-30
+     🔗 https://github.com/georgejenkins/ci-guard
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2027-01-01 05:47:07 UTC] [UPD]   📢 📦 Amamamam9777-lang/ab
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/Amamamam9777-lang/ab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2027-01-01 05:47:07 UTC] [INFO] ============================================================
+[2027-01-01 05:47:07 UTC] [INFO] Completato — 30 nuovi, 12 aggiornati, 0 errori
+[2027-01-01 05:47:07 UTC] [INFO] ============================================================
