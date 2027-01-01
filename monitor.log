@@ -172767,3 +172767,330 @@
 [2027-01-01 05:47:07 UTC] [INFO] ============================================================
 [2027-01-01 05:47:07 UTC] [INFO] Completato — 30 nuovi, 12 aggiornati, 0 errori
 [2027-01-01 05:47:07 UTC] [INFO] ============================================================
+[2027-01-01 14:39:15 UTC] [INFO] ============================================================
+[2027-01-01 14:39:15 UTC] [INFO] GitHub Keyword Watcher avviato
+[2027-01-01 14:39:15 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2027-01-01 14:39:15 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2027-01-01 14:39:15 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2027-01-01 14:39:15 UTC] [INFO] Token GitHub: ✓ presente
+[2027-01-01 14:39:15 UTC] [INFO] ============================================================
+[2027-01-01 14:39:15 UTC] [INFO] Query: 'byovd-killers'
+[2027-01-01 14:39:15 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2027-01-01 14:39:17 UTC] [INFO]   → 8 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 14:39:17 UTC] [NEW]   🆕 1 NUOVI repository:
+[2027-01-01 14:39:17 UTC] [NEW]   🆕 📦 theanalystnotebookme/cyberdefenders-walkthroughs
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/theanalystnotebookme/cyberdefenders-walkthroughs
+     📝 Evidence-based CyberDefenders walkthroughs covering digital forensics, threat hu…
+     🏷  —
+[2027-01-01 14:39:17 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2027-01-01 14:39:17 UTC] [UPD]   📢 📦 camraa/fnexternal
+     ⭐ 0  🗣 C++  📅 2026-12-31
+     🔗 https://github.com/camraa/fnexternal
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-01 14:39:17 UTC] [INFO] Query: 'edr-evasion'
+[2027-01-01 14:39:17 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2027-01-01 14:39:19 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 37 NUOVI repository:
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 rajadavid2007-cyber/malware-phishing-security-awareness
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/rajadavid2007-cyber/malware-phishing-security-awareness
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 hdw-design/ARTEX-Intranet
+     ⭐ 0  🗣 Go  📅 2027-01-01
+     🔗 https://github.com/hdw-design/ARTEX-Intranet
+     📝 基于 BaaRai/ARTEX v0.7.3 的薄二开内网红队模块：AD/SMB 只读枚举、Nmap/VulnKB/Nuclei、证据链与可复核报告。
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 kaandemir993/Needle-RAT-Analysis-Explorer-Injection-Defender-Evasion-C2-Extraction-Steam-Session-Hijacking
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/kaandemir993/Needle-RAT-Analysis-Explorer-Injection-Defender-Evasion-C2-Extraction-Steam-Session-Hijacking
+     📝 Static reverse-engineering analysis of Needle RAT covering cross-desktop keylogg…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 rutra0art/MacSense
+     ⭐ 0  🗣 Swift  📅 2027-01-01
+     🔗 https://github.com/rutra0art/MacSense
+     📝 MacSense — мониторинг и утилиты для macOS на Swift и SwiftUI
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 Reallysec/splunk-event-builder
+     ⭐ 0  🗣 TypeScript  📅 2027-01-01
+     🔗 https://github.com/Reallysec/splunk-event-builder
+     📝 Open-source desktop app that generates realistic synthetic security logs (42 sou…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 nexmoe/BeePlayer
+     ⭐ 0  🗣 Go  📅 2027-01-01
+     🔗 https://github.com/nexmoe/BeePlayer
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 harshhhhh10/autonomous-agentic-soc-investigator
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/harshhhhh10/autonomous-agentic-soc-investigator
+     📝 Autonomous Agentic SOC Investigator using n8n SOAR, PII redaction, AbuseIPDB, Vi…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 HQU-EDR/RM_Drone_Hardware
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/HQU-EDR/RM_Drone_Hardware
+     📝 无人机飞控板载硬件 及其  算力板的硬件
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 openwrt-1983/esp32-bt-radio
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/openwrt-1983/esp32-bt-radio
+     📝 ESP32-WROOM-32U 蓝牙收音机（基于 esp32-radiko-player-pro / ehRadio 的板型独立适配，源码只读、仅板型文件夹覆盖…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 IC-ISee/lazy-bed
+     ⭐ 0  🗣 C#  📅 2027-01-01
+     🔗 https://github.com/IC-ISee/lazy-bed
+     📝 Lazy Bed (赖床) - portable Windows startup manager and reversible system tweaks.
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 rikiros/spektralab-custom
+     ⭐ 0  🗣 C++  📅 2027-01-01
+     🔗 https://github.com/rikiros/spektralab-custom
+     📝 Vulkan-only custom fork of SpektraLab-Android with DNG opcodes, dual-tier anti-p…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 LJR18531/sandboxcatch
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/LJR18531/sandboxcatch
+     📝 DreamAV 云镜沙箱 · SandboxCatch 源码可见 WebView2 前端（私有许可，关键检测组件闭源；MITNC-1.1 No-Capture …
+     🏷  dreamav, dynamic-analysis, malware-analysis, mcp, sandbox, security-tools, webview2, windows
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 DESKTOP-PD809CE/risk-engine
+     ⭐ 1  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/DESKTOP-PD809CE/risk-engine
+     📝 反爬虫行为风险引擎（Risk Engine）：规则 + 轻量 ONNX 序列模型 + Redis 降级 + 申诉/审核闭环
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 O2C14/rt_analyzer
+     ⭐ 0  🗣 C++  📅 2027-01-01
+     🔗 https://github.com/O2C14/rt_analyzer
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Zero-Day-Malware-Analysis
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Zero-Day-Malware-Analysis
+     📝 Top Zero Day Malware Analysis (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, malware-analysis, reverse-engineering, sandbox, threat-intelligence, zero-day
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 kalidhoss12345-collab/Shield
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/kalidhoss12345-collab/Shield
+     📝 EDR Endpoint
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 jayaprakashll/Aran
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/jayaprakashll/Aran
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 DanPir/ha-edro-plus
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/DanPir/ha-edro-plus
+     📝 Unofficial Home Assistant integration for the EcoWater eDRO+ reverse osmosis sys…
+     🏷  ecowater, hacs, home-assistant, integration, reverse-osmosis, water-filter
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 wasko1984/wasko-sentinel-ai
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/wasko1984/wasko-sentinel-ai
+     📝 Gemini-powered cybersecurity assistant
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Zero-Trust-Identity-Architecture
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Zero-Trust-Identity-Architecture
+     📝 Top Zero Trust Identity Architecture (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, iam, identity-management, zero-trust, ztna
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Zero-Trust-Microsegmentation
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Zero-Trust-Microsegmentation
+     📝 Top Zero Trust Microsegmentation (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, ebpf, kubernetes-security, microsegmentation, network-security, zero-trust
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 alonreich/RDP-Encrypt
+     ⭐ 0  🗣 C#  📅 2027-01-01
+     🔗 https://github.com/alonreich/RDP-Encrypt
+     📝 RDP Vaults & Encryption
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Zero-Trust-Cybersecurity-Platform
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Zero-Trust-Cybersecurity-Platform
+     📝 Top Zero Trust Cybersecurity Platform (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, cybersecurity, sase, zero-trust, ztna
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Advanced-Threat-Protection
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Advanced-Threat-Protection
+     📝 Top Advanced Threat Protection (Opensource)  Star if you like it! 
+     🏷  advanced-threat-protection, awesome-list, curated-list, cybersecurity, intrusion-prevention, malware-analysis, zero-day-prevention
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 andersonpaiani/dio-python-malware-sim-lab
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/andersonpaiani/dio-python-malware-sim-lab
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 alonreich/FreeEDR
+     ⭐ 0  🗣 C#  📅 2027-01-01
+     🔗 https://github.com/alonreich/FreeEDR
+     📝 Free EDR
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Advanced-Threat-Prevention
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Advanced-Threat-Prevention
+     📝 Top Advanced Threat Prevention (Opensource)  Star if you like it! 
+     🏷  advanced-threat-prevention, awesome-list, curated-list, cybersecurity, intrusion-prevention, malware-analysis, zero-day-protection
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 monperrus/asteroid-bt-tether
+     ⭐ 0  🗣 Shell  📅 2027-01-01
+     🔗 https://github.com/monperrus/asteroid-bt-tether
+     📝 Bluetooth tethering for AsteroidOS: the watch uses the phone's internet over Blu…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 dosdealprazolam/NoiseViewer
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/dosdealprazolam/NoiseViewer
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 info-moed/Lumora
+     ⭐ 0  🗣 Swift  📅 2027-01-01
+     🔗 https://github.com/info-moed/Lumora
+     📝 Native macOS app that grades and converts video between SDR and HDR: HDR10, HLG,…
+     🏷  av1, dolby-vision, hdr, hevc, macos, metal, swift, swiftui, video, video-encoding
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 judebun/rmx5200-hakios-ios26
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/judebun/rmx5200-hakios-ios26
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 jinzhc/ttwm
+     ⭐ 0  🗣 Rust  📅 2027-01-01
+     🔗 https://github.com/jinzhc/ttwm
+     📝 ttwm — tiny tiling window manager for Windows, built for AI coding agent termina…
+     🏷  ai-coding-agent, productivity, rust, tiling, tiling-window-manager, ttwm, window-manager, windows, wm
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 thomashendersen5-spec/thomashendersen5-spec
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/thomashendersen5-spec/thomashendersen5-spec
+     📝 Profil GitHub Thomas Hendersen (CodeX) — Junior Cybersecurity & Junior Web Devel…
+     🏷  codex, cybersecurity, indonesia, profile-readme, thomas-hendersen, web-developer
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 wasko1984/WASKO_Sentinel_AI_Stage1
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/wasko1984/WASKO_Sentinel_AI_Stage1
+     📝 Build with Gemini API
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 moldisbest9811-hue/FALCON
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/moldisbest9811-hue/FALCON
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Observability-Security-Integrations
+     ⭐ 1  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/ishandutta2007/Awesome-Observability-Security-Integrations
+     📝 Top Observability Security Integrations (Opensource)  Star if you like it! 
+     🏷  awesome-list, curated-list, observability, security-integrations, siem, telemetry-pipeline
+[2027-01-01 14:39:19 UTC] [NEW]   🆕 📦 hassanzaman172004-sys/SOC-Week04-Malware-Analysis-RemcosRAT
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/hassanzaman172004-sys/SOC-Week04-Malware-Analysis-RemcosRAT
+     📝 Week 04 SOC Blue Team investigation: Safe static & dynamic malware analysis (Rem…
+     🏷  —
+[2027-01-01 14:39:19 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2027-01-01 14:39:19 UTC] [UPD]   📢 📦 lin9527ya/CyberStrike
+     ⭐ 0  🗣 Go  📅 2026-12-27
+     🔗 https://github.com/lin9527ya/CyberStrike
+     📝 CyberStrike: AI-optional red-team C2 platform (authorized use only)
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2027-01-01 14:39:19 UTC] [INFO] Query: 'kernel-exploit'
+[2027-01-01 14:39:19 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2027-01-01 14:39:22 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 14 NUOVI repository:
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 rowanwang67/ios-27-krw-vmobject-rebind
+     ⭐ 0  🗣 C  📅 2027-01-01
+     🔗 https://github.com/rowanwang67/ios-27-krw-vmobject-rebind
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 odiecay/terminus-probe
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/odiecay/terminus-probe
+     📝 Terminus fork with a read-only AGX/SPTM UAT probe (GPL-3.0)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 wrongbad/nuthouse
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/wrongbad/nuthouse
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 raj200501/SWE-Fork
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/raj200501/SWE-Fork
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 getsayli/sayli
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/getsayli/sayli
+     📝 Run an AI agent skill with fake keys. See where they go.
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 RomashkaTea/jinsb-tweaks
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/RomashkaTea/jinsb-tweaks
+     📝 jinsb tweak sources by Romashka (Fluidity)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 bolbol789/bolbol789.github.io
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/bolbol789/bolbol789.github.io
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 blueskycrb/Terminus-153
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/blueskycrb/Terminus-153
+     📝 Terminus with iPhone15,3/24A446 profile and data-only ROOT action (iOS 27.0.1)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 MTER222/krz_standoff
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/MTER222/krz_standoff
+     📝 Kernel exploit from lara-f2
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 aboudeh-projects/BTK-W09-temp-root-exploit
+     ⭐ 0  🗣 Java  📅 2027-01-01
+     🔗 https://github.com/aboudeh-projects/BTK-W09-temp-root-exploit
+     📝 An exploit for temporary root access for the Huawei matepad 11.5 2023 edition
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 elec-w/14
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/elec-w/14
+     📝 عالم ألالكترونيات
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 jxcaxtc/cyanide--2-way
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/jxcaxtc/cyanide--2-way
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 gg1189/OCB
+     ⭐ 0  🗣 Java  📅 2027-01-01
+     🔗 https://github.com/gg1189/OCB
+     📝 A/B OTA installer for Android 17
+     🏷  —
+[2027-01-01 14:39:22 UTC] [NEW]   🆕 📦 Akkushell/ps4jb1405
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/Akkushell/ps4jb1405
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-01 14:39:22 UTC] [UPD]   📢 5 repository AGGIORNATI:
+[2027-01-01 14:39:22 UTC] [UPD]   📢 📦 rxky067/project-cheat
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/rxky067/project-cheat
+     📝 lara customization toolbox ported to the ANE kernel R/W exploit.
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2027-01-01 14:39:22 UTC] [UPD]   📢 📦 Amamamam9777-lang/ab
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/Amamamam9777-lang/ab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (3gg)
+[2027-01-01 14:39:22 UTC] [UPD]   📢 📦 Win-Sandbox/terminus-a15-24a446
+     ⭐ 0  🗣 Objective-C  📅 2026-12-27
+     🔗 https://github.com/Win-Sandbox/terminus-a15-24a446
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2027-01-01 14:39:22 UTC] [UPD]   📢 📦 Bobsilvio/joyautoloader
+     ⭐ 0  🗣 HTML  📅 2026-12-31
+     🔗 https://github.com/Bobsilvio/joyautoloader
+     📝 JoyAutoloader — ElNino Offline Jailbreak, Super Fast. One-tap offline ElNino jai…
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2027-01-01 14:39:22 UTC] [UPD]   📢 📦 lol367032-dot/terminus-iphone17-2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/lol367032-dot/terminus-iphone17-2
+     📝 Terminus target profile for iPhone17,2 / 24A446 (private build workspace)
+     🏷  —
+     🔄 Motivo: repo recente (5gg)
+[2027-01-01 14:39:22 UTC] [INFO] ============================================================
+[2027-01-01 14:39:22 UTC] [INFO] Completato — 52 nuovi, 7 aggiornati, 0 errori
+[2027-01-01 14:39:22 UTC] [INFO] ============================================================
