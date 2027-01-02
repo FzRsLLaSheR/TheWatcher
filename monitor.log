@@ -173362,3 +173362,267 @@
 [2027-01-01 23:20:03 UTC] [INFO] ============================================================
 [2027-01-01 23:20:03 UTC] [INFO] Completato — 39 nuovi, 8 aggiornati, 0 errori
 [2027-01-01 23:20:03 UTC] [INFO] ============================================================
+[2027-01-02 05:13:04 UTC] [INFO] ============================================================
+[2027-01-02 05:13:04 UTC] [INFO] GitHub Keyword Watcher avviato
+[2027-01-02 05:13:04 UTC] [INFO] Query monitorate: byovd-killers, edr-evasion, kernel-exploit
+[2027-01-02 05:13:04 UTC] [INFO] Nuovi repo: ultimi 1 giorni
+[2027-01-02 05:13:04 UTC] [INFO] Aggiornamenti: ultimi 30 giorni
+[2027-01-02 05:13:04 UTC] [INFO] Token GitHub: ✓ presente
+[2027-01-02 05:13:04 UTC] [INFO] ============================================================
+[2027-01-02 05:13:04 UTC] [INFO] Query: 'byovd-killers'
+[2027-01-02 05:13:04 UTC] [INFO]   ↳ "BYOVD" AND (kill OR antiav OR antiedr) in:name,description,readme
+[2027-01-02 05:13:05 UTC] [INFO]   → 1 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-02 05:13:05 UTC] [INFO]   ✓ Nessun repo nuovo
+[2027-01-02 05:13:05 UTC] [UPD]   📢 1 repository AGGIORNATI:
+[2027-01-02 05:13:05 UTC] [UPD]   📢 📦 joaocunhaciberseguranca-glitch/aegis-open
+     ⭐ 0  🗣 Python  📅 2026-12-30
+     🔗 https://github.com/joaocunhaciberseguranca-glitch/aegis-open
+     📝 Zero-dependency, offline-first cyber defense platform (Windows, Linux, macOS): O…
+     🏷  blue-team, cis-benchmarks, cybersecurity, dfir, hardening, iso27001, linux-security, macos-security, mitre-attack, nis2, python, ransomware-protection, windows-security
+     🔄 Motivo: repo recente (3gg) | nuovi topic: blue-team, ransomware-protection, dfir
+[2027-01-02 05:13:05 UTC] [INFO] Query: 'edr-evasion'
+[2027-01-02 05:13:05 UTC] [INFO]   ↳ "EDR" AND (evasion OR bypass OR kill) in:name,description,readme
+[2027-01-02 05:13:08 UTC] [INFO]   → 50 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 22 NUOVI repository:
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 iaoexl/pingviewer
+     ⭐ 0  🗣 C#  📅 2027-01-02
+     🔗 https://github.com/iaoexl/pingviewer
+     📝 局域网可达性扫描与资产识别工具
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 cajunhacker/NemesIIS-Vanguard
+     ⭐ 0  🗣 PowerShell  📅 2027-01-02
+     🔗 https://github.com/cajunhacker/NemesIIS-Vanguard
+     📝 Portable, field-tested threat-hunting & detection kit for ASP.NET/IIS attacks (N…
+     🏷  aspnet, blue-team, detection-engineering, dfir, iis, kql, mitre-attack, sigma, threat-hunting, wazuh
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 amara-narayana/Vigilant-Core
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/amara-narayana/Vigilant-Core
+     📝 Vigilant Core: Next-gen EDR platform. Lightweight eBPF agent captures real-time …
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 PlebeiusGaragicus/JoinPortlandFire
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/PlebeiusGaragicus/JoinPortlandFire
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 dados924/pikait
+     ⭐ 0  🗣 HTML  📅 2027-01-02
+     🔗 https://github.com/dados924/pikait
+     📝 Offline IT reference for staff: commands, shortcuts and troubleshooting notes. S…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 zybycoffe-sudo/glint
+     ⭐ 0  🗣 Swift  📅 2027-01-02
+     🔗 https://github.com/zybycoffe-sudo/glint
+     📝 Lightweight macOS 26+ Apple Silicon menu bar utility: on-demand dual-process mon…
+     🏷  apple-silicon, ddc-ci, hdr, macos, menu-bar, mit-license, smooth-scrolling, swiftui
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 CrossfaderTeam/mtld3d
+     ⭐ 0  🗣 Rust  📅 2027-01-02
+     🔗 https://github.com/CrossfaderTeam/mtld3d
+     📝 Direct3D 9 for Wine on macOS, backed by Metal.
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 pwviptbl/dio-malware-defense-lab
+     ⭐ 0  🗣 Python  📅 2027-01-02
+     🔗 https://github.com/pwviptbl/dio-malware-defense-lab
+     📝 Desafio DIO: estudo de ransomware e keylogger com simulação de telemetria fictíc…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 YoDaMiSsClick/EdriveCoffee
+     ⭐ 0  🗣 HTML  📅 2027-01-02
+     🔗 https://github.com/YoDaMiSsClick/EdriveCoffee
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Shared-Signals-Threat-Framework
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/ishandutta2007/Awesome-Shared-Signals-Threat-Framework
+     📝 Top Shared Signals Threat Framework (Opensource)  Star if you like it! 
+     🏷  awesome-list, caep, curated-list, identity-security, shared-signals, zero-trust
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 Dr-Omar5/Dr-Omar5
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/Dr-Omar5/Dr-Omar5
+     📝 Profile README
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 XYD121519/dictpen-s6pro-research
+     ⭐ 0  🗣 Shell  📅 2027-01-02
+     🔗 https://github.com/XYD121519/dictpen-s6pro-research
+     📝 有道词典笔 S6 Pro（PenOS 4.7.9）设备侧加固与逆向记录：蓝牙 SDP MTU 垫片、core dump 守护、随机播放改洗牌、MP3 下载续传写…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 xboxplayer7564-cmyk/Gift-Merge-GiftEDRich_bot
+     ⭐ 0  🗣 HTML  📅 2027-01-02
+     🔗 https://github.com/xboxplayer7564-cmyk/Gift-Merge-GiftEDRich_bot
+     📝 Общедоступная многопользовательская игра про подарки содержащая прокачку уровней…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 xuanyuanli/dsh-fastsh-mcp
+     ⭐ 0  🗣 JavaScript  📅 2027-01-02
+     🔗 https://github.com/xuanyuanli/dsh-fastsh-mcp
+     📝 把 fastsh 接入 DeepSeek Harness 的常驻 MCP 桥接插件：fastsh_run / fastsh_run_batch / fastsh…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 shndnth/Wyrmbane
+     ⭐ 0  🗣 PowerShell  📅 2027-01-02
+     🔗 https://github.com/shndnth/Wyrmbane
+     📝 PowerShell tool that removes the IntelHD (igfxhd.exe) USB worm from Windows 7 to…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 ishandutta2007/Awesome-Threat-Intelligence-Cloud
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/ishandutta2007/Awesome-Threat-Intelligence-Cloud
+     📝 Top Threat Intelligence Cloud (Opensource)  Star if you like it! 
+     🏷  awesome-list, cti, curated-list, cyber-threat-intelligence, stix-taxii, threat-intelligence
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 Glasden/win11-multi-child-session
+     ⭐ 0  🗣 C++  📅 2027-01-02
+     🔗 https://github.com/Glasden/win11-multi-child-session
+     📝 Enable multiple concurrent, DWM-composited, passwordless SSO background desktop …
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 DrOlu/scoop-bucket
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/DrOlu/scoop-bucket
+     📝 Scoop bucket for Plasma EDR
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 khalidlatif8/cybershield-ai
+     ⭐ 0  🗣 Java  📅 2027-01-02
+     🔗 https://github.com/khalidlatif8/cybershield-ai
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 A-fawzy05/eagleEye
+     ⭐ 0  🗣 TypeScript  📅 2027-01-01
+     🔗 https://github.com/A-fawzy05/eagleEye
+     📝 a desktop application app for process monitoring and container and dev server ob…
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 Vile-Seven/controller-battery-tester
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/Vile-Seven/controller-battery-tester
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:08 UTC] [NEW]   🆕 📦 noussayer123/finblock
+     ⭐ 0  🗣 JavaScript  📅 2027-01-01
+     🔗 https://github.com/noussayer123/finblock
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:08 UTC] [UPD]   📢 3 repository AGGIORNATI:
+[2027-01-02 05:13:08 UTC] [UPD]   📢 📦 MemMori1/FlowLight
+     ⭐ 0  🗣 Swift  📅 2027-01-01
+     🔗 https://github.com/MemMori1/FlowLight
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-02 05:13:08 UTC] [UPD]   📢 📦 rhammell/m365-configuration-guide
+     ⭐ 0  🗣 N/A  📅 2027-01-01
+     🔗 https://github.com/rhammell/m365-configuration-guide
+     📝 Guide for configuring a new Microsoft 365 tenant using online admin centers and …
+     🏷  entra-id, microsoft-365, microsoft-365-guide, microsoft-graph, powershell, sysadmin
+     🔄 Motivo: repo recente (1gg)
+[2027-01-02 05:13:08 UTC] [UPD]   📢 📦 digdast/ertech-aegisshield
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/digdast/ertech-aegisshield
+     📝 Unified, zero-bloat Endpoint Security, GravityZone-class MDM, 7-Layer Anti-Ranso…
+     🏷  antivirus, clamav, cybersecurity, dns-blocking, edr, fastapi, homelab, ids, mdm, pihole, python, ransomware-protection, suricata, vlan-scanner
+     🔄 Motivo: repo recente (2gg)
+[2027-01-02 05:13:08 UTC] [INFO] Query: 'kernel-exploit'
+[2027-01-02 05:13:08 UTC] [INFO]   ↳ "kernel exploit" AND (windows OR driver) in:name,description,readme
+[2027-01-02 05:13:10 UTC] [INFO]   → 35 repo nella finestra 'nuovi', 50 nella finestra 'aggiornati'
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 9 NUOVI repository:
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 88subarno88/Glassbox
+     ⭐ 0  🗣 Python  📅 2027-01-02
+     🔗 https://github.com/88subarno88/Glassbox
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 enonkappa/lara-f2-uvc-build
+     ⭐ 0  🗣 Objective-C  📅 2027-01-02
+     🔗 https://github.com/enonkappa/lara-f2-uvc-build
+     📝 Build repo (non-fork) for lara-f2 UVC probe IPA artifacts
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 D33P4K-GSM/KernelVault
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/D33P4K-GSM/KernelVault
+     📝 Kernel exploit repository for ADB Exploit
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 mohamedatifrahmouni6-creator/Lara
+     ⭐ 0  🗣 N/A  📅 2027-01-02
+     🔗 https://github.com/mohamedatifrahmouni6-creator/Lara
+     📝 Lara available in iOS 
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 1xpixi/BlackRose
+     ⭐ 0  🗣 Python  📅 2027-01-02
+     🔗 https://github.com/1xpixi/BlackRose
+     📝 Session-only (RAM-only) root for Meta Quest 2 & Quest 3 — locked/green bootloade…
+     🏷  adb, android, io-uring, meta-quest, python, quest-2, quest-3, root
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 hoanganhry/helo
+     ⭐ 0  🗣 Objective-C  📅 2027-01-02
+     🔗 https://github.com/hoanganhry/helo
+     📝 (nessuna descrizione)
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 yc2334756386-tech/sptm-shell
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/yc2334756386-tech/sptm-shell
+     📝 SPTM recon shell for iPhone16,2 / 24A446
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 comino929/cyanide-font-oneclick
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/comino929/cyanide-font-oneclick
+     📝 kolbicz/Cyanide-terminus 的 iOS 27 一键换字体定制版：全中文、任意字体转换/恢复、缺字回退、字体瘦身、缓存清理，修复 iPad …
+     🏷  —
+[2027-01-02 05:13:10 UTC] [NEW]   🆕 📦 nowxemail-sell/Dopamine27
+     ⭐ 9  🗣 C  📅 2027-01-02
+     🔗 https://github.com/nowxemail-sell/Dopamine27
+     📝 Dopamine fork for A13 devices on iOS 27.0–27.2.1 — Terminus + momentarius, with …
+     🏷  a13, dopamine, ios27, jailbreak
+[2027-01-02 05:13:10 UTC] [UPD]   📢 10 repository AGGIORNATI:
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 Zaffiron/OctopusRelay
+     ⭐ 0  🗣 Python  📅 2026-12-28
+     🔗 https://github.com/Zaffiron/OctopusRelay
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 wrongbad/nuthouse
+     ⭐ 0  🗣 Python  📅 2026-12-31
+     🔗 https://github.com/wrongbad/nuthouse
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 ethanbanker/zmora
+     ⭐ 0  🗣 Go  📅 2026-12-28
+     🔗 https://github.com/ethanbanker/zmora
+     📝 Run AI agents on your own Linux machine: one program, signed releases, one-comma…
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 raj200501/SWE-Fork
+     ⭐ 0  🗣 Python  📅 2027-01-01
+     🔗 https://github.com/raj200501/SWE-Fork
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (1gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 lol367032-dot/terminus-iphone17-2
+     ⭐ 0  🗣 Objective-C  📅 2026-12-26
+     🔗 https://github.com/lol367032-dot/terminus-iphone17-2
+     📝 Terminus target profile for iPhone17,2 / 24A446 (private build workspace)
+     🏷  —
+     🔄 Motivo: repo recente (6gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 Amamamam9777-lang/ab
+     ⭐ 0  🗣 Objective-C  📅 2026-12-29
+     🔗 https://github.com/Amamamam9777-lang/ab
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 kietfb921-cyber/Terminus-iOS27
+     ⭐ 0  🗣 Objective-C  📅 2026-12-30
+     🔗 https://github.com/kietfb921-cyber/Terminus-iOS27
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (2gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 jxcaxtc/cyanide--2-way
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/jxcaxtc/cyanide--2-way
+     📝 (nessuna descrizione)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 odiecay/terminus-probe
+     ⭐ 0  🗣 Objective-C  📅 2027-01-01
+     🔗 https://github.com/odiecay/terminus-probe
+     📝 Terminus fork with a read-only AGX/SPTM UAT probe (GPL-3.0)
+     🏷  —
+     🔄 Motivo: repo recente (0gg)
+[2027-01-02 05:13:10 UTC] [UPD]   📢 📦 GoelBiju/entrynav-research
+     ⭐ 5  🗣 Python  📅 2026-12-29
+     🔗 https://github.com/GoelBiju/entrynav-research
+     📝 EntryNav1 (Magneti Marelli) - Research, Exploits and Development
+     🏷  —
+     🔄 Motivo: repo recente (4gg)
+[2027-01-02 05:13:10 UTC] [INFO] ============================================================
+[2027-01-02 05:13:10 UTC] [INFO] Completato — 31 nuovi, 14 aggiornati, 0 errori
+[2027-01-02 05:13:10 UTC] [INFO] ============================================================
